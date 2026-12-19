@@ -1,0 +1,8 @@
+{
+  "name": "tftalent",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w apps/web"
+  }
+}
