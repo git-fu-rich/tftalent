@@ -1,0 +1,862 @@
+[
+  {
+    "id": "bodyguard-jax",
+    "setId": 19,
+    "name": "Bodyguard Jax",
+    "difficulty": 2,
+    "carries": [
+      "DA_Jax19",
+      "DA_Seraphine19_Indie"
+    ],
+    "core": [
+      "DA_Nasus19",
+      "DA_KSante19",
+      "DA_Lillia19",
+      "DA_Kennen19",
+      "DA_Leona19"
+    ],
+    "flex": [
+      "DA_Vi19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 812,
+      "avgPlacement": 3.81,
+      "top4Rate": 0.62
+    }
+  },
+  {
+    "id": "k-da-qiyana",
+    "setId": 19,
+    "name": "K/DA Qiyana",
+    "difficulty": 2,
+    "carries": [
+      "DA_Qiyana19",
+      "DA_Evelynn19"
+    ],
+    "core": [
+      "DA_Ekko19",
+      "DA_Gragas19",
+      "DA_Kennen19",
+      "DA_Aurora19",
+      "DA_KSante19"
+    ],
+    "flex": [
+      "DA_Graves19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 568,
+      "avgPlacement": 3.88,
+      "top4Rate": 0.63
+    }
+  },
+  {
+    "id": "pentakill-mordekaiser",
+    "setId": 19,
+    "name": "Pentakill Mordekaiser",
+    "difficulty": 3,
+    "carries": [
+      "DA_Mordekaiser19",
+      "DA_Yorick19"
+    ],
+    "core": [
+      "DA_Olaf19",
+      "DA_Viego19",
+      "DA_Karthus19",
+      "DA_Garen19"
+    ],
+    "flex": [
+      "DA_Nidalee19",
+      "DA_Kayle19",
+      "DA_Mel19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 352,
+      "avgPlacement": 4.06,
+      "top4Rate": 0.57
+    }
+  },
+  {
+    "id": "gu-feng-xayah",
+    "setId": 19,
+    "name": "Gu Feng Xayah",
+    "difficulty": 3,
+    "carries": [
+      "DA_Xayah19",
+      "DA_Wukong19"
+    ],
+    "core": [
+      "DA_Leona19",
+      "DA_Janna19",
+      "DA_KSante19",
+      "DA_Alune19",
+      "DA_LeeSin19",
+      "DA_MissFortune19",
+      "DA_DrMundo19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 164,
+      "avgPlacement": 3.99,
+      "top4Rate": 0.6
+    }
+  },
+  {
+    "id": "beach-pop-ashe",
+    "setId": 19,
+    "name": "Beach Pop Ashe",
+    "difficulty": 2,
+    "carries": [
+      "DA_Ashe19",
+      "DA_Annie19"
+    ],
+    "core": [
+      "DA_Ziggs19",
+      "DA_Lulu19",
+      "DA_Taric19",
+      "DA_Syndra19",
+      "DA_Zac19"
+    ],
+    "flex": [],
+    "level": 8,
+    "stats": {
+      "games": 244,
+      "avgPlacement": 4.06,
+      "top4Rate": 0.59
+    }
+  },
+  {
+    "id": "illbeats-draven",
+    "setId": 19,
+    "name": "Illbeats Draven",
+    "difficulty": 1,
+    "carries": [
+      "DA_Draven19",
+      "DA_Kaisa19"
+    ],
+    "core": [
+      "DA_Braum19",
+      "DA_Illaoi19",
+      "DA_Swain19",
+      "DA_Vayne19",
+      "DA_Olaf19"
+    ],
+    "flex": [
+      "DA_TwistedFate19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 509,
+      "avgPlacement": 4.15,
+      "top4Rate": 0.55
+    }
+  },
+  {
+    "id": "hitmaker-xayah",
+    "setId": 19,
+    "name": "Hitmaker Xayah",
+    "difficulty": 3,
+    "carries": [
+      "DA_Xayah19",
+      "DA_Wukong19"
+    ],
+    "core": [
+      "DA_MissFortune19",
+      "DA_Galio19",
+      "DA_Lucian19",
+      "DA_LeeSin19",
+      "DA_Janna19"
+    ],
+    "flex": [
+      "DA_Nunu19",
+      "DA_Rell19",
+      "DA_Jinx19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 50,
+      "avgPlacement": 3.64,
+      "top4Rate": 0.68
+    }
+  },
+  {
+    "id": "prodigy-malzahar",
+    "setId": 19,
+    "name": "Prodigy Malzahar",
+    "difficulty": 1,
+    "carries": [
+      "DA_Malzahar19",
+      "DA_Amumu19"
+    ],
+    "core": [
+      "DA_Ekko19",
+      "DA_Alune19",
+      "DA_Lux19",
+      "DA_Neeko19"
+    ],
+    "flex": [
+      "DA_Braum19",
+      "DA_BaronNashor19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 64,
+      "avgPlacement": 3.84,
+      "top4Rate": 0.66
+    }
+  },
+  {
+    "id": "ionic-spark-shyvana",
+    "setId": 19,
+    "name": "Ionic Spark Shyvana",
+    "difficulty": 3,
+    "carries": [
+      "DA_Shyvana19",
+      "DA_Jinx19"
+    ],
+    "core": [
+      "DA_MissFortune19",
+      "DA_Gwen19",
+      "DA_Annie19",
+      "DA_Nunu19"
+    ],
+    "flex": [
+      "DA_Rell19",
+      "DA_Elise19",
+      "DA_Vi19",
+      "DA_Aurora19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 41,
+      "avgPlacement": 3.73,
+      "top4Rate": 0.61
+    }
+  },
+  {
+    "id": "true-damage-senna",
+    "setId": 19,
+    "name": "True Damage Senna",
+    "difficulty": 2,
+    "carries": [
+      "DA_Senna19",
+      "DA_Amumu19"
+    ],
+    "core": [
+      "DA_Yasuo19",
+      "DA_Ekko19",
+      "DA_Akali_TrueDamage19",
+      "DA_Kennen19"
+    ],
+    "flex": [
+      "DA_Yone19",
+      "DA_MissFortune19",
+      "DA_Xayah19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 155,
+      "avgPlacement": 4.15,
+      "top4Rate": 0.56
+    }
+  },
+  {
+    "id": "juggernaut-vayne",
+    "setId": 19,
+    "name": "Juggernaut Vayne",
+    "difficulty": 3,
+    "carries": [
+      "DA_Vayne19",
+      "DA_Zac19"
+    ],
+    "core": [
+      "DA_Graves19",
+      "DA_Olaf19",
+      "DA_Pyke19",
+      "DA_Yorick19",
+      "DA_Taric19",
+      "DA_Gnar19",
+      "DA_TwistedFate19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 940,
+      "avgPlacement": 4.31,
+      "top4Rate": 0.55
+    }
+  },
+  {
+    "id": "k-da-gragas",
+    "setId": 19,
+    "name": "K/DA Gragas",
+    "difficulty": 2,
+    "carries": [
+      "DA_Gragas19",
+      "DA_Seraphine19_Indie"
+    ],
+    "core": [
+      "DA_Lillia19",
+      "DA_Evelynn19",
+      "DA_Neeko19",
+      "DA_Leona19",
+      "DA_AkaliKDA19",
+      "DA_Ekko19"
+    ],
+    "flex": [],
+    "level": 8,
+    "stats": {
+      "games": 145,
+      "avgPlacement": 4.26,
+      "top4Rate": 0.53
+    }
+  },
+  {
+    "id": "rock-kayle",
+    "setId": 19,
+    "name": "Rock Kayle",
+    "difficulty": 3,
+    "carries": [
+      "DA_Kayle19",
+      "DA_Yorick19"
+    ],
+    "core": [
+      "DA_Swain19",
+      "DA_Galio19",
+      "DA_Olaf19",
+      "DA_Bard19",
+      "DA_Locke19",
+      "DA_Mel19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 991,
+      "avgPlacement": 4.39,
+      "top4Rate": 0.52
+    }
+  },
+  {
+    "id": "juggernaut-vayne-braum",
+    "setId": 19,
+    "name": "Juggernaut Vayne (Braum)",
+    "difficulty": 3,
+    "carries": [
+      "DA_Vayne19",
+      "DA_Draven19"
+    ],
+    "core": [
+      "DA_Olaf19",
+      "DA_Braum19",
+      "DA_Yorick19",
+      "DA_Gnar19",
+      "DA_Zac19",
+      "DA_TwistedFate19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 286,
+      "avgPlacement": 4.41,
+      "top4Rate": 0.5
+    }
+  },
+  {
+    "id": "slayer-amumu",
+    "setId": 19,
+    "name": "Slayer Amumu",
+    "difficulty": 1,
+    "carries": [
+      "DA_Amumu19",
+      "DA_Viego19"
+    ],
+    "core": [
+      "DA_Yone19",
+      "DA_Briar19",
+      "DA_Yasuo19",
+      "DA_Kayn19"
+    ],
+    "flex": [
+      "DA_Camille19",
+      "DA_Garen19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 110,
+      "avgPlacement": 4.38,
+      "top4Rate": 0.56
+    }
+  },
+  {
+    "id": "beach-pop-zac",
+    "setId": 19,
+    "name": "Beach Pop Zac",
+    "difficulty": 3,
+    "carries": [
+      "DA_Zac19",
+      "DA_Graves19"
+    ],
+    "core": [
+      "DA_Taliyah19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Yuumi19",
+      "DA_Illaoi19"
+    ],
+    "flex": [
+      "DA_Pyke19",
+      "DA_Zoe19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 125,
+      "avgPlacement": 4.43,
+      "top4Rate": 0.53
+    }
+  },
+  {
+    "id": "ionic-spark-jinx-gwen",
+    "setId": 19,
+    "name": "Ionic Spark Jinx (Gwen)",
+    "difficulty": 3,
+    "carries": [
+      "DA_Jinx19",
+      "DA_Shyvana19"
+    ],
+    "core": [
+      "DA_Gwen19",
+      "DA_Tibbers19",
+      "DA_Annie19",
+      "DA_Elise19"
+    ],
+    "flex": [
+      "DA_MissFortune19",
+      "DA_Aurora19",
+      "DA_KSante19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 337,
+      "avgPlacement": 4.45,
+      "top4Rate": 0.48
+    }
+  },
+  {
+    "id": "k-da-draven",
+    "setId": 19,
+    "name": "K/DA Draven",
+    "difficulty": 1,
+    "carries": [
+      "DA_Draven19",
+      "DA_Kaisa19"
+    ],
+    "core": [
+      "DA_Braum19",
+      "DA_Gragas19",
+      "DA_Vayne19",
+      "DA_TwistedFate19"
+    ],
+    "flex": [],
+    "level": 8,
+    "stats": {
+      "games": 51,
+      "avgPlacement": 4.41,
+      "top4Rate": 0.47
+    }
+  },
+  {
+    "id": "k-da-ahri-mel",
+    "setId": 19,
+    "name": "K/DA Ahri (Mel)",
+    "difficulty": 2,
+    "carries": [
+      "DA_19_Ahri",
+      "DA_Garen19"
+    ],
+    "core": [
+      "DA_Leona19",
+      "DA_Mel19",
+      "DA_Swain19",
+      "DA_KSante19",
+      "DA_Galio19"
+    ],
+    "flex": [
+      "DA_DrMundo19",
+      "DA_Nidalee19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 86,
+      "avgPlacement": 4.44,
+      "top4Rate": 0.51
+    }
+  },
+  {
+    "id": "k-da-ahri",
+    "setId": 19,
+    "name": "K/DA Ahri",
+    "difficulty": 2,
+    "carries": [
+      "DA_19_Ahri",
+      "DA_Garen19"
+    ],
+    "core": [
+      "DA_Leona19",
+      "DA_Yuumi19",
+      "DA_Galio19",
+      "DA_Lucian19",
+      "DA_Illaoi19",
+      "DA_KSante19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 910,
+      "avgPlacement": 4.51,
+      "top4Rate": 0.48
+    }
+  },
+  {
+    "id": "rock-aurora",
+    "setId": 19,
+    "name": "Rock Aurora",
+    "difficulty": 3,
+    "carries": [
+      "DA_Aurora19",
+      "DA_Alistar19"
+    ],
+    "core": [
+      "DA_Bard19",
+      "DA_Swain19",
+      "DA_Galio19",
+      "DA_Pyke19",
+      "DA_Locke19",
+      "DA_Mel19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 779,
+      "avgPlacement": 4.54,
+      "top4Rate": 0.5
+    }
+  },
+  {
+    "id": "swiftstriker-zeri",
+    "setId": 19,
+    "name": "Swiftstriker Zeri",
+    "difficulty": 2,
+    "carries": [
+      "DA_Zeri19"
+    ],
+    "core": [
+      "DA_Galio19",
+      "DA_Nunu19",
+      "DA_Leona19",
+      "DA_Jax19",
+      "DA_DrMundo19",
+      "DA_Vi19",
+      "DA_Bard19"
+    ],
+    "flex": [
+      "DA_Smeech19",
+      "DA_Rell19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 180,
+      "avgPlacement": 4.56,
+      "top4Rate": 0.48
+    }
+  },
+  {
+    "id": "ionic-spark-jinx",
+    "setId": 19,
+    "name": "Ionic Spark Jinx",
+    "difficulty": 3,
+    "carries": [
+      "DA_Jinx19",
+      "DA_Shyvana19"
+    ],
+    "core": [
+      "DA_Annie19",
+      "DA_Lucian19",
+      "DA_Yuumi19",
+      "DA_Galio19",
+      "DA_Braum19",
+      "DA_Mel19"
+    ],
+    "flex": [
+      "DA_Smeech19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 560,
+      "avgPlacement": 4.59,
+      "top4Rate": 0.49
+    }
+  },
+  {
+    "id": "classical-thresh",
+    "setId": 19,
+    "name": "Classical Thresh",
+    "difficulty": 3,
+    "carries": [
+      "DA_Thresh19",
+      "DA_Jhin19"
+    ],
+    "core": [
+      "DA_Vladimir19",
+      "DA_Nasus19",
+      "DA_Lucian19",
+      "DA_Galio19",
+      "DA_KSante19",
+      "DA_Mel19"
+    ],
+    "flex": [
+      "DA_Smeech19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 551,
+      "avgPlacement": 4.62,
+      "top4Rate": 0.46
+    }
+  },
+  {
+    "id": "heartsteel-aphelios",
+    "setId": 19,
+    "name": "Heartsteel Aphelios",
+    "difficulty": 3,
+    "carries": [
+      "DA_Aphelios19",
+      "DA_Yone19"
+    ],
+    "core": [
+      "DA_KSante19",
+      "DA_Alune19",
+      "DA_Kayn19",
+      "DA_Sett19",
+      "DA_Leona19"
+    ],
+    "flex": [
+      "DA_Ezreal19",
+      "DA_Nunu19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 390,
+      "avgPlacement": 4.72,
+      "top4Rate": 0.45
+    }
+  },
+  {
+    "id": "beach-pop-zac-syndra",
+    "setId": 19,
+    "name": "Beach Pop Zac (Syndra)",
+    "difficulty": 3,
+    "carries": [
+      "DA_Zac19",
+      "DA_Taliyah19"
+    ],
+    "core": [
+      "DA_Taric19",
+      "DA_Renekton19",
+      "DA_Graves19",
+      "DA_Syndra19"
+    ],
+    "flex": [
+      "DA_Zoe19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 45,
+      "avgPlacement": 5.11,
+      "top4Rate": 0.44
+    }
+  },
+  {
+    "id": "k-da-ahri-alune",
+    "setId": 19,
+    "name": "K/DA Ahri (Alune)",
+    "difficulty": 1,
+    "carries": [
+      "DA_19_Ahri",
+      "DA_Garen19"
+    ],
+    "core": [
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Alune19",
+      "DA_Malzahar19",
+      "DA_Yone19"
+    ],
+    "flex": [
+      "DA_Viego19",
+      "DA_DrMundo19",
+      "DA_Nidalee19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 401,
+      "avgPlacement": 4.74,
+      "top4Rate": 0.44
+    }
+  },
+  {
+    "id": "k-da-draven-illaoi",
+    "setId": 19,
+    "name": "K/DA Draven (Illaoi)",
+    "difficulty": 1,
+    "carries": [
+      "DA_Draven19",
+      "DA_Kaisa19"
+    ],
+    "core": [
+      "DA_Braum19",
+      "DA_Gragas19",
+      "DA_Illaoi19"
+    ],
+    "flex": [
+      "DA_Gnar19",
+      "DA_Amumu19",
+      "DA_Vayne19"
+    ],
+    "level": 7,
+    "stats": {
+      "games": 38,
+      "avgPlacement": 5.37,
+      "top4Rate": 0.29
+    }
+  },
+  {
+    "id": "gu-feng-xayah-galio",
+    "setId": 19,
+    "name": "Gu Feng Xayah (Galio)",
+    "difficulty": 3,
+    "carries": [
+      "DA_Xayah19",
+      "DA_Wukong19"
+    ],
+    "core": [
+      "DA_Galio19",
+      "DA_Lucian19",
+      "DA_Yuumi19",
+      "DA_Illaoi19"
+    ],
+    "flex": [
+      "DA_Janna19",
+      "DA_LeeSin19",
+      "DA_Rell19"
+    ],
+    "level": 9,
+    "stats": {
+      "games": 110,
+      "avgPlacement": 4.99,
+      "top4Rate": 0.42
+    }
+  },
+  {
+    "id": "jazz-bard",
+    "setId": 19,
+    "name": "Jazz Bard",
+    "difficulty": 1,
+    "carries": [
+      "DA_Bard19",
+      "DA_Galio19"
+    ],
+    "core": [
+      "DA_Ziggs19",
+      "DA_Lucian19",
+      "DA_Ezreal19",
+      "DA_Swain19",
+      "DA_Tristana19"
+    ],
+    "flex": [],
+    "level": 7,
+    "stats": {
+      "games": 39,
+      "avgPlacement": 5.49,
+      "top4Rate": 0.26
+    }
+  },
+  {
+    "id": "hyperpop-kobuko",
+    "setId": 19,
+    "name": "Hyperpop Kobuko",
+    "difficulty": 2,
+    "carries": [
+      "DA_Kobuko19",
+      "DA_Seraphine19_Indie"
+    ],
+    "core": [
+      "DA_Ziggs19",
+      "DA_Lulu19",
+      "DA_Tristana19",
+      "DA_Swain19",
+      "DA_Teemo19"
+    ],
+    "flex": [
+      "DA_Garen19"
+    ],
+    "level": 8,
+    "stats": {
+      "games": 123,
+      "avgPlacement": 5.02,
+      "top4Rate": 0.38
+    }
+  },
+  {
+    "id": "pentakill-kayle",
+    "setId": 19,
+    "name": "Pentakill Kayle",
+    "difficulty": 3,
+    "carries": [
+      "DA_Kayle19",
+      "DA_Mordekaiser19"
+    ],
+    "core": [
+      "DA_Olaf19",
+      "DA_Yorick19",
+      "DA_Viego19",
+      "DA_Locke19",
+      "DA_Karthus19",
+      "DA_Swain19"
+    ],
+    "flex": [],
+    "level": 9,
+    "stats": {
+      "games": 110,
+      "avgPlacement": 5.18,
+      "top4Rate": 0.38
+    }
+  },
+  {
+    "id": "k-da-evelynn",
+    "setId": 19,
+    "name": "K/DA Evelynn",
+    "difficulty": 2,
+    "carries": [
+      "DA_Evelynn19",
+      "DA_Qiyana19"
+    ],
+    "core": [
+      "DA_Ekko19",
+      "DA_Gragas19",
+      "DA_Kennen19"
+    ],
+    "flex": [
+      "DA_Lillia19",
+      "DA_Leona19"
+    ],
+    "level": 7,
+    "stats": {
+      "games": 70,
+      "avgPlacement": 5.4,
+      "top4Rate": 0.3
+    }
+  }
+]

@@ -60,4 +60,12 @@ export interface Comp {
   core: string[]; // Other must-have units
   flex: string[]; // Replaceable units
   level: number; // Level the comp is complete at, e.g. 8
+  stats?: CompStats; // Present when the comp comes from match data
+}
+
+// How a comp performed in the matches it was built from
+export interface CompStats {
+  games: number; // Boards that played this comp
+  avgPlacement: number; // 1 to 8, lower is better
+  top4Rate: number; // 0 to 1
 }

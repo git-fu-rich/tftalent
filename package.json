@@ -8,7 +8,9 @@
   "scripts": {
     "dev": "npm run dev -w apps/web",
     "import-set": "tsx scripts/import-set.ts",
-    "probe-riot": "tsx scripts/probe-riot.ts"
+    "probe-riot": "tsx scripts/probe-riot.ts",
+    "collect-matches": "tsx scripts/collect-matches.ts",
+    "build-comps": "tsx scripts/build-comps.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
