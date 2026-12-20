@@ -2,7 +2,7 @@
   "meta": {
     "source": "Riot Data Dragon + manual",
     "version": "16.24.1",
-    "fetchedAt": "2026-12-20T07:11:18.076Z"
+    "fetchedAt": "2026-12-20T19:55:30.967Z"
   },
   "champions": {
     "DA_19_Ahri": {
@@ -153,6 +153,7 @@
         "DA_BaronNashor19_UniqueTrait"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_BaronNashor19.png",
+      "teamSlots": 2,
       "unlock": {
         "description": "Collect all 5 members of Baron's ensemble. / Deal 60000 damage with your strongest Malzahar."
       }
@@ -711,6 +712,18 @@
         "DA_Choreographer19"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rakan19.png",
+      "clones": {
+        "count": [
+          2,
+          2,
+          9
+        ],
+        "copies": [
+          "normal",
+          "radiant",
+          "emblem"
+        ]
+      },
       "unlock": {
         "description": "Win 4 combats in a row at Level 8+ / Lose 3 combats in a row at Level 8+"
       }
@@ -1619,7 +1632,8 @@
           "style": "prismatic"
         }
       ],
-      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_KDA19.png"
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_KDA19.png",
+      "countBy": "stars"
     },
     "DA_Malzahar19_UniqueTrait": {
       "id": "DA_Malzahar19_UniqueTrait",
@@ -2035,74 +2049,575 @@
     }
   },
   "items": {
+    "DA_AdaptiveHelm": {
+      "id": "DA_AdaptiveHelm",
+      "setId": 19,
+      "name": "Adaptive Helm",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm.png",
+      "kind": "normal"
+    },
+    "DA_AdaptiveHelm_Radiant": {
+      "id": "DA_AdaptiveHelm_Radiant",
+      "setId": 19,
+      "name": "Radiant Adaptive Helm",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm_Radiant.png",
+      "kind": "radiant"
+    },
     "DA_Arcanist19_Emblem": {
       "id": "DA_Arcanist19_Emblem",
       "setId": 19,
       "name": "Arcanist Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Arcanist19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Arcanist19"
+    },
+    "DA_ArchangelsStaff": {
+      "id": "DA_ArchangelsStaff",
+      "setId": 19,
+      "name": "Archangel's Staff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaff.png",
+      "kind": "normal"
+    },
+    "DA_ArchangelsStaffRadiant": {
+      "id": "DA_ArchangelsStaffRadiant",
+      "setId": 19,
+      "name": "Radiant Archangel's Staff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaffRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_Artifact_AegisOfDawn": {
+      "id": "DA_Artifact_AegisOfDawn",
+      "setId": 19,
+      "name": "Aegis of Dawn",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_AegisOfDawn.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_AegisOfDusk": {
+      "id": "DA_Artifact_AegisOfDusk",
+      "setId": 19,
+      "name": "Aegis of Dusk",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_AegisOfDusk.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_BlightingJewel": {
+      "id": "DA_Artifact_BlightingJewel",
+      "setId": 19,
+      "name": "Blighting Jewel",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_BlightingJewel.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_CappaJuice": {
+      "id": "DA_Artifact_CappaJuice",
+      "setId": 19,
+      "name": "Cappa Juice",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_CappaJuice.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_Dawncore": {
+      "id": "DA_Artifact_Dawncore",
+      "setId": 19,
+      "name": "Dawncore",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Dawncore.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_DeathsDefiance": {
+      "id": "DA_Artifact_DeathsDefiance",
+      "setId": 19,
+      "name": "Death's Defiance",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_DeathsDefiance.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_EternalPact": {
+      "id": "DA_Artifact_EternalPact",
+      "setId": 19,
+      "name": "Eternal Pact",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_EternalPact.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_Fishbones": {
+      "id": "DA_Artifact_Fishbones",
+      "setId": 19,
+      "name": "Fishbones",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Fishbones.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_ForbiddenIdol": {
+      "id": "DA_Artifact_ForbiddenIdol",
+      "setId": 19,
+      "name": "Forbidden Idol",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ForbiddenIdol.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_GamblersBlade": {
+      "id": "DA_Artifact_GamblersBlade",
+      "setId": 19,
+      "name": "Gambler's Blade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GamblersBlade.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_GoldCollector": {
+      "id": "DA_Artifact_GoldCollector",
+      "setId": 19,
+      "name": "Gold Collector",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GoldCollector.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_HellfireHatchet": {
+      "id": "DA_Artifact_HellfireHatchet",
+      "setId": 19,
+      "name": "Hellfire Hatchet",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HellfireHatchet.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_HorizonFocus": {
+      "id": "DA_Artifact_HorizonFocus",
+      "setId": 19,
+      "name": "Horizon Focus",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HorizonFocus.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_Hullcrusher": {
+      "id": "DA_Artifact_Hullcrusher",
+      "setId": 19,
+      "name": "Hullcrusher",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Hullcrusher.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_InfinityForce": {
+      "id": "DA_Artifact_InfinityForce",
+      "setId": 19,
+      "name": "Infinity Force",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_InfinityForce.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_LichBane": {
+      "id": "DA_Artifact_LichBane",
+      "setId": 19,
+      "name": "Lich Bane",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LichBane.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_LightshieldCrest": {
+      "id": "DA_Artifact_LightshieldCrest",
+      "setId": 19,
+      "name": "Lightshield Crest",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LightshieldCrest.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_LudensTempest": {
+      "id": "DA_Artifact_LudensTempest",
+      "setId": 19,
+      "name": "Luden's Tempest",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LudensTempest.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_Manazane": {
+      "id": "DA_Artifact_Manazane",
+      "setId": 19,
+      "name": "Manazane",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Manazane.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_Mittens": {
+      "id": "DA_Artifact_Mittens",
+      "setId": 19,
+      "name": "Mittens",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Mittens.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_MogulsMail": {
+      "id": "DA_Artifact_MogulsMail",
+      "setId": 19,
+      "name": "Mogul's Mail",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_MogulsMail.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_NavoriFlickerblade": {
+      "id": "DA_Artifact_NavoriFlickerblade",
+      "setId": 19,
+      "name": "Flickerblades",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_NavoriFlickerblade.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_RapidFireCannon": {
+      "id": "DA_Artifact_RapidFireCannon",
+      "setId": 19,
+      "name": "Rapid Firecannon",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_RapidFireCannon.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_SeekersArmguard": {
+      "id": "DA_Artifact_SeekersArmguard",
+      "setId": 19,
+      "name": "Seeker's Armguard",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_SeekersArmguard.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_SilvermereDawn": {
+      "id": "DA_Artifact_SilvermereDawn",
+      "setId": 19,
+      "name": "Silvermere Dawn",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_SilvermereDawn.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_StatikkShiv": {
+      "id": "DA_Artifact_StatikkShiv",
+      "setId": 19,
+      "name": "Statikk Shiv",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_StatikkShiv.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_TheIndomitable": {
+      "id": "DA_Artifact_TheIndomitable",
+      "setId": 19,
+      "name": "The Indomitable",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TheIndomitable.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_TitanicHydra": {
+      "id": "DA_Artifact_TitanicHydra",
+      "setId": 19,
+      "name": "Titanic Hydra",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TitanicHydra.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_VoidGauntlet": {
+      "id": "DA_Artifact_VoidGauntlet",
+      "setId": 19,
+      "name": "Void Gauntlet",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_VoidGauntlet.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_WitsEnd": {
+      "id": "DA_Artifact_WitsEnd",
+      "setId": 19,
+      "name": "Wit's End",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_WitsEnd.png",
+      "kind": "artifact"
+    },
+    "DA_Artifact_ZhonyasParadox": {
+      "id": "DA_Artifact_ZhonyasParadox",
+      "setId": 19,
+      "name": "Zhonya's Paradox",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ZhonyasParadox.png",
+      "kind": "artifact"
+    },
+    "DA_Bloodthirster": {
+      "id": "DA_Bloodthirster",
+      "setId": 19,
+      "name": "Bloodthirster",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Bloodthirster.png",
+      "kind": "normal"
+    },
+    "DA_BloodthirsterRadiant": {
+      "id": "DA_BloodthirsterRadiant",
+      "setId": 19,
+      "name": "Radiant Bloodthirster",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BloodthirsterRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_BlueBuff": {
+      "id": "DA_BlueBuff",
+      "setId": 19,
+      "name": "Blue Buff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuff.png",
+      "kind": "normal"
+    },
+    "DA_BlueBuffRadiant": {
+      "id": "DA_BlueBuffRadiant",
+      "setId": 19,
+      "name": "Radiant Blue Buff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuffRadiant.png",
+      "kind": "radiant"
     },
     "DA_Bodyguard19_Emblem": {
       "id": "DA_Bodyguard19_Emblem",
       "setId": 19,
       "name": "Bodyguard Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Bodyguard19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Bodyguard19"
+    },
+    "DA_BrambleVest": {
+      "id": "DA_BrambleVest",
+      "setId": 19,
+      "name": "Bramble Vest",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVest.png",
+      "kind": "normal"
+    },
+    "DA_BrambleVestRadiant": {
+      "id": "DA_BrambleVestRadiant",
+      "setId": 19,
+      "name": "Radiant Bramble Vest",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVestRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_ChaliceOfPower": {
+      "id": "DA_ChaliceOfPower",
+      "setId": 19,
+      "name": "Chalice of Power",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ChaliceOfPower.png",
+      "kind": "support"
     },
     "DA_Choreographer19_Emblem": {
       "id": "DA_Choreographer19_Emblem",
       "setId": 19,
       "name": "Choreographer Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Choreographer19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Choreographer19"
+    },
+    "DA_Crownguard": {
+      "id": "DA_Crownguard",
+      "setId": 19,
+      "name": "Crownguard",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Crownguard.png",
+      "kind": "normal"
+    },
+    "DA_CrownguardRadiant": {
+      "id": "DA_CrownguardRadiant",
+      "setId": 19,
+      "name": "Radiant Crownguard",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_CrownguardRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_Deathblade": {
+      "id": "DA_Deathblade",
+      "setId": 19,
+      "name": "Deathblade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Deathblade.png",
+      "kind": "normal"
+    },
+    "DA_DeathbladeRadiant": {
+      "id": "DA_DeathbladeRadiant",
+      "setId": 19,
+      "name": "Radiant Deathblade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DeathbladeRadiant.png",
+      "kind": "radiant"
     },
     "DA_DemonVision19_Emblem": {
       "id": "DA_DemonVision19_Emblem",
       "setId": 19,
       "name": "Rock Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DemonVision19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_DemonVision19"
+    },
+    "DA_DragonsClaw": {
+      "id": "DA_DragonsClaw",
+      "setId": 19,
+      "name": "Dragon's Claw",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClaw.png",
+      "kind": "normal"
+    },
+    "DA_DragonsClawRadiant": {
+      "id": "DA_DragonsClawRadiant",
+      "setId": 19,
+      "name": "Radiant Dragon's Claw",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClawRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_EdgeOfNight": {
+      "id": "DA_EdgeOfNight",
+      "setId": 19,
+      "name": "Edge of Night",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNight.png",
+      "kind": "normal"
+    },
+    "DA_EdgeOfNightRadiant": {
+      "id": "DA_EdgeOfNightRadiant",
+      "setId": 19,
+      "name": "Radiant Edge of Night",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNightRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_Evenshroud": {
+      "id": "DA_Evenshroud",
+      "setId": 19,
+      "name": "Evenshroud",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Evenshroud.png",
+      "kind": "normal"
+    },
+    "DA_EvenshroudRadiant": {
+      "id": "DA_EvenshroudRadiant",
+      "setId": 19,
+      "name": "Radiant Evenshroud",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EvenshroudRadiant.png",
+      "kind": "radiant"
     },
     "DA_Frontman19_Emblem": {
       "id": "DA_Frontman19_Emblem",
       "setId": 19,
       "name": "Frontman Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Frontman19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Frontman19"
+    },
+    "DA_GargoyleStoneplate": {
+      "id": "DA_GargoyleStoneplate",
+      "setId": 19,
+      "name": "Gargoyle Stoneplate",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate.png",
+      "kind": "normal"
+    },
+    "DA_GargoyleStoneplate_Radiant": {
+      "id": "DA_GargoyleStoneplate_Radiant",
+      "setId": 19,
+      "name": "Radiant Gargoyle Stoneplate",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate_Radiant.png",
+      "kind": "radiant"
+    },
+    "DA_GiantSlayer": {
+      "id": "DA_GiantSlayer",
+      "setId": 19,
+      "name": "Giant Slayer",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer.png",
+      "kind": "normal"
+    },
+    "DA_GiantSlayer_Radiant": {
+      "id": "DA_GiantSlayer_Radiant",
+      "setId": 19,
+      "name": "Radiant Giant Slayer",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer_Radiant.png",
+      "kind": "radiant"
+    },
+    "DA_GuinsoosRageblade": {
+      "id": "DA_GuinsoosRageblade",
+      "setId": 19,
+      "name": "Guinsoo's Rageblade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRageblade.png",
+      "kind": "normal"
+    },
+    "DA_GuinsoosRagebladeRadiant": {
+      "id": "DA_GuinsoosRagebladeRadiant",
+      "setId": 19,
+      "name": "Radiant Guinsoo's Rageblade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRagebladeRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_HandOfJustice": {
+      "id": "DA_HandOfJustice",
+      "setId": 19,
+      "name": "Hand Of Justice",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJustice.png",
+      "kind": "normal"
+    },
+    "DA_HandOfJusticeRadiant": {
+      "id": "DA_HandOfJusticeRadiant",
+      "setId": 19,
+      "name": "Radiant Hand of Justice",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJusticeRadiant.png",
+      "kind": "radiant"
     },
     "DA_Heartsteel19_Emblem": {
       "id": "DA_Heartsteel19_Emblem",
       "setId": 19,
       "name": "Heartsteel Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Heartsteel19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Heartsteel19"
+    },
+    "DA_HextechGunblade": {
+      "id": "DA_HextechGunblade",
+      "setId": 19,
+      "name": "Hextech Gunblade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunblade.png",
+      "kind": "normal"
+    },
+    "DA_HextechGunbladeRadiant": {
+      "id": "DA_HextechGunbladeRadiant",
+      "setId": 19,
+      "name": "Radiant Hextech Gunblade",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunbladeRadiant.png",
+      "kind": "radiant"
     },
     "DA_Hitmaker19_Emblem": {
       "id": "DA_Hitmaker19_Emblem",
       "setId": 19,
       "name": "Hitmaker Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Hitmaker19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Hitmaker19"
+    },
+    "DA_IllBeats19_Emblem": {
+      "id": "DA_IllBeats19_Emblem",
+      "setId": 19,
+      "name": "IllBeats Emblem",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IllBeats19_Emblem.png",
+      "kind": "emblem",
+      "grantsTrait": "DA_Illbeats19"
+    },
+    "DA_InfinityEdge": {
+      "id": "DA_InfinityEdge",
+      "setId": 19,
+      "name": "Infinity Edge",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdge.png",
+      "kind": "normal"
+    },
+    "DA_InfinityEdgeRadiant": {
+      "id": "DA_InfinityEdgeRadiant",
+      "setId": 19,
+      "name": "Radiant Infinity Edge",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdgeRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_IonicSpark": {
+      "id": "DA_IonicSpark",
+      "setId": 19,
+      "name": "Ionic Spark",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSpark.png",
+      "kind": "normal"
     },
     "DA_IonicSpark19_Emblem": {
       "id": "DA_IonicSpark19_Emblem",
       "setId": 19,
       "name": "Ionic Spark Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSpark19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_IonicSpark19"
+    },
+    "DA_IonicSparkRadiant": {
+      "id": "DA_IonicSparkRadiant",
+      "setId": 19,
+      "name": "Radiant Ionic Spark",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSparkRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_Item_Artifact_TalismanOfAscension": {
+      "id": "DA_Item_Artifact_TalismanOfAscension",
+      "setId": 19,
+      "name": "Talisman of Ascension",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Item_Artifact_TalismanOfAscension.png",
+      "kind": "artifact"
     },
     "DA_Jazz19_Emblem": {
       "id": "DA_Jazz19_Emblem",
       "setId": 19,
       "name": "Jazz Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Jazz19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Jazz19"
+    },
+    "DA_JeweledGauntlet": {
+      "id": "DA_JeweledGauntlet",
+      "setId": 19,
+      "name": "Jeweled Gauntlet",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntlet.png",
+      "kind": "normal"
+    },
+    "DA_JeweledGauntletRadiant": {
+      "id": "DA_JeweledGauntletRadiant",
+      "setId": 19,
+      "name": "Radiant Jeweled Gauntlet",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntletRadiant.png",
+      "kind": "radiant"
     },
     "DA_Juggernaut19_Emblem": {
       "id": "DA_Juggernaut19_Emblem",
       "setId": 19,
       "name": "Juggernaut Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Juggernaut19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Juggernaut19"
     },
     "DA_KDA19_Emblem": {
@@ -2110,20 +2625,79 @@
       "setId": 19,
       "name": "K/DA Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KDA19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_KDA19"
+    },
+    "DA_KrakensFury": {
+      "id": "DA_KrakensFury",
+      "setId": 19,
+      "name": "Kraken's Fury",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury.png",
+      "kind": "normal"
+    },
+    "DA_KrakensFury_Radiant": {
+      "id": "DA_KrakensFury_Radiant",
+      "setId": 19,
+      "name": "Radiant Kraken's Fury",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury_Radiant.png",
+      "kind": "radiant"
+    },
+    "DA_LastWhisper": {
+      "id": "DA_LastWhisper",
+      "setId": 19,
+      "name": "Last Whisper",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisper.png",
+      "kind": "normal"
+    },
+    "DA_LastWhisperRadiant": {
+      "id": "DA_LastWhisperRadiant",
+      "setId": 19,
+      "name": "Radiant Last Whisper",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisperRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_Morellonomicon": {
+      "id": "DA_Morellonomicon",
+      "setId": 19,
+      "name": "Morellonomicon",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Morellonomicon.png",
+      "kind": "normal"
+    },
+    "DA_MorellonomiconRadiant": {
+      "id": "DA_MorellonomiconRadiant",
+      "setId": 19,
+      "name": "Radiant Morellonomicon",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_MorellonomiconRadiant.png",
+      "kind": "radiant"
     },
     "DA_Mosher19_Emblem": {
       "id": "DA_Mosher19_Emblem",
       "setId": 19,
       "name": "Slayer Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Mosher19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Mosher19"
+    },
+    "DA_NashorsTooth": {
+      "id": "DA_NashorsTooth",
+      "setId": 19,
+      "name": "Nashor's Tooth",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsTooth.png",
+      "kind": "normal"
+    },
+    "DA_NashorsToothRadiant": {
+      "id": "DA_NashorsToothRadiant",
+      "setId": 19,
+      "name": "Radiant Nashor's Tooth",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsToothRadiant.png",
+      "kind": "radiant"
     },
     "DA_Oceansong19_Emblem": {
       "id": "DA_Oceansong19_Emblem",
       "setId": 19,
       "name": "Beach Pop Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Oceansong19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_OceanSong19"
     },
     "DA_Pentakill19_Emblem": {
@@ -2131,27 +2705,227 @@
       "setId": 19,
       "name": "Pentakill Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Pentakill19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Pentakill19"
+    },
+    "DA_ProtectorsVow": {
+      "id": "DA_ProtectorsVow",
+      "setId": 19,
+      "name": "Protector's Vow",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVow.png",
+      "kind": "normal"
+    },
+    "DA_ProtectorsVowRadiant": {
+      "id": "DA_ProtectorsVowRadiant",
+      "setId": 19,
+      "name": "Radiant Protector's Vow",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVowRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_Quicksilver": {
+      "id": "DA_Quicksilver",
+      "setId": 19,
+      "name": "Quicksilver",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Quicksilver.png",
+      "kind": "normal"
+    },
+    "DA_QuicksilverRadiant": {
+      "id": "DA_QuicksilverRadiant",
+      "setId": 19,
+      "name": "Radiant Quicksilver",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_QuicksilverRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_RabadonsDeathcap": {
+      "id": "DA_RabadonsDeathcap",
+      "setId": 19,
+      "name": "Rabadon's Deathcap",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap.png",
+      "kind": "normal"
+    },
+    "DA_RabadonsDeathcap_Radiant": {
+      "id": "DA_RabadonsDeathcap_Radiant",
+      "setId": 19,
+      "name": "Radiant Rabadon's Deathcap",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap_Radiant.png",
+      "kind": "radiant"
+    },
+    "DA_RanduinsOmen": {
+      "id": "DA_RanduinsOmen",
+      "setId": 19,
+      "name": "Randuin's Omen",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RanduinsOmen.png",
+      "kind": "support"
+    },
+    "DA_RedBuff": {
+      "id": "DA_RedBuff",
+      "setId": 19,
+      "name": "Red Buff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuff.png",
+      "kind": "normal"
+    },
+    "DA_RedBuffRadiant": {
+      "id": "DA_RedBuffRadiant",
+      "setId": 19,
+      "name": "Radiant Red Buff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuffRadiant.png",
+      "kind": "radiant"
     },
     "DA_Renegade19_Emblem": {
       "id": "DA_Renegade19_Emblem",
       "setId": 19,
       "name": "Renegade Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Renegade19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Renegade19"
+    },
+    "DA_SpearOfShojin": {
+      "id": "DA_SpearOfShojin",
+      "setId": 19,
+      "name": "Spear of Shojin",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojin.png",
+      "kind": "normal"
+    },
+    "DA_SpearOfShojinRadiant": {
+      "id": "DA_SpearOfShojinRadiant",
+      "setId": 19,
+      "name": "Radiant Spear of Shojin",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojinRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_SpiritVisage": {
+      "id": "DA_SpiritVisage",
+      "setId": 19,
+      "name": "Spirit Visage",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage.png",
+      "kind": "normal"
+    },
+    "DA_SpiritVisage_Radiant": {
+      "id": "DA_SpiritVisage_Radiant",
+      "setId": 19,
+      "name": "Radiant Spirit Visage",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage_Radiant.png",
+      "kind": "radiant"
+    },
+    "DA_SteadfastHeart": {
+      "id": "DA_SteadfastHeart",
+      "setId": 19,
+      "name": "Steadfast Heart",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeart.png",
+      "kind": "normal"
+    },
+    "DA_SteadfastHeartRadiant": {
+      "id": "DA_SteadfastHeartRadiant",
+      "setId": 19,
+      "name": "Radiant Steadfast Heart",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeartRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_SteraksGage": {
+      "id": "DA_SteraksGage",
+      "setId": 19,
+      "name": "Sterak's Gage",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGage.png",
+      "kind": "normal"
+    },
+    "DA_SteraksGageRadiant": {
+      "id": "DA_SteraksGageRadiant",
+      "setId": 19,
+      "name": "Radiant Sterak's Gage",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGageRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_StrikersFlail": {
+      "id": "DA_StrikersFlail",
+      "setId": 19,
+      "name": "Striker's Flail",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlail.png",
+      "kind": "normal"
+    },
+    "DA_StrikersFlailRadiant": {
+      "id": "DA_StrikersFlailRadiant",
+      "setId": 19,
+      "name": "Radiant Striker's Flail",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlailRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_SunfireCape": {
+      "id": "DA_SunfireCape",
+      "setId": 19,
+      "name": "Sunfire Cape",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape.png",
+      "kind": "normal"
+    },
+    "DA_SunfireCape_Radiant": {
+      "id": "DA_SunfireCape_Radiant",
+      "setId": 19,
+      "name": "Radiant Sunfire Cape",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape_Radiant.png",
+      "kind": "radiant"
     },
     "DA_Swiftstriker19_Emblem": {
       "id": "DA_Swiftstriker19_Emblem",
       "setId": 19,
       "name": "Swiftstriker Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Swiftstriker19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Swiftstriker19"
+    },
+    "DA_TacticiansCape": {
+      "id": "DA_TacticiansCape",
+      "setId": 19,
+      "name": "Tactician's Cape",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TacticiansCape.png",
+      "kind": "normal"
+    },
+    "DA_TacticiansCrown": {
+      "id": "DA_TacticiansCrown",
+      "setId": 19,
+      "name": "Tacticians Crown",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TacticiansCrown.png",
+      "kind": "normal"
+    },
+    "DA_TacticiansShield": {
+      "id": "DA_TacticiansShield",
+      "setId": 19,
+      "name": "Tacticians Shield",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TacticiansShield.png",
+      "kind": "normal"
+    },
+    "DA_ThiefsGloves": {
+      "id": "DA_ThiefsGloves",
+      "setId": 19,
+      "name": "Thief's Gloves",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGloves.png",
+      "kind": "normal"
+    },
+    "DA_ThiefsGlovesRadiant": {
+      "id": "DA_ThiefsGlovesRadiant",
+      "setId": 19,
+      "name": "Radiant Thief's Gloves",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGlovesRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_TitansResolve": {
+      "id": "DA_TitansResolve",
+      "setId": 19,
+      "name": "Titan's Resolve",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve.png",
+      "kind": "normal"
+    },
+    "DA_TitansResolve_Radiant": {
+      "id": "DA_TitansResolve_Radiant",
+      "setId": 19,
+      "name": "Radiant Titan's Resolve",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve_Radiant.png",
+      "kind": "radiant"
     },
     "DA_TrueDamage19_Emblem": {
       "id": "DA_TrueDamage19_Emblem",
       "setId": 19,
       "name": "True Damage Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TrueDamage19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_TrueDamage19"
     },
     "DA_Virtuosos19_Emblem": {
@@ -2159,13 +2933,57 @@
       "setId": 19,
       "name": "Classical Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Virtuosos19_Emblem.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Virtuosos19"
+    },
+    "DA_VoidStaff": {
+      "id": "DA_VoidStaff",
+      "setId": 19,
+      "name": "Void Staff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaff.png",
+      "kind": "normal"
+    },
+    "DA_VoidStaffRadiant": {
+      "id": "DA_VoidStaffRadiant",
+      "setId": 19,
+      "name": "Radiant Void Staff",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaffRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_WarmogsArmor": {
+      "id": "DA_WarmogsArmor",
+      "setId": 19,
+      "name": "Warmog's Armor",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmor.png",
+      "kind": "normal"
+    },
+    "DA_WarmogsArmorRadiant": {
+      "id": "DA_WarmogsArmorRadiant",
+      "setId": 19,
+      "name": "Radiant Warmog's Armor",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmorRadiant.png",
+      "kind": "radiant"
+    },
+    "DA_ZekesHerald": {
+      "id": "DA_ZekesHerald",
+      "setId": 19,
+      "name": "Zeke's Herald",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ZekesHerald.png",
+      "kind": "support"
+    },
+    "DA_ZZRotPortal": {
+      "id": "DA_ZZRotPortal",
+      "setId": 19,
+      "name": "Zz'Rot Portal",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ZZRotPortal.png",
+      "kind": "support"
     },
     "TFT_Emblem_CHANGEME": {
       "id": "TFT_Emblem_CHANGEME",
       "setId": 19,
       "name": "Prodigy Emblem",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/TFT_Emblem_CHANGEME.png",
+      "kind": "emblem",
       "grantsTrait": "DA_Prodigy19"
     }
   }

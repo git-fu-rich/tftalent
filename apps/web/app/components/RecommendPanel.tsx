@@ -1,4 +1,5 @@
-import type { Comp, CompMatch, SetData } from "@tftalent/core";
+import type { Comp, CompMatch, CompStage, SetData } from "@tftalent/core";
+import { useState } from "react";
 import { Icon } from "./Icon";
 import { COST_BORDER } from "./styles";
 
@@ -12,10 +13,11 @@ interface Props {
   matches: CompMatch[];
   data: SetData;
   boardEmpty: boolean;
+  onBoard: Map<string, number>; // Champion id -> how many are on the board
   onAdd: (championId: string) => void;
 }
 
-export function RecommendPanel({ matches, data, boardEmpty, onAdd }: Props) {
+export function RecommendPanel({ matches, data, boardEmpty, onBoard, onAdd }: Props) {
   return (
     <div className="flex flex-col gap-3">
       <p className="text-xs text-neutral-400">
@@ -23,16 +25,39 @@ export function RecommendPanel({ matches, data, boardEmpty, onAdd }: Props) {
       </p>
       {matches.length === 0 && <p className="text-sm text-neutral-500">No comp matches these champions yet.</p>}
       {matches.map((m) => (
-        <CompCard key={m.comp.id} match={m} data={data} showScore={!boardEmpty} onAdd={onAdd} />
+        <CompCard key={m.comp.id} match={m} data={data} showScore={!boardEmpty} onBoard={onBoard} onAdd={onAdd} />
       ))}
     </div>
   );
 }
 
-function CompCard({ match, data, showScore, onAdd }: { match: CompMatch; data: SetData; showScore: boolean; onAdd: (id: string) => void }) {
-  const { comp, score, have, missing } = match;
+// The final board: the stage at the comp's usual level, or else its first real stage
+function finalStage(comp: Comp): CompStage {
+  const real = (comp.stages ?? []).filter((s) => !s.estimated);
+  return (
+    real.find((s) => s.level === comp.level) ??
+    real[0] ?? { level: comp.level, units: [...comp.carries, ...comp.core, ...comp.flex] }
+  );
+}
+
+interface CardProps {
+  match: CompMatch;
+  data: SetData;
+  showScore: boolean;
+  onBoard: Map<string, number>;
+  onAdd: (id: string) => void;
+}
+
+function CompCard({ match, data, showScore, onBoard, onAdd }: CardProps) {
+  const { comp, score } = match;
   const difficulty = DIFFICULTY[comp.difficulty];
   const stats = comp.stats;
+  const stages = comp.stages ?? [];
+  const main = finalStage(comp);
+  const [open, setOpen] = useState(false);
+  const [level, setLevel] = useState(main.level);
+  const shown = open ? (stages.find((s) => s.level === level) ?? main) : main;
+  const have = shown.units.filter((id) => onBoard.has(id)).length;
 
   return (
     <div className="rounded-lg border border-neutral-800 bg-neutral-900 p-3">
@@ -42,9 +67,7 @@ function CompCard({ match, data, showScore, onAdd }: { match: CompMatch; data: S
       </div>
 
       <p className="mb-2 text-xs text-neutral-400">
-        {stats && `Avg #${stats.avgPlacement.toFixed(2)} · Top 4 ${Math.round(stats.top4Rate * 100)}% · `}
-        Level {comp.level}
-        {stats && ` · ${stats.games} games`}
+        {stats && `Avg #${stats.avgPlacement.toFixed(2)} · Top 4 ${Math.round(stats.top4Rate * 100)}% · ${stats.games} games`}
       </p>
 
       {showScore && (
@@ -53,51 +76,71 @@ function CompCard({ match, data, showScore, onAdd }: { match: CompMatch; data: S
         </div>
       )}
 
-      {have.length > 0 && (
-        <UnitRow label="Have" ids={have} data={data} carries={comp.carries} />
+      {open && stages.length > 1 && (
+        <div className="mb-2 flex gap-1">
+          {stages.map((s) => (
+            <button
+              key={s.level}
+              onClick={() => setLevel(s.level)}
+              className={`rounded px-2 py-0.5 text-xs ${s.level === shown.level ? "bg-neutral-700 text-white" : "text-neutral-400 hover:text-white"}`}
+            >
+              Lv {s.level}
+              {s.estimated && " (est.)"}
+            </button>
+          ))}
+        </div>
       )}
-      {missing.length > 0 && (
-        <UnitRow label="Need" ids={missing} data={data} carries={comp.carries} onClick={onAdd} />
+
+      <p className="mb-1 text-xs text-neutral-500">
+        Level {shown.level} board · you have {have}/{shown.units.length}
+        {shown.estimated && " · estimated from the final board"}
+      </p>
+      <UnitRow ids={shown.units} data={data} carries={comp.carries} onBoard={onBoard} onAdd={onAdd} />
+
+      {stages.length > 1 && (
+        <button onClick={() => setOpen(!open)} className="mt-2 text-xs text-sky-400 hover:text-sky-300">
+          {open ? "Hide other levels" : "Show other levels"}
+        </button>
       )}
     </div>
   );
 }
 
 interface UnitRowProps {
-  label: string;
   ids: string[];
   data: SetData;
   carries: string[];
-  onClick?: (id: string) => void;
+  onBoard: Map<string, number>;
+  onAdd: (id: string) => void;
 }
 
-function UnitRow({ label, ids, data, carries, onClick }: UnitRowProps) {
+// Units of a comp: ones already on the board in full colour, missing ones faded and clickable
+function UnitRow({ ids, data, carries, onBoard, onAdd }: UnitRowProps) {
   return (
-    <div className="mb-1 flex items-start gap-2">
-      <span className="w-9 shrink-0 pt-1 text-xs text-neutral-500">{label}</span>
-      <div className="flex flex-wrap gap-1">
-        {ids.map((id) => {
-          const c = data.champions[id];
-          if (!c) return null;
-          const tip = [c.name, carries.includes(id) ? "carry" : "", c.unlock ? `unlock: ${c.unlock.description}` : "", onClick ? "click to add" : ""]
-            .filter(Boolean)
-            .join(" · ");
-          return (
-            <button
-              key={id}
-              onClick={onClick ? () => onClick(id) : undefined}
-              disabled={!onClick}
-              title={tip}
-              className={`relative rounded border-2 ${COST_BORDER[c.cost]} ${carries.includes(id) ? "ring-2 ring-amber-300" : ""} ${
-                onClick ? "opacity-60 hover:opacity-100" : "cursor-default"
-              }`}
-            >
-              <Icon src={c.icon} alt={c.name} size={28} />
-              {c.unlock && <span className="absolute -right-1 -top-1 text-[10px]">🔒</span>}
-            </button>
-          );
-        })}
-      </div>
+    <div className="flex flex-wrap gap-1">
+      {ids.map((id) => {
+        const c = data.champions[id];
+        if (!c) return null;
+        const have = onBoard.has(id);
+        const carry = carries.includes(id);
+        const tip = [c.name, carry ? "carry" : "", c.unlock ? `unlock: ${c.unlock.description}` : "", have ? "on your board" : "click to add"]
+          .filter(Boolean)
+          .join(" · ");
+        return (
+          <button
+            key={id}
+            onClick={have ? undefined : () => onAdd(id)}
+            disabled={have}
+            title={tip}
+            className={`relative rounded border-2 ${COST_BORDER[c.cost]} ${carry ? "ring-2 ring-amber-300" : ""} ${
+              have ? "cursor-default" : "opacity-40 hover:opacity-100"
+            }`}
+          >
+            <Icon src={c.icon} alt={c.name} size={28} />
+            {c.unlock && <span className="absolute -right-1 -top-1 text-[10px]">🔒</span>}
+          </button>
+        );
+      })}
     </div>
   );
 }

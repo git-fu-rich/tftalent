@@ -15,7 +15,7 @@ export interface CompMatch {
 
 // How close a board is to one comp
 export function matchComp(board: BoardUnit[], comp: Comp, data: SetData): CompMatch {
-  const onBoard = new Set(board.map((u) => u.championId));
+  const onBoard = new Set(board.filter((u) => !u.clone).map((u) => u.championId));
   const groups: [string[], number][] = [
     [comp.carries, WEIGHTS.carry],
     [comp.core, WEIGHTS.core],

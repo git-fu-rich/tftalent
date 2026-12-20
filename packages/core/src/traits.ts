@@ -2,18 +2,21 @@ import type { BoardUnit, SetData, TraitBreakpoint } from "./types";
 
 export interface TraitResult {
   traitId: string;
-  count: number; // Number of unique champions with this trait
+  count: number; // Unique champions with this trait, or their total star level for star-counted traits
   active: TraitBreakpoint | null; // Current active tier, null if inactive
   next: TraitBreakpoint | null; // Next tier, null if already at the highest
 }
 
 export function calcTraits(board: BoardUnit[], data: SetData): TraitResult[] {
-  // Trait ID -> set of champion IDs that have it
-  const holders = new Map<string, Set<string>>();
+  // Trait ID -> champion ID -> that champion's highest star level on the board.
+  // Keyed by champion, so two copies of the same champion count once
+  const holders = new Map<string, Map<string, number>>();
 
   for (const unit of board) {
+    if (unit.clone) continue; // Clones add no traits
     const champion = data.champions[unit.championId];
     if (!champion) continue; // Skip unknown champions
+    const star = unit.star ?? 1;
 
     // All traits of this unit: its own plus any granted by emblems
     const unitTraits = new Set(champion.traits);
@@ -23,8 +26,9 @@ export function calcTraits(board: BoardUnit[], data: SetData): TraitResult[] {
     }
 
     for (const traitId of unitTraits) {
-      if (!holders.has(traitId)) holders.set(traitId, new Set());
-      holders.get(traitId)!.add(champion.id);
+      if (!holders.has(traitId)) holders.set(traitId, new Map());
+      const champs = holders.get(traitId)!;
+      champs.set(champion.id, Math.max(champs.get(champion.id) ?? 0, star));
     }
   }
 
@@ -33,7 +37,7 @@ export function calcTraits(board: BoardUnit[], data: SetData): TraitResult[] {
     const trait = data.traits[traitId];
     if (!trait) continue;
 
-    const count = champs.size;
+    const count = trait.countBy === "stars" ? [...champs.values()].reduce((sum, s) => sum + s, 0) : champs.size;
     const steps = [...trait.breakpoints].sort((a, b) => a.minUnits - b.minUnits);
     const active = steps.filter((b) => b.minUnits <= count).at(-1) ?? null;
     const next = steps.find((b) => b.minUnits > count) ?? null;

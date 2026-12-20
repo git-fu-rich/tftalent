@@ -4,7 +4,7 @@
 // Usage: npm run import-set -- 19
 import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-import type { Champion, Item, SetData, Trait, TraitBreakpoint } from "../packages/core/src/types";
+import type { Champion, CloneRule, Item, ItemKind, SetData, Trait, TraitBreakpoint } from "../packages/core/src/types";
 
 const DDRAGON = process.env.DDRAGON_URL ?? "https://ddragon.leagueoflegends.com";
 const LOCALE = "en_US";
@@ -21,10 +21,12 @@ interface DDUnlock {
   conditions?: { description?: string }[];
 }
 
-// Hand-maintained data. Traits are written by name, breakpoints as unit counts
+// Hand-maintained data. Traits are written by name, breakpoints as unit counts.
+// A trait with "countBy": "stars" counts its champions' total star level instead (K/DA in set 19).
+// A champion can take more than one team slot ("teamSlots": 2) or bring clones ("clones")
 interface ManualFile {
-  champions: Record<string, { name: string; traits: string[] }>;
-  traits: Record<string, { name: string; description: string; breakpoints: number[] }>;
+  champions: Record<string, { name: string; traits: string[]; teamSlots?: number; clones?: CloneRule }>;
+  traits: Record<string, { name: string; description: string; breakpoints: number[]; countBy?: "units" | "stars" }>;
 }
 
 async function getJson<T>(url: string): Promise<T> {
@@ -43,6 +45,22 @@ function toBreakpoints(counts: number[]): TraitBreakpoint[] {
   const sorted = [...counts].sort((a, b) => a - b);
   if (sorted.length === 1 && sorted[0] === 1) return [{ minUnits: 1, style: "unique" }];
   return sorted.map((minUnits, i) => ({ minUnits, style: TIER_STYLES[Math.min(i, TIER_STYLES.length - 1)] }));
+}
+
+// Support items of this set: completed items meant for a team's tanks and supports
+const SUPPORT_ITEMS = new Set(["DA_ChaliceOfPower", "DA_RanduinsOmen", "DA_ZekesHerald", "DA_ZZRotPortal"]);
+// Not shown in the item bar: components, consumables, quest and trait reward items
+const NOT_EQUIPPABLE = /Component_|Consumable|PrismaticQuest|Encore|LuckyItemChest|Reforger|Salvager|MasterworkUpgrade|UniqueItem|Heavenscale19_/i;
+
+// Which tab of the item bar an item belongs to, from its ID; null leaves it out
+function itemKind(id: string): ItemKind | null {
+  if (NOT_EQUIPPABLE.test(id)) return null;
+  if (/Artifact/i.test(id)) return "artifact";
+  if (/Emblem/i.test(id)) return "emblem";
+  if (/Radiant/i.test(id)) return "radiant";
+  if (SUPPORT_ITEMS.has(id)) return "support";
+  if (id.startsWith("DA_")) return "normal";
+  return null;
 }
 
 async function main() {
@@ -109,6 +127,7 @@ async function main() {
       description: m.description,
       breakpoints: toBreakpoints(m.breakpoints),
       icon: img(t.image),
+      ...(m.countBy === "stars" ? { countBy: "stars" as const } : {}),
     };
     if (traitIdByName.has(t.name)) warnings.push(`Two traits are named "${t.name}"`);
     traitIdByName.set(t.name, t.id);
@@ -134,19 +153,35 @@ async function main() {
       cost: c.cost,
       traits: traitIds,
       icon: img(c.image, "icon"),
+      ...(m.teamSlots && m.teamSlots !== 1 ? { teamSlots: m.teamSlots } : {}),
+      ...(m.clones ? { clones: m.clones } : {}),
       ...(u
         ? { unlock: { description: description ?? "", ...(u.requiredPlayerLevel ? { minLevel: u.requiredPlayerLevel } : {}) } }
         : {}),
     };
   }
 
-  // Emblems: items named "<Trait name> Emblem"
+  // Items for the item bar, sorted into tabs by their IDs. Components, consumables and quest
+  // items are left out. Emblems are matched to their trait by name ("Heartsteel Emblem")
+  const traitIdByLowerName = new Map([...traitIdByName].map(([name, id]) => [name.toLowerCase(), id]));
   const items: Record<string, Item> = {};
+  const skipped: string[] = [];
   for (const i of Object.values(ddItems.data)) {
-    const match = /^(.+) Emblem$/.exec(i.name);
-    const grantsTrait = match && traitIdByName.get(match[1]);
-    if (!grantsTrait) continue;
-    items[i.id] = { id: i.id, setId, name: i.name, icon: img(i.image), grantsTrait };
+    const kind = itemKind(i.id);
+    if (!kind) {
+      skipped.push(i.id);
+      continue;
+    }
+    let grantsTrait: string | undefined;
+    if (kind === "emblem") {
+      const traitName = /^(.+) Emblem$/i.exec(i.name)?.[1]?.toLowerCase();
+      grantsTrait = traitName ? traitIdByLowerName.get(traitName) : undefined;
+      if (!grantsTrait) {
+        warnings.push(`Emblem "${i.name}" matches no trait`);
+        continue;
+      }
+    }
+    items[i.id] = { id: i.id, setId, name: i.name, icon: img(i.image), kind, ...(grantsTrait ? { grantsTrait } : {}) };
   }
 
   const data: SetData & { meta: { source: string; version: string; fetchedAt: string } } = {
@@ -169,7 +204,9 @@ async function main() {
   console.log(`  Champions: ${Object.keys(champions).length} (${locked} need unlocking)`);
   for (const [cost, n] of [...byCost].sort((a, b) => a[0] - b[0])) console.log(`    ${cost}-cost: ${n}`);
   console.log(`  Traits:    ${Object.keys(traits).length}`);
-  console.log(`  Emblems:   ${Object.keys(items).length}`);
+  const byKind = new Map<string, number>();
+  for (const i of Object.values(items)) byKind.set(i.kind!, (byKind.get(i.kind!) ?? 0) + 1);
+  console.log(`  Items:     ${Object.keys(items).length} (${[...byKind].map(([k, n]) => `${n} ${k}`).join(", ")}), ${skipped.length} left out`);
   console.log(`\nManual file: ${manualPath}${added ? ` (${added} new blank entries added)` : ""}`);
   console.log(`  Champions with traits filled in:    ${filledChamps}/${Object.keys(champions).length}`);
   console.log(`  Traits with breakpoints filled in:  ${filledTraits}/${Object.keys(traits).length}`);

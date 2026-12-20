@@ -1,20 +1,29 @@
 // Turn cached matches (.cache/matches) into comps for the recommender:
 // packages/core/data/set<N>.comps.json.
 // Usage: npm run build-comps            (optional: -- <min games per comp>)
-// By default a comp needs 8 games or 0.3% of all boards, whichever is more: the more data,
-// the higher the bar, so rare one-off boards don't show up as comps
+//
+// Comps are defined from finished boards only: level 8 or higher AND a top 4 placement.
+// Their stats (average placement, top 4 rate) come from every level 8+ board that played
+// them, top 4 or not, so they aren't flattered by only counting winners.
+// Boards below level 8 (players knocked out early, low-level reroll boards) are not used.
+// By default a comp needs 8 finished boards or 0.3% of them, whichever is more.
 import { readdir, readFile, writeFile } from "node:fs/promises";
-import type { Comp, SetData } from "../packages/core/src/types";
+import type { Comp, CompStage, SetData } from "../packages/core/src/types";
 import type { SavedBoard, SavedMatch } from "./collect-matches";
 
 const SET = Number(process.env.SET ?? 19);
-const MIN_UNITS = 7; // Ignore boards that died before they were built
+const MIN_LEVEL = 8; // Boards below this level are left out entirely
+const MAX_FINISHED_PLACEMENT = 4; // Only top 4 boards define what a comp is
 const SIMILARITY = 0.5; // How alike two boards must be to count as the same comp
 const MERGE_SIMILARITY = 0.6; // Groups whose core units are this alike are merged afterwards
 const CORE_SHARE = 0.7; // In at least 70% of a comp's boards -> core unit
 const FLEX_SHARE = 0.35; // In 35-70% -> flex unit
 const MAX_COMPS = 50;
 const PRIOR_GAMES = 100; // Ranking treats every comp as if it also had this many average (4.5) games
+const STAGE_LEVELS = [8, 9, 10]; // Levels to show the comp at, when enough boards reached them
+const MIN_STAGE_BOARDS = 5; // Boards at a level needed to show that level's version
+const EARLY_LEVEL = 6; // The estimated transition board
+const EARLY_MAX_COST = 4; // Units above this cost are rarely held at level 6
 
 // Share of units two sets have in common (Jaccard similarity)
 function similarity(a: Set<string>, b: Set<string>): number {
@@ -24,8 +33,8 @@ function similarity(a: Set<string>, b: Set<string>): number {
 }
 
 interface Cluster {
-  boards: SavedBoard[];
-  counts: Map<string, number>; // Unit -> boards it appears on
+  boards: SavedBoard[]; // Finished boards that define the comp
+  counts: Map<string, number>; // Unit -> finished boards it appears on
 }
 
 // Units on at least half of the cluster's boards: what the comp "is"
@@ -53,19 +62,22 @@ async function main() {
   const data = JSON.parse(await readFile(`packages/core/data/set${SET}.json`, "utf8")) as SetData;
 
   const files = (await readdir(".cache/matches")).filter((f) => f.endsWith(".json"));
-  const boards: SavedBoard[] = [];
+  const lateBoards: SavedBoard[] = []; // Level 8+: used for stats
   for (const f of files) {
     const m = JSON.parse(await readFile(`.cache/matches/${f}`, "utf8")) as SavedMatch;
     if (m.set !== SET) continue;
-    for (const b of m.boards) if (b.units.length >= MIN_UNITS) boards.push(b);
+    for (const b of m.boards) if (b.level >= MIN_LEVEL) lateBoards.push(b);
   }
-  const minGames = Number(process.argv[2] ?? Math.max(8, Math.round(boards.length * 0.003)));
-  console.log(`Matches: ${files.length}, boards used: ${boards.length}, min games per comp: ${minGames}`);
+  const finished = lateBoards.filter((b) => b.placement <= MAX_FINISHED_PLACEMENT);
+  const minGames = Number(process.argv[2] ?? Math.max(8, Math.round(finished.length * 0.003)));
+  console.log(
+    `Matches: ${files.length}, level ${MIN_LEVEL}+ boards: ${lateBoards.length}, finished (top ${MAX_FINISHED_PLACEMENT}): ${finished.length}, min finished boards per comp: ${minGames}`,
+  );
 
-  // Group similar boards. Best placements first, so each group starts from a finished comp
-  boards.sort((a, b) => a.placement - b.placement);
+  // Group similar finished boards. Best placements first, so each group starts from a winning board
+  finished.sort((a, b) => a.placement - b.placement);
   const clusters: Cluster[] = [];
-  for (const board of boards) {
+  for (const board of finished) {
     const units = new Set(board.units.map((u) => u.id));
     let best: Cluster | undefined;
     let bestSim = 0;
@@ -79,6 +91,43 @@ async function main() {
     }
     best.boards.push(board);
     for (const id of units) best.counts.set(id, (best.counts.get(id) ?? 0) + 1);
+  }
+
+  // Grouping goes board by board, so the same comp can end up in two groups. Merge groups whose
+  // core units are nearly the same. Variants (same carry, different units) stay separate comps
+  const signatures = new Map<Cluster, Set<string>>(); // Cached; recomputed when a group changes
+  const sig = (c: Cluster) => {
+    if (!signatures.has(c)) signatures.set(c, signature(c));
+    return signatures.get(c)!;
+  };
+  let merged = 0;
+  for (let i = 0; i < clusters.length; i++) {
+    for (let j = i + 1; j < clusters.length; j++) {
+      if (similarity(sig(clusters[i]), sig(clusters[j])) < MERGE_SIMILARITY) continue;
+      const [a, b] = [clusters[i], clusters[j]];
+      a.boards.push(...b.boards);
+      for (const [id, n] of b.counts) a.counts.set(id, (a.counts.get(id) ?? 0) + n);
+      clusters.splice(j, 1);
+      signatures.delete(a);
+      merged++;
+      j = i; // Group i changed: compare it with the rest again
+    }
+  }
+  if (merged) console.log(`Merged ${merged} duplicate group(s)`);
+
+  const kept = clusters.filter((c) => c.boards.length >= minGames);
+
+  // Stats: every level 8+ board, top 4 or not, counts for the comp it is most like
+  const statsBoards = new Map<Cluster, SavedBoard[]>(kept.map((c) => [c, []]));
+  for (const board of lateBoards) {
+    const units = new Set(board.units.map((u) => u.id));
+    let best: Cluster | undefined;
+    let bestSim = SIMILARITY;
+    for (const c of kept) {
+      const sim = similarity(units, sig(c));
+      if (sim >= bestSim) [best, bestSim] = [c, sim];
+    }
+    if (best) statsBoards.get(best)!.push(board);
   }
 
   // Main carries and main trait of a group: what players would call the comp
@@ -102,34 +151,40 @@ async function main() {
     return { carries, mainTrait };
   }
 
-  // Grouping goes board by board, so the same comp can end up in two groups. Merge groups whose
-  // core units are nearly the same. Variants (same carry, different units) stay separate comps
-  const signatures = new Map<Cluster, Set<string>>(); // Cached; recomputed when a group changes
-  const sig = (c: Cluster) => {
-    if (!signatures.has(c)) signatures.set(c, signature(c));
-    return signatures.get(c)!;
-  };
-  const sameComp = (a: Cluster, b: Cluster) => similarity(sig(a), sig(b)) >= MERGE_SIMILARITY;
-  let merged = 0;
-  for (let i = 0; i < clusters.length; i++) {
-    for (let j = i + 1; j < clusters.length; j++) {
-      if (!sameComp(clusters[i], clusters[j])) continue;
-      const [a, b] = [clusters[i], clusters[j]];
-      a.boards.push(...b.boards);
-      for (const [id, n] of b.counts) a.counts.set(id, (a.counts.get(id) ?? 0) + n);
-      clusters.splice(j, 1);
-      signatures.delete(a);
-      merged++;
-      j = i; // Group i changed: compare it with the rest again
+  // The board at each level: the units most often seen on finished boards of that level,
+  // plus an estimated level 6 transition built from the cheaper, most played units
+  function stages(c: Cluster, carries: string[]): CompStage[] {
+    const result: CompStage[] = [];
+    const share = (id: string) => (c.counts.get(id) ?? 0) / c.boards.length;
+
+    const early = [...c.counts.keys()]
+      .filter((id) => (data.champions[id]?.cost ?? 99) <= EARLY_MAX_COST)
+      .sort((a, b) => {
+        // Carries that are cheap enough come first, then the most played units, then the cheapest
+        const carry = Number(carries.includes(b)) - Number(carries.includes(a));
+        return carry || share(b) - share(a) || (data.champions[a]?.cost ?? 0) - (data.champions[b]?.cost ?? 0);
+      })
+      .slice(0, EARLY_LEVEL);
+    if (early.length === EARLY_LEVEL) result.push({ level: EARLY_LEVEL, units: early, estimated: true });
+
+    for (const level of STAGE_LEVELS) {
+      const atLevel = c.boards.filter((b) => b.level === level);
+      if (atLevel.length < MIN_STAGE_BOARDS) continue;
+      const counts = new Map<string, number>();
+      for (const b of atLevel) for (const u of b.units) counts.set(u.id, (counts.get(u.id) ?? 0) + 1);
+      const size = median(atLevel.map((b) => b.units.length));
+      const units = [...counts]
+        .sort((a, b) => Number(carries.includes(b[0])) - Number(carries.includes(a[0])) || b[1] - a[1])
+        .slice(0, size)
+        .map(([id]) => id);
+      result.push({ level, units });
     }
+    return result;
   }
-  if (merged) console.log(`Merged ${merged} duplicate group(s)`);
 
   const comps: Comp[] = [];
-  for (const c of clusters) {
+  for (const c of kept) {
     const games = c.boards.length;
-    if (games < minGames) continue;
-
     const { carries, mainTrait } = identity(c);
 
     const share = (id: string) => (c.counts.get(id) ?? 0) / games;
@@ -149,7 +204,7 @@ async function main() {
     const hardness = (level >= 9 ? 1 : 0) + (lockedCarry || lockedCore >= 2 ? 1 : 0);
     const difficulty = (Math.min(hardness, 2) + 1) as Comp["difficulty"];
 
-    const placements = c.boards.map((b) => b.placement);
+    const placements = statsBoards.get(c)!.map((b) => b.placement);
     comps.push({
       id: "",
       setId: SET,
@@ -160,10 +215,11 @@ async function main() {
       flex,
       level,
       stats: {
-        games,
-        avgPlacement: Math.round((placements.reduce((s, p) => s + p, 0) / games) * 100) / 100,
-        top4Rate: Math.round((placements.filter((p) => p <= 4).length / games) * 100) / 100,
+        games: placements.length,
+        avgPlacement: Math.round((placements.reduce((s, p) => s + p, 0) / placements.length) * 100) / 100,
+        top4Rate: Math.round((placements.filter((p) => p <= 4).length / placements.length) * 100) / 100,
       },
+      stages: stages(c, carries),
     });
   }
 
@@ -193,12 +249,15 @@ async function main() {
   const file = `packages/core/data/set${SET}.comps.json`;
   await writeFile(file, JSON.stringify(out, null, 2) + "\n");
 
-  console.log(`Comp groups found: ${clusters.length}, with at least ${minGames} games: ${comps.length}\n`);
+  console.log(`Comp groups found: ${clusters.length}, with at least ${minGames} finished boards: ${comps.length}\n`);
   for (const c of out) {
     const s = c.stats!;
-    console.log(`${c.name.padEnd(28)} rank ${rankScore(c).toFixed(2)}  avg ${s.avgPlacement.toFixed(2)}  top4 ${Math.round(s.top4Rate * 100)}%  games ${s.games}  lvl ${c.level}  difficulty ${c.difficulty}`);
+    const levels = c.stages!.map((st) => `${st.level}${st.estimated ? "*" : ""}`).join("/");
+    console.log(
+      `${c.name.padEnd(28)} rank ${rankScore(c).toFixed(2)}  avg ${s.avgPlacement.toFixed(2)}  top4 ${Math.round(s.top4Rate * 100)}%  games ${s.games}  lvl ${c.level}  difficulty ${c.difficulty}  stages ${levels}`,
+    );
   }
-  console.log(`\nSaved ${out.length} comps to ${file}`);
+  console.log(`\n(* = estimated) Saved ${out.length} comps to ${file}`);
 }
 
 main().catch((err) => {

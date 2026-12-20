@@ -1,0 +1,159 @@
+import type { SetData } from "@tftalent/core";
+import { COLS, ROWS, cloneItems, type PlacedUnit } from "./board";
+import { allowDrop, readDrop, startDrag, type DragPayload } from "./dnd";
+import { Icon } from "./Icon";
+
+const HEX_W = 84; // Hex width in px
+const HEX_H = 96; // Hex height in px (pointy top)
+const ROW_STEP = HEX_H * 0.75; // Rows overlap by a quarter of a hex
+const HEX_SHAPE = "polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%)";
+
+// Hex border colour by champion cost
+const COST_COLOR: Record<number, string> = {
+  1: "#a3a3a3",
+  2: "#22c55e",
+  3: "#0ea5e9",
+  4: "#d946ef",
+  5: "#fbbf24",
+  7: "#f43f5e",
+};
+const CLONE_COLOR = "#22d3ee";
+
+// Star colour by level, like the game: bronze, silver, gold
+const STAR_COLOR: Record<number, string> = { 1: "text-amber-600", 2: "text-slate-200", 3: "text-yellow-300" };
+
+interface Props {
+  units: PlacedUnit[];
+  data: SetData;
+  selectedUid: string | null;
+  onSelect: (uid: string | null) => void;
+  onDrop: (payload: DragPayload, row: number, col: number) => void;
+  onDropItem: (uid: string, itemId: string) => void;
+}
+
+export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem }: Props) {
+  const width = COLS * HEX_W + HEX_W / 2;
+  const height = (ROWS - 1) * ROW_STEP + HEX_H + 16; // Extra room for item icons under the last row
+
+  return (
+    <div className="relative mx-auto" style={{ width, height }} onClick={() => onSelect(null)}>
+      {Array.from({ length: ROWS }, (_, row) =>
+        Array.from({ length: COLS }, (_, col) => {
+          const unit = units.find((u) => u.row === row && u.col === col);
+          const left = col * HEX_W + (row % 2 ? HEX_W / 2 : 0);
+          const top = row * ROW_STEP;
+          return (
+            <div
+              key={`${row}-${col}`}
+              data-hex={`${row}-${col}`}
+              className="absolute"
+              style={{ left, top, width: HEX_W, height: HEX_H }}
+              onDragOver={allowDrop}
+              onDrop={(e) => {
+                const payload = readDrop(e);
+                if (!payload) return;
+                e.preventDefault();
+                // An item dropped on a unit goes onto that unit; anything else is placed or moved here
+                if (payload.kind === "item") {
+                  if (unit) onDropItem(unit.uid, payload.itemId);
+                } else {
+                  onDrop(payload, row, col);
+                }
+              }}
+            >
+              {unit ? (
+                <UnitHex
+                  unit={unit}
+                  data={data}
+                  items={unit.clone ? cloneItems(units, unit, data) : unit.itemIds}
+                  selected={unit.uid === selectedUid}
+                  onSelect={onSelect}
+                />
+              ) : (
+                <div className="h-full w-full bg-neutral-800/60" style={{ clipPath: HEX_SHAPE }} />
+              )}
+            </div>
+          );
+        }),
+      )}
+    </div>
+  );
+}
+
+interface UnitHexProps {
+  unit: PlacedUnit;
+  data: SetData;
+  items: string[]; // The unit's items, or for a clone the items it copies
+  selected: boolean;
+  onSelect: (uid: string) => void;
+}
+
+function UnitHex({ unit, data, items, selected, onSelect }: UnitHexProps) {
+  const champ = data.champions[unit.championId];
+  const star = unit.star ?? 1;
+  const slots = champ.teamSlots ?? 1;
+  const border = selected ? "#ffffff" : unit.clone ? CLONE_COLOR : COST_COLOR[champ.cost];
+  return (
+    <div
+      draggable
+      onDragStart={(e) => startDrag(e, { kind: "unit", uid: unit.uid })}
+      onClick={(e) => {
+        e.stopPropagation(); // Don't let the board's click clear the selection we are making
+        onSelect(unit.uid);
+      }}
+      className="relative h-full w-full cursor-pointer"
+      title={unit.clone ? `${champ.name} clone` : slots > 1 ? `${champ.name} (takes ${slots} team slots)` : champ.name}
+      data-clone={unit.clone ? "" : undefined}
+    >
+      {/* Border hex, then the portrait inset inside it. Clones are cyan and see-through */}
+      <div className="absolute inset-0" style={{ clipPath: HEX_SHAPE, background: border }} />
+      <div className="absolute inset-[3px] overflow-hidden bg-neutral-900" style={{ clipPath: HEX_SHAPE }}>
+        {champ.icon && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={champ.icon}
+            alt={champ.name}
+            className={`h-full w-full object-cover ${unit.clone ? "opacity-45 grayscale-[40%]" : ""}`}
+            draggable={false}
+          />
+        )}
+      </div>
+
+      {/* Top: star level, or "Clone" for a clone */}
+      {unit.clone ? (
+        <span className="pointer-events-none absolute inset-x-0 top-1.5 text-center text-[10px] font-bold uppercase leading-none tracking-wide text-cyan-300 [text-shadow:0_0_3px_#000]">
+          Clone
+        </span>
+      ) : (
+        <span
+          className={`pointer-events-none absolute inset-x-0 top-1 text-center text-xs leading-none [text-shadow:0_0_3px_#000] ${STAR_COLOR[star]}`}
+          aria-label={`${star} star`}
+        >
+          {"★".repeat(star)}
+        </span>
+      )}
+
+      {/* A champion that takes more than one team slot gets a small badge */}
+      {!unit.clone && slots > 1 && (
+        <span className="pointer-events-none absolute right-2 top-[30%] rounded bg-black/70 px-1 text-[10px] font-bold text-rose-300">
+          {slots} slots
+        </span>
+      )}
+
+      <span className="pointer-events-none absolute inset-x-0 bottom-5 truncate px-2 text-center text-[11px] font-semibold text-white [text-shadow:0_1px_2px_#000,0_0_4px_#000]">
+        {champ.name}
+      </span>
+
+      {/* Items sit just under the hex. A clone's copied items are faded */}
+      {items.length > 0 && (
+        <div className={`pointer-events-none absolute -bottom-2 left-1/2 flex -translate-x-1/2 gap-0.5 ${unit.clone ? "opacity-60" : ""}`}>
+          {items.map((id, i) => (
+            <div key={i} className="rounded-sm ring-1 ring-black">
+              <Icon src={data.items[id]?.icon ?? ""} alt={data.items[id]?.name ?? id} size={18} />
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

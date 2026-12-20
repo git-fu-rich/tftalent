@@ -17,6 +17,7 @@ export interface Trait {
   description: string;
   breakpoints: TraitBreakpoint[];
   icon: string;
+  countBy?: "units" | "stars"; // What the breakpoints count: champions (default) or their total star level
 }
 
 export interface Champion {
@@ -27,13 +28,25 @@ export interface Champion {
   traits: string[]; // Trait IDs this champion has
   icon: string;
   unlock?: UnlockCondition;
+  teamSlots?: number; // Team slots this champion takes, 1 when left out (Baron Nashor takes 2 in set 19)
+  clones?: CloneRule; // Placeable copies that come with this champion (Rakan in set 19)
 }
+
+// Copies a champion brings onto the board. They take no team slot and add no traits
+export interface CloneRule {
+  count: number[]; // Clones by star level of the champion: [1 star, 2 star, 3 star]
+  copies: ItemKind[]; // Kinds of the champion's items the clones copy
+}
+
+// Which tab of the item bar an item belongs to
+export type ItemKind = "normal" | "emblem" | "artifact" | "radiant" | "support";
 
 export interface Item {
   id: string;
   setId: number;
   name: string;
   icon: string;
+  kind?: ItemKind;
   grantsTrait?: string; // Emblems only: the trait ID granted when equipped
 }
 
@@ -41,6 +54,8 @@ export interface Item {
 export interface BoardUnit {
   championId: string;
   itemIds: string[]; // Up to 3 items
+  star?: number; // 1 to 3, 1 when left out
+  clone?: boolean; // A clone brought by another unit, not a champion of its own
 }
 
 // All data for one set, keyed by ID
@@ -61,6 +76,14 @@ export interface Comp {
   flex: string[]; // Replaceable units
   level: number; // Level the comp is complete at, e.g. 8
   stats?: CompStats; // Present when the comp comes from match data
+  stages?: CompStage[]; // The board at different levels, lowest level first
+}
+
+// What a comp looks like at one level
+export interface CompStage {
+  level: number;
+  units: string[]; // Champion IDs, most important first
+  estimated?: boolean; // True when guessed from the final board rather than seen in matches
 }
 
 // How a comp performed in the matches it was built from
