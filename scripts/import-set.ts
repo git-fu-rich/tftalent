@@ -69,7 +69,7 @@ async function main() {
   const warnings: string[] = [];
 
   // Data Dragon only carries the live set: make sure it is the one asked for
-  const wrongSet = Object.keys(ddChampions.data).filter((id) => !id.includes(`_${setId}_`));
+  const wrongSet = Object.keys(ddChampions.data).filter((id) => !id.includes(String(setId)));
   if (wrongSet.length === Object.keys(ddChampions.data).length) {
     console.error(`Data Dragon does not hold set ${setId} (e.g. ${wrongSet[0]}).`);
     process.exit(1);
