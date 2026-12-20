@@ -49,3 +49,15 @@ export interface SetData {
   traits: Record<string, Trait>;
   items: Record<string, Item>;
 }
+
+// A target end-game team
+export interface Comp {
+  id: string; // e.g. "heartsteel-yone"
+  setId: number;
+  name: string; // e.g. "Heartsteel Yone"
+  difficulty: 1 | 2 | 3; // 1 = easy, 3 = hard
+  carries: string[]; // Main carries (champion IDs)
+  core: string[]; // Other must-have units
+  flex: string[]; // Replaceable units
+  level: number; // Level the comp is complete at, e.g. 8
+}
