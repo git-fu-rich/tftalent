@@ -2,7 +2,7 @@
   "meta": {
     "source": "Riot Data Dragon + manual",
     "version": "16.24.1",
-    "fetchedAt": "2026-12-20T06:25:35.691Z"
+    "fetchedAt": "2026-12-20T07:11:18.076Z"
   },
   "champions": {
     "DA_19_Ahri": {
@@ -10,7 +10,10 @@
       "setId": 19,
       "name": "Ahri",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Choreographer19",
+        "DA_KDA19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_19_Ahri.png"
     },
     "DA_Akali_TrueDamage19": {
@@ -18,7 +21,10 @@
       "setId": 19,
       "name": "Akali",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Akali_TrueDamage19_UniqueTrait",
+        "DA_TrueDamage19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19.png",
       "unlock": {
         "description": "Earn 320 True Damage Bling without K/DA Akali unlocked."
@@ -29,7 +35,9 @@
       "setId": 19,
       "name": "Akali",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_KDA19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_AkaliKDA19.png",
       "unlock": {
         "description": "12 unique star levels of K/DA without True Damage Akali unlocked."
@@ -40,7 +48,9 @@
       "setId": 19,
       "name": "Alistar",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Alistar19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alistar19.png",
       "unlock": {
         "description": "A Chain Vest equipped to a Caster or Marksman.",
@@ -52,7 +62,11 @@
       "setId": 19,
       "name": "Alune",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Heartsteel19",
+        "DA_Manager19",
+        "DA_Prodigy19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alune19.png",
       "unlock": {
         "description": "4 unique Heartsteel or Prodigy champions.",
@@ -64,7 +78,9 @@
       "setId": 19,
       "name": "Amumu",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Amumu19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19.png"
     },
     "DA_Annie19": {
@@ -72,7 +88,11 @@
       "setId": 19,
       "name": "Annie",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_IonicSpark19",
+        "DA_Juggernaut19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19.png"
     },
     "DA_Aphelios19": {
@@ -80,7 +100,9 @@
       "setId": 19,
       "name": "Aphelios",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Heartsteel19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aphelios19.png",
       "unlock": {
         "description": "2-star Alune or Yone."
@@ -91,7 +113,10 @@
       "setId": 19,
       "name": "Ashe",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ashe19.png",
       "unlock": {
         "description": "A Beach Pop champion with 2 items."
@@ -102,7 +127,10 @@
       "setId": 19,
       "name": "Aurora",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_IonicSpark19",
+        "DA_Renegade19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aurora19.png"
     },
     "DA_Bard19": {
@@ -110,7 +138,10 @@
       "setId": 19,
       "name": "Bard",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Jazz19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19.png"
     },
     "DA_BaronNashor19": {
@@ -118,7 +149,9 @@
       "setId": 19,
       "name": "Baron Nashor",
       "cost": 7,
-      "traits": [],
+      "traits": [
+        "DA_BaronNashor19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_BaronNashor19.png",
       "unlock": {
         "description": "Collect all 5 members of Baron's ensemble. / Deal 60000 damage with your strongest Malzahar."
@@ -129,7 +162,10 @@
       "setId": 19,
       "name": "Braum",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Illbeats19",
+        "DA_Juggernaut19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19.png"
     },
     "DA_Briar19": {
@@ -137,7 +173,10 @@
       "setId": 19,
       "name": "Briar",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_IonicSpark19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Briar19.png"
     },
     "DA_Camille19": {
@@ -145,7 +184,10 @@
       "setId": 19,
       "name": "Camille",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_DemonVision19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Camille19.png"
     },
     "DA_Draven19": {
@@ -153,7 +195,10 @@
       "setId": 19,
       "name": "Draven",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Illbeats19",
+        "DA_Trickshot19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19.png"
     },
     "DA_DrMundo19": {
@@ -161,7 +206,10 @@
       "setId": 19,
       "name": "Dr. Mundo",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Manager19",
+        "DA_DrMundo19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_DrMundo19.png"
     },
     "DA_Ekko19": {
@@ -169,7 +217,11 @@
       "setId": 19,
       "name": "Ekko",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Juggernaut19",
+        "DA_Prodigy19",
+        "DA_TrueDamage19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19.png"
     },
     "DA_Elise19": {
@@ -177,7 +229,10 @@
       "setId": 19,
       "name": "Elise",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Frontman19",
+        "DA_IonicSpark19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Elise19.png"
     },
     "DA_Evelynn19": {
@@ -185,7 +240,10 @@
       "setId": 19,
       "name": "Evelynn",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_KDA19",
+        "DA_Renegade19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19.png",
       "unlock": {
         "description": "3 unique K/DA or Renegade champions."
@@ -196,7 +254,10 @@
       "setId": 19,
       "name": "Ezreal",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Encore19",
+        "DA_Heartsteel19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ezreal19.png"
     },
     "DA_Galio19": {
@@ -204,7 +265,10 @@
       "setId": 19,
       "name": "Galio",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Frontman19",
+        "DA_Jazz19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19.png"
     },
     "DA_Garen19": {
@@ -212,7 +276,10 @@
       "setId": 19,
       "name": "Garen",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Choreographer19",
+        "DA_Garen19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Garen19.png"
     },
     "DA_Gnar19": {
@@ -220,7 +287,10 @@
       "setId": 19,
       "name": "Gnar",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Pentakill19",
+        "DA_Trickshot19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19.png"
     },
     "DA_Gragas19": {
@@ -228,7 +298,10 @@
       "setId": 19,
       "name": "Gragas",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Juggernaut19",
+        "DA_KDA19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19.png"
     },
     "DA_Graves19": {
@@ -236,7 +309,10 @@
       "setId": 19,
       "name": "Graves",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Renegade19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19.png"
     },
     "DA_Gwen19": {
@@ -244,7 +320,10 @@
       "setId": 19,
       "name": "Gwen",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_IonicSpark19",
+        "DA_Gwen19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19.png",
       "unlock": {
         "description": "Ionic Spark fans cheer 250 times."
@@ -255,7 +334,10 @@
       "setId": 19,
       "name": "Illaoi",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Frontman19",
+        "DA_Illbeats19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Illaoi19.png"
     },
     "DA_Janna19": {
@@ -263,7 +345,11 @@
       "setId": 19,
       "name": "Janna",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Heavenscale19",
+        "DA_Prodigy19",
+        "DA_Janna19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Janna19.png",
       "unlock": {
         "description": "Earn 25 interest while fielding Xayah."
@@ -274,7 +360,11 @@
       "setId": 19,
       "name": "Jax",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_EDM19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19.png"
     },
     "DA_Jhin19": {
@@ -282,7 +372,10 @@
       "setId": 19,
       "name": "Jhin",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Virtuosos19",
+        "DA_Encore19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jhin19.png"
     },
     "DA_Jinx19": {
@@ -290,7 +383,10 @@
       "setId": 19,
       "name": "Jinx",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Hitmaker19",
+        "DA_IonicSpark19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jinx19.png",
       "unlock": {
         "description": "3 items on an Ionic Spark or Hitmaker champion.",
@@ -302,7 +398,10 @@
       "setId": 19,
       "name": "Kai'Sa",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_KDA19",
+        "DA_Trickshot19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19.png"
     },
     "DA_Karthus19": {
@@ -310,7 +409,10 @@
       "setId": 19,
       "name": "Karthus",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_Pentakill19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Karthus19.png"
     },
     "DA_Katarina19": {
@@ -318,7 +420,10 @@
       "setId": 19,
       "name": "Katarina",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Virtuosos19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Katarina19.png"
     },
     "DA_Kayle19": {
@@ -326,7 +431,10 @@
       "setId": 19,
       "name": "Kayle",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Pentakill19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayle19.png",
       "unlock": {
         "description": "4 unique Pentakill or Swiftstriker champions.",
@@ -338,7 +446,10 @@
       "setId": 19,
       "name": "Kayn",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Heartsteel19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayn19.png"
     },
     "DA_Kennen19": {
@@ -346,7 +457,10 @@
       "setId": 19,
       "name": "Kennen",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_TrueDamage19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19.png"
     },
     "DA_Kobuko19": {
@@ -354,7 +468,10 @@
       "setId": 19,
       "name": "Kobuko",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Frontman19",
+        "DA_GlitterBomb19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kobuko19.png",
       "unlock": {
         "description": "2-star Ziggs with 1 item"
@@ -365,7 +482,10 @@
       "setId": 19,
       "name": "K'Sante",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_Heartsteel19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19.png"
     },
     "DA_LeeSin19": {
@@ -373,7 +493,9 @@
       "setId": 19,
       "name": "Lee Sin",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Heavenscale19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_LeeSin19.png",
       "unlock": {
         "description": "Deal 40 player damage while fielding Xayah."
@@ -384,7 +506,11 @@
       "setId": 19,
       "name": "Leona",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_KDA19",
+        "DA_Manager19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19.png"
     },
     "DA_Lillia19": {
@@ -392,7 +518,10 @@
       "setId": 19,
       "name": "Lillia",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_KDA19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19.png"
     },
     "DA_Locke19": {
@@ -400,7 +529,10 @@
       "setId": 19,
       "name": "Locke",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_DemonVision19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Locke19.png"
     },
     "DA_Lucian19": {
@@ -408,7 +540,11 @@
       "setId": 19,
       "name": "Lucian",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Encore19",
+        "DA_Hitmaker19",
+        "DA_Jazz19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lucian19.png"
     },
     "DA_Lulu19": {
@@ -416,7 +552,10 @@
       "setId": 19,
       "name": "Lulu",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Choreographer19",
+        "DA_GlitterBomb19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19.png",
       "unlock": {
         "description": "Have your Hyperpop champions cast 10 times with the trait active."
@@ -427,7 +566,10 @@
       "setId": 19,
       "name": "Lux",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_IonicSpark19",
+        "DA_Prodigy19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19.png"
     },
     "DA_Malzahar19": {
@@ -435,7 +577,10 @@
       "setId": 19,
       "name": "Malzahar",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Malzahar19_UniqueTrait",
+        "DA_Prodigy19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Malzahar19.png"
     },
     "DA_Mel19": {
@@ -443,7 +588,10 @@
       "setId": 19,
       "name": "Mel",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_RnB19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19.png"
     },
     "DA_MissFortune19": {
@@ -451,7 +599,10 @@
       "setId": 19,
       "name": "Miss Fortune",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_MissFortune19_UniqueTrait",
+        "DA_Hitmaker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_MissFortune19.png"
     },
     "DA_Mordekaiser19": {
@@ -459,7 +610,9 @@
       "setId": 19,
       "name": "Mordekaiser",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Pentakill19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mordekaiser19.png",
       "unlock": {
         "description": "9 unique star levels of Pentakill."
@@ -470,7 +623,10 @@
       "setId": 19,
       "name": "Nasus",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_Virtuosos19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19.png"
     },
     "DA_Neeko19": {
@@ -478,7 +634,11 @@
       "setId": 19,
       "name": "Neeko",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Encore19",
+        "DA_KDA19",
+        "DA_Prodigy19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Neeko19.png"
     },
     "DA_Nidalee19": {
@@ -486,7 +646,10 @@
       "setId": 19,
       "name": "Nidalee",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Choreographer19",
+        "DA_Nidalee19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nidalee19.png"
     },
     "DA_Nunu19": {
@@ -494,7 +657,10 @@
       "setId": 19,
       "name": "Nunu & Willump",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Nunu19_UniqueTrait",
+        "DA_Frontman19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nunu19.png"
     },
     "DA_Olaf19": {
@@ -502,7 +668,11 @@
       "setId": 19,
       "name": "Olaf",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Juggernaut19",
+        "DA_Pentakill19",
+        "DA_DemonVision19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Olaf19.png"
     },
     "DA_Pyke19": {
@@ -510,7 +680,10 @@
       "setId": 19,
       "name": "Pyke",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Renegade19",
+        "DA_DemonVision19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Pyke19.png",
       "unlock": {
         "description": "Have 85 or more gold at the end of combat.",
@@ -522,7 +695,10 @@
       "setId": 19,
       "name": "Qiyana",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Renegade19",
+        "DA_TrueDamage19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19.png"
     },
     "DA_Rakan19": {
@@ -530,7 +706,10 @@
       "setId": 19,
       "name": "Rakan",
       "cost": 7,
-      "traits": [],
+      "traits": [
+        "DA_Rakan19_UniqueTrait",
+        "DA_Choreographer19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rakan19.png",
       "unlock": {
         "description": "Win 4 combats in a row at Level 8+ / Lose 3 combats in a row at Level 8+"
@@ -541,7 +720,10 @@
       "setId": 19,
       "name": "Rell",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Rell19_UniqueTrait",
+        "DA_RnB19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Rell19.png"
     },
     "DA_RenataGlasc19": {
@@ -549,7 +731,10 @@
       "setId": 19,
       "name": "Renata Glasc",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Choreographer19",
+        "DA_Virtuosos19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_RenataGlasc19.png"
     },
     "DA_Renekton19": {
@@ -557,7 +742,10 @@
       "setId": 19,
       "name": "Renekton",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Frontman19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Renekton19.png"
     },
     "DA_Samira19": {
@@ -565,7 +753,11 @@
       "setId": 19,
       "name": "Samira",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Virtuosos19",
+        "DA_Renegade19",
+        "DA_Trickshot19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Samira19.png",
       "unlock": {
         "description": "2 items on a Classical, Renegade, or Trickshot champion."
@@ -576,7 +768,10 @@
       "setId": 19,
       "name": "Senna",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Hitmaker19",
+        "DA_TrueDamage19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19.png"
     },
     "DA_Seraphine19_Indie": {
@@ -584,7 +779,9 @@
       "setId": 19,
       "name": "Seraphine",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Seraphine19_IndieTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie.png",
       "unlock": {
         "description": "Reroll 4 times before Stage 2 Carousel."
@@ -595,7 +792,10 @@
       "setId": 19,
       "name": "Sett",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Frontman19",
+        "DA_Heartsteel19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19.png"
     },
     "DA_Shyvana19": {
@@ -603,7 +803,10 @@
       "setId": 19,
       "name": "Shyvana",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Frontman19",
+        "DA_IonicSpark19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Shyvana19.png"
     },
     "DA_Smeech19": {
@@ -611,7 +814,10 @@
       "setId": 19,
       "name": "Smeech",
       "cost": 7,
-      "traits": [],
+      "traits": [
+        "DA_Jazz19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Smeech19.png",
       "unlock": {
         "description": "Activate 9 or more non-unique traits.",
@@ -623,7 +829,10 @@
       "setId": 19,
       "name": "Sona",
       "cost": 7,
-      "traits": [],
+      "traits": [
+        "DA_Collab19",
+        "DA_Sona19_UniqueTrait"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sona19.png",
       "unlock": {
         "description": "Collab champions are inspired 20 times during player combat.",
@@ -635,7 +844,11 @@
       "setId": 19,
       "name": "Swain",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_Frontman19",
+        "DA_DemonVision19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19.png"
     },
     "DA_Syndra19": {
@@ -643,7 +856,10 @@
       "setId": 19,
       "name": "Syndra",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Choreographer19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Syndra19.png"
     },
     "DA_Taliyah19": {
@@ -651,7 +867,10 @@
       "setId": 19,
       "name": "Taliyah",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Encore19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taliyah19.png",
       "unlock": {
         "description": "A champion of each cost starts in a Beach Pop hex."
@@ -662,7 +881,10 @@
       "setId": 19,
       "name": "Taric",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Juggernaut19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taric19.png"
     },
     "DA_Teemo19": {
@@ -670,7 +892,10 @@
       "setId": 19,
       "name": "Teemo",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Teemo19_UniqueTrait",
+        "DA_GlitterBomb19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19.png",
       "unlock": {
         "description": "Collect 900 Hyperpop Hype."
@@ -681,7 +906,10 @@
       "setId": 19,
       "name": "Thresh",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Virtuosos19",
+        "DA_Frontman19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Thresh19.png",
       "unlock": {
         "description": "Enemies spend 275 seconds Captivated by Classical."
@@ -692,7 +920,10 @@
       "setId": 19,
       "name": "Tibbers",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Bodyguard19",
+        "DA_IonicSpark19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19.png",
       "unlock": {
         "description": "2-star Annie holding 1 item."
@@ -703,7 +934,10 @@
       "setId": 19,
       "name": "Tristana",
       "cost": 2,
-      "traits": [],
+      "traits": [
+        "DA_Hitmaker19",
+        "DA_GlitterBomb19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19.png",
       "unlock": {
         "description": "Get 5 kills with Hyperpop active."
@@ -714,7 +948,10 @@
       "setId": 19,
       "name": "Twisted Fate",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_TwistedFate19_UniqueTrait",
+        "DA_Trickshot19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19.png"
     },
     "DA_Varus19": {
@@ -722,7 +959,10 @@
       "setId": 19,
       "name": "Varus",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Encore19",
+        "DA_DemonVision19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Varus19.png"
     },
     "DA_Vayne19": {
@@ -730,7 +970,10 @@
       "setId": 19,
       "name": "Vayne",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_DemonVision19",
+        "DA_Trickshot19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19.png",
       "unlock": {
         "description": "5 unique star levels of Rock or Trickshot.",
@@ -742,7 +985,10 @@
       "setId": 19,
       "name": "Vi",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_EDM19",
+        "DA_Juggernaut19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19.png"
     },
     "DA_Viego19": {
@@ -750,7 +996,11 @@
       "setId": 19,
       "name": "Viego",
       "cost": 3,
-      "traits": [],
+      "traits": [
+        "DA_Choreographer19",
+        "DA_Pentakill19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19.png"
     },
     "DA_Vladimir19": {
@@ -758,7 +1008,10 @@
       "setId": 19,
       "name": "Vladimir",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_Virtuosos19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19.png",
       "unlock": {
         "description": "Only 1 champion in the 2 front rows of the battlefield.",
@@ -770,7 +1023,9 @@
       "setId": 19,
       "name": "Wukong",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Heavenscale19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Wukong19.png",
       "unlock": {
         "description": "Allies deal 25000 damage while fielding Xayah."
@@ -781,7 +1036,10 @@
       "setId": 19,
       "name": "Xayah",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Heavenscale19",
+        "DA_Hitmaker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Xayah19.png"
     },
     "DA_Yasuo19": {
@@ -789,7 +1047,10 @@
       "setId": 19,
       "name": "Yasuo",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Mosher19",
+        "DA_TrueDamage19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19.png",
       "unlock": {
         "description": "6 unique star levels of True Damage or Slayer champions.",
@@ -801,7 +1062,10 @@
       "setId": 19,
       "name": "Yone",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Heartsteel19",
+        "DA_Mosher19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19.png"
     },
     "DA_Yorick19": {
@@ -809,7 +1073,10 @@
       "setId": 19,
       "name": "Yorick",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Juggernaut19",
+        "DA_Pentakill19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19.png"
     },
     "DA_Yunara19": {
@@ -817,7 +1084,10 @@
       "setId": 19,
       "name": "Yunara",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_IonicSpark19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yunara19.png"
     },
     "DA_Yuumi19": {
@@ -825,7 +1095,10 @@
       "setId": 19,
       "name": "Yuumi",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_Encore19",
+        "DA_Illbeats19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19.png"
     },
     "DA_Zac19": {
@@ -833,7 +1106,10 @@
       "setId": 19,
       "name": "Zac",
       "cost": 4,
-      "traits": [],
+      "traits": [
+        "DA_OceanSong19",
+        "DA_Juggernaut19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19.png",
       "unlock": {
         "description": "5 unique Beach Pop or Juggernaut champions.",
@@ -845,7 +1121,10 @@
       "setId": 19,
       "name": "Zeri",
       "cost": 5,
-      "traits": [],
+      "traits": [
+        "DA_Zeri19_UniqueTrait",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zeri19.png"
     },
     "DA_Ziggs19": {
@@ -853,7 +1132,11 @@
       "setId": 19,
       "name": "Ziggs",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_GlitterBomb19",
+        "DA_Swiftstriker19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ziggs19.png"
     },
     "DA_Zoe19": {
@@ -861,7 +1144,10 @@
       "setId": 19,
       "name": "Zoe",
       "cost": 1,
-      "traits": [],
+      "traits": [
+        "DA_Arcanist19",
+        "DA_OceanSong19"
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zoe19.png"
     }
   },
@@ -871,7 +1157,12 @@
       "setId": 19,
       "name": "Freestyle",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Akali_TrueDamage19_UniqueTrait.png"
     },
     "DA_Alistar19_UniqueTrait": {
@@ -879,7 +1170,12 @@
       "setId": 19,
       "name": "Country",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Alistar19_UniqueTrait.png"
     },
     "DA_Amumu19_UniqueTrait": {
@@ -887,7 +1183,12 @@
       "setId": 19,
       "name": "Emo",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Amumu19_UniqueTrait.png"
     },
     "DA_Arcanist19": {
@@ -895,7 +1196,20 @@
       "setId": 19,
       "name": "Arcanist",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 6,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Arcanist19.png"
     },
     "DA_BaronNashor19_UniqueTrait": {
@@ -903,7 +1217,12 @@
       "setId": 19,
       "name": "One Monster Band",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_BaronNashor19_UniqueTrait.png"
     },
     "DA_Bodyguard19": {
@@ -911,7 +1230,20 @@
       "setId": 19,
       "name": "Bodyguard",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 6,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Bodyguard19.png"
     },
     "DA_Choreographer19": {
@@ -919,7 +1251,24 @@
       "setId": 19,
       "name": "Choreographer",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        },
+        {
+          "minUnits": 5,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Choreographer19.png"
     },
     "DA_Collab19": {
@@ -927,7 +1276,16 @@
       "setId": 19,
       "name": "Collab",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 5,
+          "style": "silver"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Collab19.png"
     },
     "DA_DemonVision19": {
@@ -935,7 +1293,24 @@
       "setId": 19,
       "name": "Rock",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 5,
+          "style": "gold"
+        },
+        {
+          "minUnits": 7,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_DemonVision19.png"
     },
     "DA_DrMundo19_UniqueTrait": {
@@ -943,7 +1318,12 @@
       "setId": 19,
       "name": "Record Mogul",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_DrMundo19_UniqueTrait.png"
     },
     "DA_EDM19": {
@@ -951,7 +1331,12 @@
       "setId": 19,
       "name": "EDM",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_EDM19.png"
     },
     "DA_Encore19": {
@@ -959,7 +1344,16 @@
       "setId": 19,
       "name": "Encore",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Encore19.png"
     },
     "DA_Frontman19": {
@@ -967,7 +1361,20 @@
       "setId": 19,
       "name": "Frontman",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 6,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Frontman19.png"
     },
     "DA_Garen19_UniqueTrait": {
@@ -975,7 +1382,12 @@
       "setId": 19,
       "name": "Synthwave",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Garen19_UniqueTrait.png"
     },
     "DA_GlitterBomb19": {
@@ -983,7 +1395,24 @@
       "setId": 19,
       "name": "Hyperpop",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        },
+        {
+          "minUnits": 5,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_GlitterBomb19.png"
     },
     "DA_Gwen19_UniqueTrait": {
@@ -991,7 +1420,12 @@
       "setId": 19,
       "name": "Melodic Heart",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Gwen19_UniqueTrait.png"
     },
     "DA_Heartsteel19": {
@@ -999,7 +1433,24 @@
       "setId": 19,
       "name": "Heartsteel",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 5,
+          "style": "gold"
+        },
+        {
+          "minUnits": 7,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Heartsteel19.png"
     },
     "DA_Heavenscale19": {
@@ -1007,7 +1458,20 @@
       "setId": 19,
       "name": "Gu Feng",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Heavenscale19.png"
     },
     "DA_Hitmaker19": {
@@ -1015,7 +1479,16 @@
       "setId": 19,
       "name": "Hitmaker",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Hitmaker19.png"
     },
     "DA_Illbeats19": {
@@ -1023,7 +1496,20 @@
       "setId": 19,
       "name": "Illbeats",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Illbeats19.png"
     },
     "DA_IonicSpark19": {
@@ -1031,7 +1517,20 @@
       "setId": 19,
       "name": "Ionic Spark",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 5,
+          "style": "silver"
+        },
+        {
+          "minUnits": 7,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_IonicSpark19.png"
     },
     "DA_Janna19_UniqueTrait": {
@@ -1039,7 +1538,12 @@
       "setId": 19,
       "name": "Windblessed",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Janna19_UniqueTrait.png"
     },
     "DA_Jazz19": {
@@ -1047,7 +1551,20 @@
       "setId": 19,
       "name": "Jazz",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Jazz19.png"
     },
     "DA_Juggernaut19": {
@@ -1055,7 +1572,20 @@
       "setId": 19,
       "name": "Juggernaut",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 6,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Juggernaut19.png"
     },
     "DA_KDA19": {
@@ -1063,7 +1593,32 @@
       "setId": 19,
       "name": "K/DA",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 5,
+          "style": "silver"
+        },
+        {
+          "minUnits": 7,
+          "style": "gold"
+        },
+        {
+          "minUnits": 10,
+          "style": "prismatic"
+        },
+        {
+          "minUnits": 13,
+          "style": "prismatic"
+        },
+        {
+          "minUnits": 15,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_KDA19.png"
     },
     "DA_Malzahar19_UniqueTrait": {
@@ -1071,7 +1626,12 @@
       "setId": 19,
       "name": "Composer",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Malzahar19_UniqueTrait.png"
     },
     "DA_Manager19": {
@@ -1079,7 +1639,20 @@
       "setId": 19,
       "name": "Manager",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Manager19.png"
     },
     "DA_MissFortune19_UniqueTrait": {
@@ -1087,7 +1660,12 @@
       "setId": 19,
       "name": "8-Bit",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_MissFortune19_UniqueTrait.png"
     },
     "DA_Mosher19": {
@@ -1095,7 +1673,20 @@
       "setId": 19,
       "name": "Slayer",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 6,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Mosher19.png"
     },
     "DA_MysticInstrument19": {
@@ -1111,7 +1702,12 @@
       "setId": 19,
       "name": "Mariachi",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Nidalee19_UniqueTrait.png"
     },
     "DA_Nunu19_UniqueTrait": {
@@ -1119,7 +1715,12 @@
       "setId": 19,
       "name": "Disco",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Nunu19_UniqueTrait.png"
     },
     "DA_OceanSong19": {
@@ -1127,7 +1728,20 @@
       "setId": 19,
       "name": "Beach Pop",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 5,
+          "style": "silver"
+        },
+        {
+          "minUnits": 7,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_OceanSong19.png"
     },
     "DA_Pentakill19": {
@@ -1135,7 +1749,20 @@
       "setId": 19,
       "name": "Pentakill",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 5,
+          "style": "silver"
+        },
+        {
+          "minUnits": 7,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Pentakill19.png"
     },
     "DA_Prodigy19": {
@@ -1143,7 +1770,24 @@
       "setId": 19,
       "name": "Prodigy",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        },
+        {
+          "minUnits": 5,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Prodigy19.png"
     },
     "DA_Rakan19_UniqueTrait": {
@@ -1151,7 +1795,12 @@
       "setId": 19,
       "name": "Boy Band",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Rakan19_UniqueTrait.png"
     },
     "DA_Rell19_UniqueTrait": {
@@ -1159,7 +1808,12 @@
       "setId": 19,
       "name": "Beat Master",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Rell19_UniqueTrait.png"
     },
     "DA_Renegade19": {
@@ -1167,7 +1821,24 @@
       "setId": 19,
       "name": "Renegade",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        },
+        {
+          "minUnits": 5,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Renegade19.png"
     },
     "DA_RnB19": {
@@ -1175,7 +1846,16 @@
       "setId": 19,
       "name": "R&B",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 2,
+          "style": "silver"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_RnB19.png"
     },
     "DA_Seraphine19_IndieTrait": {
@@ -1183,7 +1863,12 @@
       "setId": 19,
       "name": "Indie",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_IndieTrait.png"
     },
     "DA_Seraphine19_RisingStarTrait": {
@@ -1191,7 +1876,12 @@
       "setId": 19,
       "name": "Rising Star",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_RisingStarTrait.png"
     },
     "DA_Seraphine19_SuperstarTrait": {
@@ -1199,7 +1889,12 @@
       "setId": 19,
       "name": "Superstar",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Seraphine19_SuperstarTrait.png"
     },
     "DA_Sona19_UniqueTrait": {
@@ -1207,7 +1902,12 @@
       "setId": 19,
       "name": "Producer",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Sona19_UniqueTrait.png"
     },
     "DA_Swiftstriker19": {
@@ -1215,7 +1915,24 @@
       "setId": 19,
       "name": "Swiftstriker",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        },
+        {
+          "minUnits": 5,
+          "style": "prismatic"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Swiftstriker19.png"
     },
     "DA_Teemo19_UniqueTrait": {
@@ -1223,7 +1940,12 @@
       "setId": 19,
       "name": "Hype Man",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Teemo19_UniqueTrait.png"
     },
     "DA_Trickshot19": {
@@ -1231,7 +1953,20 @@
       "setId": 19,
       "name": "Trickshot",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 3,
+          "style": "silver"
+        },
+        {
+          "minUnits": 4,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Trickshot19.png"
     },
     "DA_TrueDamage19": {
@@ -1239,7 +1974,16 @@
       "setId": 19,
       "name": "True Damage",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 3,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 5,
+          "style": "silver"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_TrueDamage19.png"
     },
     "DA_TwistedFate19_UniqueTrait": {
@@ -1247,7 +1991,12 @@
       "setId": 19,
       "name": "Tango",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_TwistedFate19_UniqueTrait.png"
     },
     "DA_Virtuosos19": {
@@ -1255,7 +2004,20 @@
       "setId": 19,
       "name": "Classical",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 2,
+          "style": "bronze"
+        },
+        {
+          "minUnits": 4,
+          "style": "silver"
+        },
+        {
+          "minUnits": 6,
+          "style": "gold"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Virtuosos19.png"
     },
     "DA_Zeri19_UniqueTrait": {
@@ -1263,7 +2025,12 @@
       "setId": 19,
       "name": "Goth",
       "description": "",
-      "breakpoints": [],
+      "breakpoints": [
+        {
+          "minUnits": 1,
+          "style": "unique"
+        }
+      ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_Zeri19_UniqueTrait.png"
     }
   },
