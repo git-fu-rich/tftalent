@@ -13,42 +13,43 @@ export interface CompMatch {
   missingLocked: string[]; // Missing units that must be unlocked first
 }
 
-export function recommendComps(board: BoardUnit[], comps: Comp[], data: SetData, limit = 3): CompMatch[] {
+// How close a board is to one comp
+export function matchComp(board: BoardUnit[], comp: Comp, data: SetData): CompMatch {
   const onBoard = new Set(board.map((u) => u.championId));
-  const matches: CompMatch[] = [];
+  const groups: [string[], number][] = [
+    [comp.carries, WEIGHTS.carry],
+    [comp.core, WEIGHTS.core],
+    [comp.flex, WEIGHTS.flex],
+  ];
 
-  for (const comp of comps) {
-    const groups: [string[], number][] = [
-      [comp.carries, WEIGHTS.carry],
-      [comp.core, WEIGHTS.core],
-      [comp.flex, WEIGHTS.flex],
-    ];
-
-    let total = 0;
-    let hit = 0;
-    for (const [ids, weight] of groups) {
-      for (const id of ids) {
-        total += weight;
-        if (onBoard.has(id)) hit += weight;
-      }
+  let total = 0;
+  let hit = 0;
+  for (const [ids, weight] of groups) {
+    for (const id of ids) {
+      total += weight;
+      if (onBoard.has(id)) hit += weight;
     }
-    if (hit === 0 || total === 0) continue; // Nothing in common: not a candidate
-
-    const all = [...comp.carries, ...comp.core, ...comp.flex];
-    const have = all.filter((id) => onBoard.has(id));
-    const missing = [...comp.carries, ...comp.core]
-      .filter((id) => !onBoard.has(id))
-      .sort((a, b) => (data.champions[a]?.cost ?? 0) - (data.champions[b]?.cost ?? 0));
-    const missingLocked = missing.filter((id) => data.champions[id]?.unlock);
-
-    matches.push({
-      comp,
-      score: (hit / total) * DIFFICULTY_FACTOR[comp.difficulty],
-      have,
-      missing,
-      missingLocked,
-    });
   }
 
-  return matches.sort((a, b) => b.score - a.score).slice(0, limit);
+  const all = [...comp.carries, ...comp.core, ...comp.flex];
+  const missing = [...comp.carries, ...comp.core]
+    .filter((id) => !onBoard.has(id))
+    .sort((a, b) => (data.champions[a]?.cost ?? 0) - (data.champions[b]?.cost ?? 0));
+
+  return {
+    comp,
+    score: total ? (hit / total) * DIFFICULTY_FACTOR[comp.difficulty] : 0,
+    have: all.filter((id) => onBoard.has(id)),
+    missing,
+    missingLocked: missing.filter((id) => data.champions[id]?.unlock),
+  };
+}
+
+// The comps a board is closest to, best first. Comps with nothing on the board are left out
+export function recommendComps(board: BoardUnit[], comps: Comp[], data: SetData, limit = 3): CompMatch[] {
+  return comps
+    .map((comp) => matchComp(board, comp, data))
+    .filter((m) => m.have.length > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit);
 }
