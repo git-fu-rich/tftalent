@@ -1,8 +1,16 @@
 {
   "name": "tftalent",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "dev": "npm run dev -w apps/web"
+    "dev": "npm run dev -w apps/web",
+    "import-set": "tsx scripts/import-set.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16"
   }
 }

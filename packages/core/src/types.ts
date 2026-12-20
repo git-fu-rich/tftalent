@@ -4,8 +4,14 @@ export interface TraitBreakpoint {
   style: "bronze" | "silver" | "gold" | "prismatic" | "unique";
 }
 
+// How a locked champion is added to the shop. Champions without this start unlocked
+export interface UnlockCondition {
+  description: string; // e.g. "Field 3 Heartsteel champions"
+  minLevel?: number; // Some unlocks also need a minimum player level
+}
+
 export interface Trait {
-  id: string; // Official ID, e.g. "TFT19_XXX"
+  id: string; // Official ID
   setId: number; // Which set this belongs to, e.g. 19
   name: string;
   description: string;
@@ -14,12 +20,13 @@ export interface Trait {
 }
 
 export interface Champion {
-  id: string; // Official ID, e.g. "TFT19_Ahri"
+  id: string; // Official ID, e.g. "DA_19_Ahri"
   setId: number;
   name: string;
   cost: number;
   traits: string[]; // Trait IDs this champion has
   icon: string;
+  unlock?: UnlockCondition;
 }
 
 export interface Item {

@@ -1,0 +1,632 @@
+{
+  "champions": {
+    "DA_19_Ahri": {
+      "name": "Ahri",
+      "traits": []
+    },
+    "DA_Akali_TrueDamage19": {
+      "name": "Akali",
+      "traits": []
+    },
+    "DA_AkaliKDA19": {
+      "name": "Akali",
+      "traits": []
+    },
+    "DA_Alistar19": {
+      "name": "Alistar",
+      "traits": []
+    },
+    "DA_Alune19": {
+      "name": "Alune",
+      "traits": []
+    },
+    "DA_Amumu19": {
+      "name": "Amumu",
+      "traits": []
+    },
+    "DA_Annie19": {
+      "name": "Annie",
+      "traits": []
+    },
+    "DA_Aphelios19": {
+      "name": "Aphelios",
+      "traits": []
+    },
+    "DA_Ashe19": {
+      "name": "Ashe",
+      "traits": []
+    },
+    "DA_Aurora19": {
+      "name": "Aurora",
+      "traits": []
+    },
+    "DA_Bard19": {
+      "name": "Bard",
+      "traits": []
+    },
+    "DA_BaronNashor19": {
+      "name": "Baron Nashor",
+      "traits": []
+    },
+    "DA_Braum19": {
+      "name": "Braum",
+      "traits": []
+    },
+    "DA_Briar19": {
+      "name": "Briar",
+      "traits": []
+    },
+    "DA_Camille19": {
+      "name": "Camille",
+      "traits": []
+    },
+    "DA_Draven19": {
+      "name": "Draven",
+      "traits": []
+    },
+    "DA_DrMundo19": {
+      "name": "Dr. Mundo",
+      "traits": []
+    },
+    "DA_Ekko19": {
+      "name": "Ekko",
+      "traits": []
+    },
+    "DA_Elise19": {
+      "name": "Elise",
+      "traits": []
+    },
+    "DA_Evelynn19": {
+      "name": "Evelynn",
+      "traits": []
+    },
+    "DA_Ezreal19": {
+      "name": "Ezreal",
+      "traits": []
+    },
+    "DA_Galio19": {
+      "name": "Galio",
+      "traits": []
+    },
+    "DA_Garen19": {
+      "name": "Garen",
+      "traits": []
+    },
+    "DA_Gnar19": {
+      "name": "Gnar",
+      "traits": []
+    },
+    "DA_Gragas19": {
+      "name": "Gragas",
+      "traits": []
+    },
+    "DA_Graves19": {
+      "name": "Graves",
+      "traits": []
+    },
+    "DA_Gwen19": {
+      "name": "Gwen",
+      "traits": []
+    },
+    "DA_Illaoi19": {
+      "name": "Illaoi",
+      "traits": []
+    },
+    "DA_Janna19": {
+      "name": "Janna",
+      "traits": []
+    },
+    "DA_Jax19": {
+      "name": "Jax",
+      "traits": []
+    },
+    "DA_Jhin19": {
+      "name": "Jhin",
+      "traits": []
+    },
+    "DA_Jinx19": {
+      "name": "Jinx",
+      "traits": []
+    },
+    "DA_Kaisa19": {
+      "name": "Kai'Sa",
+      "traits": []
+    },
+    "DA_Karthus19": {
+      "name": "Karthus",
+      "traits": []
+    },
+    "DA_Katarina19": {
+      "name": "Katarina",
+      "traits": []
+    },
+    "DA_Kayle19": {
+      "name": "Kayle",
+      "traits": []
+    },
+    "DA_Kayn19": {
+      "name": "Kayn",
+      "traits": []
+    },
+    "DA_Kennen19": {
+      "name": "Kennen",
+      "traits": []
+    },
+    "DA_Kobuko19": {
+      "name": "Kobuko",
+      "traits": []
+    },
+    "DA_KSante19": {
+      "name": "K'Sante",
+      "traits": []
+    },
+    "DA_LeeSin19": {
+      "name": "Lee Sin",
+      "traits": []
+    },
+    "DA_Leona19": {
+      "name": "Leona",
+      "traits": []
+    },
+    "DA_Lillia19": {
+      "name": "Lillia",
+      "traits": []
+    },
+    "DA_Locke19": {
+      "name": "Locke",
+      "traits": []
+    },
+    "DA_Lucian19": {
+      "name": "Lucian",
+      "traits": []
+    },
+    "DA_Lulu19": {
+      "name": "Lulu",
+      "traits": []
+    },
+    "DA_Lux19": {
+      "name": "Lux",
+      "traits": []
+    },
+    "DA_Malzahar19": {
+      "name": "Malzahar",
+      "traits": []
+    },
+    "DA_Mel19": {
+      "name": "Mel",
+      "traits": []
+    },
+    "DA_MissFortune19": {
+      "name": "Miss Fortune",
+      "traits": []
+    },
+    "DA_Mordekaiser19": {
+      "name": "Mordekaiser",
+      "traits": []
+    },
+    "DA_Nasus19": {
+      "name": "Nasus",
+      "traits": []
+    },
+    "DA_Neeko19": {
+      "name": "Neeko",
+      "traits": []
+    },
+    "DA_Nidalee19": {
+      "name": "Nidalee",
+      "traits": []
+    },
+    "DA_Nunu19": {
+      "name": "Nunu & Willump",
+      "traits": []
+    },
+    "DA_Olaf19": {
+      "name": "Olaf",
+      "traits": []
+    },
+    "DA_Pyke19": {
+      "name": "Pyke",
+      "traits": []
+    },
+    "DA_Qiyana19": {
+      "name": "Qiyana",
+      "traits": []
+    },
+    "DA_Rakan19": {
+      "name": "Rakan",
+      "traits": []
+    },
+    "DA_Rell19": {
+      "name": "Rell",
+      "traits": []
+    },
+    "DA_RenataGlasc19": {
+      "name": "Renata Glasc",
+      "traits": []
+    },
+    "DA_Renekton19": {
+      "name": "Renekton",
+      "traits": []
+    },
+    "DA_Samira19": {
+      "name": "Samira",
+      "traits": []
+    },
+    "DA_Senna19": {
+      "name": "Senna",
+      "traits": []
+    },
+    "DA_Seraphine19_Indie": {
+      "name": "Seraphine",
+      "traits": []
+    },
+    "DA_Sett19": {
+      "name": "Sett",
+      "traits": []
+    },
+    "DA_Shyvana19": {
+      "name": "Shyvana",
+      "traits": []
+    },
+    "DA_Smeech19": {
+      "name": "Smeech",
+      "traits": []
+    },
+    "DA_Sona19": {
+      "name": "Sona",
+      "traits": []
+    },
+    "DA_Swain19": {
+      "name": "Swain",
+      "traits": []
+    },
+    "DA_Syndra19": {
+      "name": "Syndra",
+      "traits": []
+    },
+    "DA_Taliyah19": {
+      "name": "Taliyah",
+      "traits": []
+    },
+    "DA_Taric19": {
+      "name": "Taric",
+      "traits": []
+    },
+    "DA_Teemo19": {
+      "name": "Teemo",
+      "traits": []
+    },
+    "DA_Thresh19": {
+      "name": "Thresh",
+      "traits": []
+    },
+    "DA_Tibbers19": {
+      "name": "Tibbers",
+      "traits": []
+    },
+    "DA_Tristana19": {
+      "name": "Tristana",
+      "traits": []
+    },
+    "DA_TwistedFate19": {
+      "name": "Twisted Fate",
+      "traits": []
+    },
+    "DA_Varus19": {
+      "name": "Varus",
+      "traits": []
+    },
+    "DA_Vayne19": {
+      "name": "Vayne",
+      "traits": []
+    },
+    "DA_Vi19": {
+      "name": "Vi",
+      "traits": []
+    },
+    "DA_Viego19": {
+      "name": "Viego",
+      "traits": []
+    },
+    "DA_Vladimir19": {
+      "name": "Vladimir",
+      "traits": []
+    },
+    "DA_Wukong19": {
+      "name": "Wukong",
+      "traits": []
+    },
+    "DA_Xayah19": {
+      "name": "Xayah",
+      "traits": []
+    },
+    "DA_Yasuo19": {
+      "name": "Yasuo",
+      "traits": []
+    },
+    "DA_Yone19": {
+      "name": "Yone",
+      "traits": []
+    },
+    "DA_Yorick19": {
+      "name": "Yorick",
+      "traits": []
+    },
+    "DA_Yunara19": {
+      "name": "Yunara",
+      "traits": []
+    },
+    "DA_Yuumi19": {
+      "name": "Yuumi",
+      "traits": []
+    },
+    "DA_Zac19": {
+      "name": "Zac",
+      "traits": []
+    },
+    "DA_Zeri19": {
+      "name": "Zeri",
+      "traits": []
+    },
+    "DA_Ziggs19": {
+      "name": "Ziggs",
+      "traits": []
+    },
+    "DA_Zoe19": {
+      "name": "Zoe",
+      "traits": []
+    }
+  },
+  "traits": {
+    "DA_Akali_TrueDamage19_UniqueTrait": {
+      "name": "Freestyle",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Alistar19_UniqueTrait": {
+      "name": "Country",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Amumu19_UniqueTrait": {
+      "name": "Emo",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Arcanist19": {
+      "name": "Arcanist",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_BaronNashor19_UniqueTrait": {
+      "name": "One Monster Band",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Bodyguard19": {
+      "name": "Bodyguard",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Choreographer19": {
+      "name": "Choreographer",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Collab19": {
+      "name": "Collab",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_DemonVision19": {
+      "name": "Rock",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_DrMundo19_UniqueTrait": {
+      "name": "Record Mogul",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_EDM19": {
+      "name": "EDM",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Encore19": {
+      "name": "Encore",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Frontman19": {
+      "name": "Frontman",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Garen19_UniqueTrait": {
+      "name": "Synthwave",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_GlitterBomb19": {
+      "name": "Hyperpop",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Gwen19_UniqueTrait": {
+      "name": "Melodic Heart",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Heartsteel19": {
+      "name": "Heartsteel",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Heavenscale19": {
+      "name": "Gu Feng",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Hitmaker19": {
+      "name": "Hitmaker",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Illbeats19": {
+      "name": "Illbeats",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_IonicSpark19": {
+      "name": "Ionic Spark",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Janna19_UniqueTrait": {
+      "name": "Windblessed",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Jazz19": {
+      "name": "Jazz",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Juggernaut19": {
+      "name": "Juggernaut",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_KDA19": {
+      "name": "K/DA",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Malzahar19_UniqueTrait": {
+      "name": "Composer",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Manager19": {
+      "name": "Manager",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_MissFortune19_UniqueTrait": {
+      "name": "8-Bit",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Mosher19": {
+      "name": "Slayer",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_MysticInstrument19": {
+      "name": "Mystical Instrument",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Nidalee19_UniqueTrait": {
+      "name": "Mariachi",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Nunu19_UniqueTrait": {
+      "name": "Disco",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_OceanSong19": {
+      "name": "Beach Pop",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Pentakill19": {
+      "name": "Pentakill",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Prodigy19": {
+      "name": "Prodigy",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Rakan19_UniqueTrait": {
+      "name": "Boy Band",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Rell19_UniqueTrait": {
+      "name": "Beat Master",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Renegade19": {
+      "name": "Renegade",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_RnB19": {
+      "name": "R&B",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Seraphine19_IndieTrait": {
+      "name": "Indie",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Seraphine19_RisingStarTrait": {
+      "name": "Rising Star",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Seraphine19_SuperstarTrait": {
+      "name": "Superstar",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Sona19_UniqueTrait": {
+      "name": "Producer",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Swiftstriker19": {
+      "name": "Swiftstriker",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Teemo19_UniqueTrait": {
+      "name": "Hype Man",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Trickshot19": {
+      "name": "Trickshot",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_TrueDamage19": {
+      "name": "True Damage",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_TwistedFate19_UniqueTrait": {
+      "name": "Tango",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Virtuosos19": {
+      "name": "Classical",
+      "description": "",
+      "breakpoints": []
+    },
+    "DA_Zeri19_UniqueTrait": {
+      "name": "Goth",
+      "description": "",
+      "breakpoints": []
+    }
+  }
+}
