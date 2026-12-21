@@ -83,7 +83,8 @@ export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropIte
                   onRemove={onRemove}
                 />
               ) : (
-                <div className="h-full w-full bg-neutral-800/60" style={{ clipPath: HEX_SHAPE }} />
+                // Drawn 2px smaller than its hex, so a thin dark line shows between neighbours
+                <div className="absolute inset-[2px] bg-neutral-800" style={{ clipPath: HEX_SHAPE }} />
               )}
             </div>
           );

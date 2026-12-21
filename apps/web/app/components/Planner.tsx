@@ -23,7 +23,7 @@ import { decodeBoard, encodeBoard } from "./share";
 import { TraitPanel } from "./TraitPanel";
 import { UnitPopover } from "./UnitPopover";
 
-const SHOWN_COMPS = 3;
+const SHOWN_COMPS = 10; // The list scrolls when they don't all fit
 const MAX_UNDO = 30;
 
 export function Planner() {
@@ -187,12 +187,12 @@ export function Planner() {
   const button = "rounded bg-neutral-800 px-2 py-1 text-xs hover:bg-neutral-700 disabled:opacity-40";
 
   return (
-    <div className="grid grid-cols-[minmax(0,1fr)_320px] gap-5">
+    <div className="grid grid-cols-[minmax(0,1fr)_300px] gap-5">
       <div className="flex min-w-0 flex-col gap-5">
         <div className="flex items-stretch gap-5">
           {/* Board area: traits on the left, the board on the right */}
-          <section className="flex shrink-0 gap-4 rounded-xl border border-neutral-800 bg-neutral-900/40 p-4">
-            <aside className="relative w-48 shrink-0">
+          <section className="flex min-w-0 flex-1 justify-center gap-4 rounded-xl border border-neutral-800 bg-neutral-900/40 p-4">
+            <aside className="relative w-60 shrink-0">
               {/* Positioned so a long trait list scrolls instead of making the area taller */}
               <div className="absolute inset-0 flex flex-col">
                 <h2 className="mb-2 text-sm font-semibold text-neutral-300">Traits</h2>
@@ -258,7 +258,7 @@ export function Planner() {
           </section>
 
           {/* Items: as tall as the board area, scrolling inside */}
-          <div className="relative min-w-48 flex-1">
+          <div className="relative w-48 shrink-0">
             <div className="absolute inset-0">
               <ItemBar
                 data={data}
@@ -272,7 +272,7 @@ export function Planner() {
         <ChampionPool data={data} onBoard={onBoard} onAdd={addChampion} />
       </div>
 
-      <aside className="sticky top-4 max-h-[calc(100vh-2rem)] self-start overflow-y-auto pr-1">
+      <aside className="sticky top-4 max-h-[calc(100vh-8rem)] self-start overflow-y-auto pr-1">
         <h2 className="mb-2 text-sm font-semibold text-neutral-300">Recommended comps</h2>
         <RecommendPanel
           matches={matches}

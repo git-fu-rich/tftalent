@@ -5,8 +5,8 @@ import { Icon } from "./Icon";
 
 const TABS: { kind: ItemKind; label: string }[] = [
   { kind: "normal", label: "Normal" },
-  { kind: "emblem", label: "Emblems" },
-  { kind: "artifact", label: "Artifacts" },
+  { kind: "emblem", label: "Emblem" },
+  { kind: "artifact", label: "Artifact" },
   { kind: "radiant", label: "Radiant" },
   { kind: "support", label: "Support" },
 ];
@@ -52,7 +52,7 @@ export function ItemBar({ data, target, onPick }: Props) {
               setTab(t.kind);
               setQuery("");
             }}
-            className={`rounded px-2 py-0.5 text-xs ${t.kind === tab && !q ? "bg-amber-500 font-semibold text-black" : "bg-neutral-800 text-neutral-400 hover:text-white"}`}
+            className={`rounded px-1.5 py-0.5 text-[11px] ${t.kind === tab && !q ? "bg-amber-500 font-semibold text-black" : "bg-neutral-800 text-neutral-400 hover:text-white"}`}
           >
             {t.label}
           </button>

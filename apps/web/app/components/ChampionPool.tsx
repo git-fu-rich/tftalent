@@ -45,11 +45,11 @@ export function ChampionPool({ data, onBoard, onAdd }: Props) {
           </button>
         ))}
       </div>
-      <div className="h-72 overflow-y-auto pr-1" data-scroll="champions">
+      <div className="max-h-72 overflow-y-auto pr-1" data-scroll="champions">
         {costs.map((c) => (
           <div key={c} className="mb-2">
             <h3 className="mb-1 text-xs font-semibold text-neutral-400">{c}-cost</h3>
-            <div className="flex flex-wrap gap-2">
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(3.5rem,1fr))] gap-2">
               {champions
                 .filter((ch) => ch.cost === c)
                 .sort((a, b) => a.name.localeCompare(b.name))
@@ -61,7 +61,7 @@ export function ChampionPool({ data, onBoard, onAdd }: Props) {
                       draggable
                       onDragStart={(e) => startDrag(e, { kind: "champion", championId: ch.id })}
                       onClick={() => onAdd(ch.id)}
-                      className={`relative flex w-14 flex-col items-center gap-0.5 ${count ? "" : "opacity-80 hover:opacity-100"}`}
+                      className={`relative flex min-w-0 flex-col items-center gap-0.5 ${count ? "" : "opacity-80 hover:opacity-100"}`}
                       title={ch.unlock ? `${ch.name} (unlock: ${ch.unlock.description})` : ch.name}
                     >
                       <span className={`rounded border-2 ${COST_BORDER[ch.cost]} ${count ? "ring-2 ring-white" : ""}`}>
