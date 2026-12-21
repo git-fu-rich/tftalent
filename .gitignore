@@ -1,3 +1,7 @@
 .DS_Store
 node_modules
 .next
+# Local data and secrets
+.cache/
+.env
+.env.*
