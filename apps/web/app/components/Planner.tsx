@@ -78,10 +78,26 @@ export function Planner() {
     }
   }
 
+  // Clones can't be removed on their own: they leave with their champion
   function removeUnit(uid: string) {
+    if (units.find((u) => u.uid === uid)?.clone) return;
     update(units.filter((u) => u.uid !== uid));
-    setSelectedUid(null);
+    if (uid === selectedUid) setSelectedUid(null);
   }
+
+  // Delete or Backspace removes the selected unit, unless the user is typing in a box
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key !== "Delete" && e.key !== "Backspace") return;
+      const el = e.target as HTMLElement;
+      if (el.closest("input, textarea, select, [contenteditable]")) return;
+      if (!selectedUid) return;
+      e.preventDefault();
+      removeUnit(selectedUid);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
 
   // Up to three items per unit; the same item can be held more than once.
   // A clone holds no items of its own, so an item dropped on it goes to the champion it copies
@@ -153,7 +169,11 @@ export function Planner() {
             onSelect={setSelectedUid}
             onDrop={dropOnHex}
             onDropItem={addItem}
+            onRemove={removeUnit}
           />
+          <p className="mt-1 text-center text-xs text-neutral-500">
+            Click a unit to remove it · right-click for details · drag to move it, or off the board to remove it
+          </p>
           {selected && (
             <UnitPopover
               unit={selected}

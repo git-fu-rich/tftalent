@@ -29,14 +29,23 @@ interface Props {
   onSelect: (uid: string | null) => void;
   onDrop: (payload: DragPayload, row: number, col: number) => void;
   onDropItem: (uid: string, itemId: string) => void;
+  onRemove: (uid: string) => void;
 }
 
-export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem }: Props) {
+export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem, onRemove }: Props) {
   const width = COLS * HEX_W + HEX_W / 2;
   const height = (ROWS - 1) * ROW_STEP + HEX_H + 16; // Extra room for item icons under the last row
 
   return (
-    <div className="relative mx-auto" style={{ width, height }} onClick={() => onSelect(null)}>
+    // The whole board accepts drops (and ignores them between hexes), so only a unit
+    // dragged off the board counts as removed
+    <div
+      className="relative mx-auto"
+      style={{ width, height }}
+      onClick={() => onSelect(null)}
+      onDragOver={allowDrop}
+      onDrop={(e) => e.preventDefault()}
+    >
       {Array.from({ length: ROWS }, (_, row) =>
         Array.from({ length: COLS }, (_, col) => {
           const unit = units.find((u) => u.row === row && u.col === col);
@@ -68,6 +77,7 @@ export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropIte
                   items={unit.clone ? cloneItems(units, unit, data) : unit.itemIds}
                   selected={unit.uid === selectedUid}
                   onSelect={onSelect}
+                  onRemove={onRemove}
                 />
               ) : (
                 <div className="h-full w-full bg-neutral-800/60" style={{ clipPath: HEX_SHAPE }} />
@@ -86,9 +96,10 @@ interface UnitHexProps {
   items: string[]; // The unit's items, or for a clone the items it copies
   selected: boolean;
   onSelect: (uid: string) => void;
+  onRemove: (uid: string) => void;
 }
 
-function UnitHex({ unit, data, items, selected, onSelect }: UnitHexProps) {
+function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexProps) {
   const champ = data.champions[unit.championId];
   const star = unit.star ?? 1;
   const slots = champ.teamSlots ?? 1;
@@ -97,12 +108,28 @@ function UnitHex({ unit, data, items, selected, onSelect }: UnitHexProps) {
     <div
       draggable
       onDragStart={(e) => startDrag(e, { kind: "unit", uid: unit.uid })}
-      onClick={(e) => {
-        e.stopPropagation(); // Don't let the board's click clear the selection we are making
+      // Let go anywhere that isn't the board: the unit leaves the board
+      onDragEnd={(e) => {
+        if (e.dataTransfer.dropEffect === "none") onRemove(unit.uid);
+      }}
+      // Right click opens the unit's details
+      onContextMenu={(e) => {
+        e.preventDefault();
+        e.stopPropagation();
         onSelect(unit.uid);
       }}
+      // Left click removes the unit. A clone can't be removed on its own, so it opens its details instead
+      onClick={(e) => {
+        e.stopPropagation(); // Don't let the board's click clear the selection
+        if (unit.clone) onSelect(unit.uid);
+        else onRemove(unit.uid);
+      }}
       className="relative h-full w-full cursor-pointer"
-      title={unit.clone ? `${champ.name} clone` : slots > 1 ? `${champ.name} (takes ${slots} team slots)` : champ.name}
+      title={
+        unit.clone
+          ? `${champ.name} clone`
+          : `${champ.name}${slots > 1 ? ` (takes ${slots} team slots)` : ""} · click to remove, right-click for details`
+      }
       data-clone={unit.clone ? "" : undefined}
     >
       {/* Border hex, then the portrait inset inside it. Clones are cyan and see-through */}
