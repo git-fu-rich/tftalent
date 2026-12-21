@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TFTalent",
-  description: "A Teamfight Tactics team planner",
+  title: "tftalent · TFT team planner",
+  description: "Find your comp in a new TFT set",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

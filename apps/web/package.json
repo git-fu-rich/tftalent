@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fontsource/space-grotesk": "^5.3.1",
     "@tftalent/core": "*",
     "next": "16.5.3",
     "react": "19.3.1",
