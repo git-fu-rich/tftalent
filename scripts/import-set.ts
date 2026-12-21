@@ -23,9 +23,10 @@ interface DDUnlock {
 
 // Hand-maintained data. Traits are written by name, breakpoints as unit counts.
 // A trait with "countBy": "stars" counts its champions' total star level instead (K/DA in set 19).
-// A champion can take more than one team slot ("teamSlots": 2) or bring clones ("clones")
+// A champion can take more than one team slot ("teamSlots": 2) or bring clones ("clones").
+// "range": "melee" or "ranged" helps the planner place units; leave it out when unsure
 interface ManualFile {
-  champions: Record<string, { name: string; traits: string[]; teamSlots?: number; clones?: CloneRule }>;
+  champions: Record<string, { name: string; traits: string[]; teamSlots?: number; clones?: CloneRule; range?: "melee" | "ranged" }>;
   traits: Record<string, { name: string; description: string; breakpoints: number[]; countBy?: "units" | "stars" }>;
 }
 
@@ -155,6 +156,7 @@ async function main() {
       icon: img(c.image, "icon"),
       ...(m.teamSlots && m.teamSlots !== 1 ? { teamSlots: m.teamSlots } : {}),
       ...(m.clones ? { clones: m.clones } : {}),
+      ...(m.range ? { range: m.range } : {}),
       ...(u
         ? { unlock: { description: description ?? "", ...(u.requiredPlayerLevel ? { minLevel: u.requiredPlayerLevel } : {}) } }
         : {}),

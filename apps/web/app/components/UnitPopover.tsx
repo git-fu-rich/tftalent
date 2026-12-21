@@ -12,8 +12,8 @@ interface Props {
   copiedItems: string[]; // For a clone: the items it copies from its champion
 }
 
-// Details of the selected unit, shown under the board so it never covers other units:
-// star level, traits and items, with ways to change or remove them
+// Info card of the selected unit, shown next to it on the board: star level, traits and items,
+// with ways to change or remove them. Tall and narrow, with room for more about the champion later
 export function UnitPopover({ unit, data, onClose, onRemove, onRemoveItem, onSetStar, copiedItems }: Props) {
   const star = unit.star ?? 1;
   const champ = data.champions[unit.championId];
@@ -25,68 +25,86 @@ export function UnitPopover({ unit, data, onClose, onRemove, onRemoveItem, onSet
   ];
 
   return (
-    <div className="mx-auto mt-3 w-full max-w-2xl rounded-lg border border-neutral-700 bg-neutral-900 p-3" data-unit-panel>
-      <div className="mb-2 flex items-center gap-2">
-        <Icon src={champ.icon} alt={champ.name} size={36} />
-        <div className="flex-1">
-          <p className="text-sm font-semibold">{champ.name}</p>
-          <p className="text-xs text-neutral-400">
-            {champ.cost}-cost
-            {(champ.teamSlots ?? 1) > 1 && ` · takes ${champ.teamSlots} team slots`}
-            {champ.clones && ` · brings ${champ.clones.count.join(" / ")} clones at 1 / 2 / 3 stars`}
+    <div className="flex flex-col gap-3 rounded-xl border border-neutral-600 bg-neutral-900/95 p-3 shadow-2xl shadow-black/60 backdrop-blur" data-unit-panel>
+      <div className="flex items-start gap-2">
+        <Icon src={champ.icon} alt={champ.name} size={52} />
+        <div className="min-w-0 flex-1">
+          <p className="truncate font-semibold leading-tight">{champ.name}</p>
+          <p className="text-xs text-neutral-400">{champ.cost}-cost</p>
+          <p className="text-sm leading-tight text-yellow-300" aria-label={`${star} star`}>
+            {"★".repeat(star)}
           </p>
         </div>
-        <button onClick={onClose} className="text-neutral-400 hover:text-white" aria-label="Close">
+        <button onClick={onClose} className="px-1 text-neutral-400 hover:text-white" aria-label="Close">
           ✕
         </button>
       </div>
 
-      <div className="mb-3 flex items-center gap-2">
-        <span className="text-xs text-neutral-500">Star level</span>
+      <div className="flex items-center gap-2">
+        <span className="flex-1 text-xs text-neutral-500">Star level</span>
         <button
           onClick={() => onSetStar(star - 1)}
           disabled={star <= 1}
-          className="h-6 w-6 rounded bg-neutral-800 text-sm hover:bg-neutral-700 disabled:opacity-30"
+          className="h-7 w-7 rounded bg-neutral-800 hover:bg-neutral-700 disabled:opacity-30"
           aria-label="One star less"
         >
           −
         </button>
-        <span className="w-12 text-center text-sm text-yellow-300">{"★".repeat(star)}</span>
         <button
           onClick={() => onSetStar(star + 1)}
           disabled={star >= MAX_STAR}
-          className="h-6 w-6 rounded bg-neutral-800 text-sm hover:bg-neutral-700 disabled:opacity-30"
+          className="h-7 w-7 rounded bg-neutral-800 hover:bg-neutral-700 disabled:opacity-30"
           aria-label="One star more"
         >
           +
         </button>
       </div>
 
-      <p className="mb-1 text-xs text-neutral-500">Traits</p>
-      <div className="mb-3 flex flex-wrap gap-1">
-        {traitIds.map((id) => (
-          <span key={id} className="flex items-center gap-1 rounded bg-neutral-800 px-1.5 py-0.5 text-xs">
-            <Icon src={data.traits[id]?.icon ?? ""} alt="" size={14} />
-            {data.traits[id]?.name ?? id}
-          </span>
-        ))}
+      <div>
+        <p className="mb-1 text-xs text-neutral-500">Items</p>
+        <div className="grid grid-cols-3 gap-1.5">
+          {Array.from({ length: MAX_ITEMS }, (_, i) => {
+            const id = unit.itemIds[i];
+            return id ? (
+              <button
+                key={i}
+                onClick={() => onRemoveItem(i)}
+                title={`${data.items[id]?.name ?? id} · click to remove`}
+                className="flex aspect-square items-center justify-center rounded bg-neutral-800 hover:opacity-60"
+              >
+                <Icon src={data.items[id]?.icon ?? ""} alt={data.items[id]?.name ?? id} size={36} />
+              </button>
+            ) : (
+              <span key={i} className="aspect-square rounded border border-dashed border-neutral-700" />
+            );
+          })}
+        </div>
+        <p className="mt-1 text-[11px] text-neutral-500">
+          {unit.itemIds.length < MAX_ITEMS ? "Click an item in the item list, or drag one here" : "Click an item to remove it"}
+        </p>
       </div>
 
-      <p className="mb-1 text-xs text-neutral-500">
-        Items ({unit.itemIds.length}/{MAX_ITEMS}){unit.itemIds.length > 0 && " · click to remove"}
-      </p>
-      <div className="mb-3 flex min-h-8 flex-wrap gap-1">
-        {unit.itemIds.length === 0 && <span className="text-xs text-neutral-500">Drag items here from the item bar.</span>}
-        {unit.itemIds.map((id, i) => (
-          <button key={i} onClick={() => onRemoveItem(i)} title={`Remove ${data.items[id]?.name ?? id}`} className="rounded hover:opacity-60">
-            <Icon src={data.items[id]?.icon ?? ""} alt={data.items[id]?.name ?? id} size={28} />
-          </button>
-        ))}
+      <div>
+        <p className="mb-1 text-xs text-neutral-500">Traits</p>
+        <ul className="flex flex-col gap-1">
+          {traitIds.map((id) => (
+            <li key={id} className="flex items-center gap-1.5 text-xs">
+              <Icon src={data.traits[id]?.icon ?? ""} alt="" size={16} />
+              {data.traits[id]?.name ?? id}
+            </li>
+          ))}
+        </ul>
       </div>
 
-      {champ.unlock && <p className="mb-3 text-xs text-amber-300">🔒 Unlock: {champ.unlock.description}</p>}
+      {((champ.teamSlots ?? 1) > 1 || champ.clones || champ.unlock) && (
+        <div className="flex flex-col gap-1 text-[11px] text-neutral-400">
+          {(champ.teamSlots ?? 1) > 1 && <p>Takes {champ.teamSlots} team slots</p>}
+          {champ.clones && <p>Brings {champ.clones.count.join(" / ")} clones at 1 / 2 / 3★</p>}
+          {champ.unlock && <p className="text-amber-300">🔒 Unlock: {champ.unlock.description}</p>}
+        </div>
+      )}
 
-      <button onClick={onRemove} className="w-full rounded bg-red-800 py-1 text-xs hover:bg-red-700">
+      <button onClick={onRemove} className="rounded bg-red-800 py-1.5 text-xs hover:bg-red-700">
         Remove from board
       </button>
     </div>
@@ -97,29 +115,31 @@ export function UnitPopover({ unit, data, onClose, onRemove, onRemoveItem, onSet
 function ClonePanel({ unit, data, copiedItems, onClose }: { unit: PlacedUnit; data: SetData; copiedItems: string[]; onClose: () => void }) {
   const champ = data.champions[unit.championId];
   return (
-    <div className="mx-auto mt-3 w-full max-w-2xl rounded-lg border border-cyan-800 bg-neutral-900 p-3" data-unit-panel>
-      <div className="mb-2 flex items-center gap-2">
+    <div className="flex flex-col gap-3 rounded-xl border border-cyan-800 bg-neutral-900/95 p-3 shadow-2xl shadow-black/60 backdrop-blur" data-unit-panel>
+      <div className="flex items-start gap-2">
         <div className="opacity-60">
-          <Icon src={champ.icon} alt={champ.name} size={36} />
+          <Icon src={champ.icon} alt={champ.name} size={52} />
         </div>
-        <div className="flex-1">
-          <p className="text-sm font-semibold text-cyan-300">{champ.name} clone</p>
-          <p className="text-xs text-neutral-400">Comes with {champ.name} · takes no team slot · adds no traits</p>
+        <div className="min-w-0 flex-1">
+          <p className="font-semibold leading-tight text-cyan-300">{champ.name} clone</p>
+          <p className="text-xs text-neutral-400">Takes no team slot · adds no traits</p>
         </div>
-        <button onClick={onClose} className="text-neutral-400 hover:text-white" aria-label="Close">
+        <button onClick={onClose} className="px-1 text-neutral-400 hover:text-white" aria-label="Close">
           ✕
         </button>
       </div>
-      <p className="mb-1 text-xs text-neutral-500">Copied items (from {champ.name})</p>
-      <div className="mb-2 flex min-h-8 flex-wrap gap-1">
-        {copiedItems.length === 0 && <span className="text-xs text-neutral-500">None yet. Items dropped here go to {champ.name}.</span>}
-        {copiedItems.map((id, i) => (
-          <span key={i} title={data.items[id]?.name ?? id}>
-            <Icon src={data.items[id]?.icon ?? ""} alt={data.items[id]?.name ?? id} size={28} />
-          </span>
-        ))}
+      <div>
+        <p className="mb-1 text-xs text-neutral-500">Copied from {champ.name}</p>
+        <div className="flex min-h-9 flex-wrap gap-1.5">
+          {copiedItems.length === 0 && <span className="text-xs text-neutral-500">None yet. Items given here go to {champ.name}.</span>}
+          {copiedItems.map((id, i) => (
+            <span key={i} title={data.items[id]?.name ?? id}>
+              <Icon src={data.items[id]?.icon ?? ""} alt={data.items[id]?.name ?? id} size={36} />
+            </span>
+          ))}
+        </div>
       </div>
-      <p className="text-xs text-neutral-500">Drag it to move it. Remove {champ.name} to remove its clones.</p>
+      <p className="text-[11px] text-neutral-500">Drag it to move it. Remove {champ.name} to remove its clones.</p>
     </div>
   );
 }

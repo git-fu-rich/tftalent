@@ -15,9 +15,10 @@ interface Props {
   boardEmpty: boolean;
   onBoard: Map<string, number>; // Champion id -> how many are on the board
   onAdd: (championId: string) => void;
+  onApply: (comp: Comp, level: number) => void; // Put this level's board on the planner
 }
 
-export function RecommendPanel({ matches, data, boardEmpty, onBoard, onAdd }: Props) {
+export function RecommendPanel({ matches, data, boardEmpty, onBoard, onAdd, onApply }: Props) {
   return (
     <div className="flex flex-col gap-3">
       <p className="text-xs text-neutral-400">
@@ -25,7 +26,15 @@ export function RecommendPanel({ matches, data, boardEmpty, onBoard, onAdd }: Pr
       </p>
       {matches.length === 0 && <p className="text-sm text-neutral-500">No comp matches these champions yet.</p>}
       {matches.map((m) => (
-        <CompCard key={m.comp.id} match={m} data={data} showScore={!boardEmpty} onBoard={onBoard} onAdd={onAdd} />
+        <CompCard
+          key={m.comp.id}
+          match={m}
+          data={data}
+          showScore={!boardEmpty}
+          onBoard={onBoard}
+          onAdd={onAdd}
+          onApply={onApply}
+        />
       ))}
     </div>
   );
@@ -46,9 +55,10 @@ interface CardProps {
   showScore: boolean;
   onBoard: Map<string, number>;
   onAdd: (id: string) => void;
+  onApply: (comp: Comp, level: number) => void;
 }
 
-function CompCard({ match, data, showScore, onBoard, onAdd }: CardProps) {
+function CompCard({ match, data, showScore, onBoard, onAdd, onApply }: CardProps) {
   const { comp, score } = match;
   const difficulty = DIFFICULTY[comp.difficulty];
   const stats = comp.stats;
@@ -97,11 +107,21 @@ function CompCard({ match, data, showScore, onBoard, onAdd }: CardProps) {
       </p>
       <UnitRow ids={shown.units} data={data} carries={comp.carries} onBoard={onBoard} onAdd={onAdd} />
 
-      {stages.length > 1 && (
-        <button onClick={() => setOpen(!open)} className="mt-2 text-xs text-sky-400 hover:text-sky-300">
-          {open ? "Hide other levels" : "Show other levels"}
+      <div className="mt-2 flex items-center gap-2">
+        <button
+          onClick={() => onApply(comp, shown.level)}
+          title="Put this board on the planner with its usual items, star levels and suggested positions. Undo brings your board back"
+          className="rounded bg-amber-500 px-2.5 py-1 text-xs font-semibold text-black hover:bg-amber-400"
+        >
+          Apply Lv {shown.level}
         </button>
-      )}
+        {stages.length > 1 && (
+          <button onClick={() => setOpen(!open)} className="text-xs text-sky-400 hover:text-sky-300">
+            {open ? "Hide other levels" : "Show other levels"}
+          </button>
+        )}
+      </div>
+
     </div>
   );
 }

@@ -1,10 +1,11 @@
 import type { SetData } from "@tftalent/core";
+import type { ReactNode } from "react";
 import { COLS, ROWS, cloneItems, type PlacedUnit } from "./board";
 import { allowDrop, readDrop, startDrag, type DragPayload } from "./dnd";
 import { Icon } from "./Icon";
 
-const HEX_W = 84; // Hex width in px
-const HEX_H = 96; // Hex height in px (pointy top)
+const HEX_W = 72; // Hex width in px
+const HEX_H = 82; // Hex height in px (pointy top)
 const ROW_STEP = HEX_H * 0.75; // Rows overlap by a quarter of a hex
 const HEX_SHAPE = "polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%)";
 
@@ -18,6 +19,7 @@ const COST_COLOR: Record<number, string> = {
   7: "#f43f5e",
 };
 const CLONE_COLOR = "#22d3ee";
+const CARD_W = 232; // Width of the selected unit's info card
 
 // Star colour by level, like the game: bronze, silver, gold
 const STAR_COLOR: Record<number, string> = { 1: "text-amber-600", 2: "text-slate-200", 3: "text-yellow-300" };
@@ -30,9 +32,10 @@ interface Props {
   onDrop: (payload: DragPayload, row: number, col: number) => void;
   onDropItem: (uid: string, itemId: string) => void;
   onRemove: (uid: string) => void;
+  card?: ReactNode; // Info card of the selected unit, shown beside it
 }
 
-export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem, onRemove }: Props) {
+export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem, onRemove, card }: Props) {
   const width = COLS * HEX_W + HEX_W / 2;
   const height = (ROWS - 1) * ROW_STEP + HEX_H + 16; // Extra room for item icons under the last row
 
@@ -86,6 +89,33 @@ export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropIte
           );
         }),
       )}
+      {card && <CardBeside unit={units.find((u) => u.uid === selectedUid)} onDropItem={onDropItem}>{card}</CardBeside>}
+    </div>
+  );
+}
+
+// Places the info card next to its unit: to the right of units on the left half, to the left of
+// units on the right half, so it never covers the unit itself. Items can be dropped on it too
+function CardBeside({ unit, onDropItem, children }: { unit?: PlacedUnit; onDropItem: (uid: string, itemId: string) => void; children: ReactNode }) {
+  if (!unit) return null;
+  const hexLeft = unit.col * HEX_W + (unit.row % 2 ? HEX_W / 2 : 0);
+  const left = unit.col <= 3 ? hexLeft + HEX_W + 8 : hexLeft - CARD_W - 8;
+  const top = Math.max(-8, unit.row * ROW_STEP - 24);
+  return (
+    <div
+      className="absolute z-30"
+      style={{ left, top, width: CARD_W }}
+      onClick={(e) => e.stopPropagation()} // Clicks inside the card don't close it
+      onContextMenu={(e) => e.preventDefault()}
+      onDragOver={allowDrop}
+      onDrop={(e) => {
+        const payload = readDrop(e);
+        e.preventDefault();
+        e.stopPropagation();
+        if (payload?.kind === "item") onDropItem(unit.uid, payload.itemId);
+      }}
+    >
+      {children}
     </div>
   );
 }

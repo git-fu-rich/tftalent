@@ -30,6 +30,7 @@ export interface Champion {
   unlock?: UnlockCondition;
   teamSlots?: number; // Team slots this champion takes, 1 when left out (Baron Nashor takes 2 in set 19)
   clones?: CloneRule; // Placeable copies that come with this champion (Rakan in set 19)
+  range?: "melee" | "ranged"; // Hand-tagged in the manual file; helps place units on the board
 }
 
 // Copies a champion brings onto the board. They take no team slot and add no traits
@@ -77,7 +78,20 @@ export interface Comp {
   level: number; // Level the comp is complete at, e.g. 8
   stats?: CompStats; // Present when the comp comes from match data
   stages?: CompStage[]; // The board at different levels, lowest level first
+  units?: Record<string, CompUnit>; // How each unit is usually played in this comp, from match data
 }
+
+// What a unit usually does in a comp, from the items it holds there
+export type Role = "carry" | "tank" | "flex";
+
+export interface CompUnit {
+  role: Role;
+  star: number; // Most common star level
+  items: string[]; // Most common items, up to 3
+}
+
+// Hand-tuned positions: comp id -> board level -> [championId, row, col] per unit
+export type CompPositions = Record<string, Record<string, [string, number, number][]>>;
 
 // What a comp looks like at one level
 export interface CompStage {

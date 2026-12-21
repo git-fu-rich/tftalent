@@ -1,8 +1,19 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { COMPS, CURRENT_SET, SETS, calcTraits, matchComp, recommendComps, teamSize } from "@tftalent/core";
-import { MAX_ITEMS, MAX_STAR, cloneItems, cloneLeader, firstFreeHex, newUid, syncClones, type PlacedUnit } from "./board";
+import {
+  COMPS,
+  CURRENT_SET,
+  POSITIONS,
+  SETS,
+  calcTraits,
+  matchComp,
+  placeComp,
+  recommendComps,
+  teamSize,
+  type Comp,
+} from "@tftalent/core";
+import { COLS, MAX_ITEMS, MAX_STAR, cloneItems, cloneLeader, firstFreeHex, newUid, syncClones, type PlacedUnit } from "./board";
 import { ChampionPool } from "./ChampionPool";
 import type { DragPayload } from "./dnd";
 import { HexBoard } from "./HexBoard";
@@ -13,16 +24,30 @@ import { TraitPanel } from "./TraitPanel";
 import { UnitPopover } from "./UnitPopover";
 
 const SHOWN_COMPS = 3;
+const MAX_UNDO = 30;
 
 export function Planner() {
   const data = SETS[CURRENT_SET];
   const comps = COMPS[CURRENT_SET];
   const [units, setUnits] = useState<PlacedUnit[]>([]);
+  const [history, setHistory] = useState<PlacedUnit[][]>([]); // Earlier boards, newest last
   const [selectedUid, setSelectedUid] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+  const [notice, setNotice] = useState("");
 
-  // Every board change goes through here, so clones always match their champion
-  const update = (next: PlacedUnit[]) => setUnits(syncClones(next, data));
+  // Every board change goes through here: it can be undone, and clones always match their champion
+  const update = (next: PlacedUnit[]) => {
+    setHistory([...history.slice(-(MAX_UNDO - 1)), units]);
+    setUnits(syncClones(next, data));
+  };
+
+  function undo() {
+    if (!history.length) return;
+    setUnits(history[history.length - 1]);
+    setHistory(history.slice(0, -1));
+    setSelectedUid(null);
+    setNotice("");
+  }
 
   // A shared link carries the board in ?b=...; load it once when the page opens
   useEffect(() => {
@@ -85,15 +110,25 @@ export function Planner() {
     if (uid === selectedUid) setSelectedUid(null);
   }
 
-  // Delete or Backspace removes the selected unit, unless the user is typing in a box
+  // Keyboard: Escape closes the info card, Delete or Backspace removes the selected unit, Cmd/Ctrl+Z undoes.
+  // Both are left alone while the user is typing in a box
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.key !== "Delete" && e.key !== "Backspace") return;
       const el = e.target as HTMLElement;
       if (el.closest("input, textarea, select, [contenteditable]")) return;
-      if (!selectedUid) return;
-      e.preventDefault();
-      removeUnit(selectedUid);
+      if (e.key === "Escape") {
+        setSelectedUid(null);
+        return;
+      }
+      if ((e.metaKey || e.ctrlKey) && !e.shiftKey && e.key.toLowerCase() === "z") {
+        e.preventDefault();
+        undo();
+        return;
+      }
+      if ((e.key === "Delete" || e.key === "Backspace") && selectedUid) {
+        e.preventDefault();
+        removeUnit(selectedUid);
+      }
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -118,6 +153,22 @@ export function Planner() {
     update(units.map((u) => (u.uid === uid ? { ...u, star: clamped } : u)));
   }
 
+  // Replace the board with a comp's board at one level: its usual items, star levels and positions
+  function applyComp(comp: Comp, level: number) {
+    const stage = comp.stages?.find((s) => s.level === level);
+    const ids = stage?.units ?? [...comp.carries, ...comp.core];
+    const placed = placeComp(comp, ids, level, data, POSITIONS[CURRENT_SET]);
+    update(placed.map((p) => ({ uid: newUid(), ...p })));
+    setSelectedUid(null);
+    const tuned = POSITIONS[CURRENT_SET]?.[comp.id]?.[String(level)];
+    setNotice(`Applied ${comp.name} · Lv ${level}${tuned ? "" : " · suggested positions, drag to adjust"}`);
+  }
+
+  // Swap the board left to right, e.g. to put the carries in the other corner
+  function flipBoard() {
+    update(units.map((u) => ({ ...u, col: COLS - 1 - u.col })));
+  }
+
   async function copyLink() {
     const url = new URL(window.location.href);
     if (units.length) url.searchParams.set("b", encodeBoard(units));
@@ -129,75 +180,108 @@ export function Planner() {
   }
 
   function clearBoard() {
-    setUnits([]);
+    update([]);
     setSelectedUid(null);
   }
 
-  return (
-    <div className="flex gap-6">
-      <aside className="w-60 shrink-0">
-        <h2 className="mb-2 text-sm font-semibold text-neutral-300">Traits</h2>
-        <TraitPanel results={traits} data={data} />
-      </aside>
+  const button = "rounded bg-neutral-800 px-2 py-1 text-xs hover:bg-neutral-700 disabled:opacity-40";
 
-      <main className="flex min-w-0 flex-1 flex-col gap-5">
-        <section>
-          <div className="mb-3 flex items-center gap-2">
-            <h2 className="text-sm font-semibold text-neutral-300" title="Team slots used. Clones take none; some champions take 2">
-              Team size {slots}
-            </h2>
-            <div className="ml-auto flex gap-2">
-              <button onClick={clearBoard} disabled={!units.length} className="rounded bg-neutral-800 px-2 py-1 text-xs hover:bg-neutral-700 disabled:opacity-40">
-                Clear board
-              </button>
-              <button onClick={copyLink} className="rounded bg-neutral-800 px-2 py-1 text-xs hover:bg-neutral-700">
-                {copied ? "Link copied!" : "Copy link"}
-              </button>
-              <button
-                disabled
-                title="Coming soon: needs Set 19 team planner data from the game"
-                className="cursor-not-allowed rounded bg-neutral-800 px-2 py-1 text-xs opacity-40"
-              >
-                Copy team code
-              </button>
+  return (
+    <div className="grid grid-cols-[minmax(0,1fr)_320px] gap-5">
+      <div className="flex min-w-0 flex-col gap-5">
+        <div className="flex items-stretch gap-5">
+          {/* Board area: traits on the left, the board on the right */}
+          <section className="flex shrink-0 gap-4 rounded-xl border border-neutral-800 bg-neutral-900/40 p-4">
+            <aside className="relative w-48 shrink-0">
+              {/* Positioned so a long trait list scrolls instead of making the area taller */}
+              <div className="absolute inset-0 flex flex-col">
+                <h2 className="mb-2 text-sm font-semibold text-neutral-300">Traits</h2>
+                <div className="min-h-0 flex-1 overflow-y-auto pr-1">
+                  <TraitPanel results={traits} data={data} />
+                </div>
+              </div>
+            </aside>
+
+            <div className="flex flex-col">
+              <div className="mb-3 flex items-center gap-2">
+                <h2 className="text-sm font-semibold text-neutral-300" title="Team slots used. Clones take none; some champions take 2">
+                  Team size {slots}
+                </h2>
+                <div className="ml-auto flex gap-1.5">
+                  <button onClick={undo} disabled={!history.length} className={button} title="Undo (⌘Z / Ctrl+Z)">
+                    Undo
+                  </button>
+                  <button onClick={flipBoard} disabled={!units.length} className={button} title="Swap the board left to right">
+                    Flip
+                  </button>
+                  <button onClick={clearBoard} disabled={!units.length} className={button}>
+                    Clear
+                  </button>
+                  <button onClick={copyLink} className={button}>
+                    {copied ? "Link copied!" : "Copy link"}
+                  </button>
+                  <button
+                    disabled
+                    title="Coming soon: needs Set 19 team planner data from the game"
+                    className="cursor-not-allowed rounded bg-neutral-800 px-2 py-1 text-xs opacity-40"
+                  >
+                    Team code
+                  </button>
+                </div>
+              </div>
+              <HexBoard
+                units={units}
+                data={data}
+                selectedUid={selectedUid}
+                onSelect={setSelectedUid}
+                onDrop={dropOnHex}
+                onDropItem={addItem}
+                onRemove={removeUnit}
+                card={
+                  selected && (
+                    <UnitPopover
+                      unit={selected}
+                      data={data}
+                      copiedItems={selected.clone ? cloneItems(units, selected, data) : []}
+                      onClose={() => setSelectedUid(null)}
+                      onRemove={() => removeUnit(selected.uid)}
+                      onRemoveItem={(index) => removeItem(selected.uid, index)}
+                      onSetStar={(star) => setStar(selected.uid, star)}
+                    />
+                  )
+                }
+              />
+              <p className="mt-1 text-center text-xs text-neutral-500">
+                {notice || "Click a unit to remove it · right-click for its info card · drag to move it, or off the board to remove it"}
+              </p>
+            </div>
+          </section>
+
+          {/* Items: as tall as the board area, scrolling inside */}
+          <div className="relative min-w-48 flex-1">
+            <div className="absolute inset-0">
+              <ItemBar
+                data={data}
+                target={selected ? data.champions[selected.championId]?.name : undefined}
+                onPick={selected ? (itemId) => addItem(selected.uid, itemId) : undefined}
+              />
             </div>
           </div>
-          <HexBoard
-            units={units}
-            data={data}
-            selectedUid={selectedUid}
-            onSelect={setSelectedUid}
-            onDrop={dropOnHex}
-            onDropItem={addItem}
-            onRemove={removeUnit}
-          />
-          <p className="mt-1 text-center text-xs text-neutral-500">
-            Click a unit to remove it · right-click for details · drag to move it, or off the board to remove it
-          </p>
-          {selected && (
-            <UnitPopover
-              unit={selected}
-              data={data}
-              copiedItems={selected.clone ? cloneItems(units, selected, data) : []}
-              onClose={() => setSelectedUid(null)}
-              onRemove={() => removeUnit(selected.uid)}
-              onRemoveItem={(index) => removeItem(selected.uid, index)}
-              onSetStar={(star) => setStar(selected.uid, star)}
-            />
-          )}
-        </section>
+        </div>
 
-        <ItemBar data={data} />
+        <ChampionPool data={data} onBoard={onBoard} onAdd={addChampion} />
+      </div>
 
-        <section>
-          <h2 className="mb-2 text-sm font-semibold text-neutral-300">Champions</h2>
-          <ChampionPool data={data} onBoard={onBoard} onAdd={addChampion} />
-        </section>
-      </main>
-
-      <aside className="w-80 shrink-0">
+      <aside className="sticky top-4 max-h-[calc(100vh-2rem)] self-start overflow-y-auto pr-1">
         <h2 className="mb-2 text-sm font-semibold text-neutral-300">Recommended comps</h2>
-        <RecommendPanel matches={matches} data={data} boardEmpty={champions.length === 0} onBoard={onBoard} onAdd={addChampion} />
+        <RecommendPanel
+          matches={matches}
+          data={data}
+          boardEmpty={champions.length === 0}
+          onBoard={onBoard}
+          onAdd={addChampion}
+          onApply={applyComp}
+        />
       </aside>
     </div>
   );

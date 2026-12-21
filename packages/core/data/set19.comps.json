@@ -78,7 +78,71 @@
           "DA_Vladimir19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Jax19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_SpearOfShojin",
+          "DA_TitansResolve"
+        ]
+      },
+      "DA_Lillia19": {
+        "role": "flex",
+        "star": 3,
+        "items": []
+      },
+      "DA_Nasus19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_SpiritVisage",
+          "DA_Crownguard",
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Seraphine19_Indie": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_VoidStaff",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Vi19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Kennen19": {
+        "role": "flex",
+        "star": 3,
+        "items": []
+      },
+      "DA_Zeri19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Vladimir19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
     "id": "trickshot-draven",
@@ -87,12 +151,12 @@
     "difficulty": 1,
     "carries": [
       "DA_Draven19",
-      "DA_Braum19"
+      "DA_Kaisa19"
     ],
     "core": [
+      "DA_Braum19",
       "DA_Illaoi19",
       "DA_Vayne19",
-      "DA_Kaisa19",
       "DA_Swain19",
       "DA_Olaf19",
       "DA_TwistedFate19"
@@ -108,11 +172,11 @@
       {
         "level": 6,
         "units": [
-          "DA_Braum19",
           "DA_Draven19",
+          "DA_Kaisa19",
+          "DA_Braum19",
           "DA_Illaoi19",
           "DA_Vayne19",
-          "DA_Kaisa19",
           "DA_Swain19"
         ],
         "estimated": true
@@ -121,8 +185,8 @@
         "level": 8,
         "units": [
           "DA_Draven19",
-          "DA_Braum19",
           "DA_Kaisa19",
+          "DA_Braum19",
           "DA_Illaoi19",
           "DA_Vayne19",
           "DA_Swain19",
@@ -133,12 +197,12 @@
       {
         "level": 9,
         "units": [
-          "DA_Braum19",
           "DA_Draven19",
+          "DA_Kaisa19",
+          "DA_Braum19",
           "DA_Illaoi19",
           "DA_Vayne19",
           "DA_Swain19",
-          "DA_Kaisa19",
           "DA_TwistedFate19",
           "DA_Olaf19",
           "DA_Rell19"
@@ -148,27 +212,91 @@
         "level": 10,
         "units": [
           "DA_Draven19",
-          "DA_Braum19",
+          "DA_Kaisa19",
           "DA_TwistedFate19",
           "DA_Illaoi19",
           "DA_Vayne19",
+          "DA_Braum19",
           "DA_Olaf19",
-          "DA_Kaisa19",
           "DA_Swain19",
           "DA_Rell19",
           "DA_Nunu19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Draven19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_LastWhisper",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Braum19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_Illaoi19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Kaisa19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_KrakensFury",
+          "DA_IllBeats19_Emblem"
+        ]
+      },
+      "DA_Vayne19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_TwistedFate19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Swain19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Olaf19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Rell19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
-    "id": "k-da-qiyana",
+    "id": "k-da-evelynn",
     "setId": 19,
-    "name": "K/DA Qiyana",
+    "name": "K/DA Evelynn",
     "difficulty": 2,
     "carries": [
-      "DA_Qiyana19",
-      "DA_Evelynn19"
+      "DA_Evelynn19",
+      "DA_Qiyana19"
     ],
     "core": [
       "DA_Gragas19",
@@ -241,7 +369,72 @@
           "DA_Akali_TrueDamage19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Kennen19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Qiyana19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_Deathblade",
+          "DA_EdgeOfNight",
+          "DA_HandOfJustice"
+        ]
+      },
+      "DA_Evelynn19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_NashorsTooth",
+          "DA_HandOfJustice",
+          "DA_RabadonsDeathcap"
+        ]
+      },
+      "DA_Ekko19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Gragas19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Evenshroud"
+        ]
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Aurora19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_Graves19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Pyke19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Akali_TrueDamage19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
     "id": "juggernaut-ashe",
@@ -250,11 +443,11 @@
     "difficulty": 2,
     "carries": [
       "DA_Ashe19",
-      "DA_Annie19"
+      "DA_Lulu19"
     ],
     "core": [
       "DA_Ziggs19",
-      "DA_Lulu19",
+      "DA_Annie19",
       "DA_Taric19",
       "DA_Syndra19",
       "DA_Zac19"
@@ -271,9 +464,9 @@
         "level": 6,
         "units": [
           "DA_Ashe19",
-          "DA_Annie19",
-          "DA_Ziggs19",
           "DA_Lulu19",
+          "DA_Ziggs19",
+          "DA_Annie19",
           "DA_Taric19",
           "DA_Syndra19"
         ],
@@ -283,9 +476,9 @@
         "level": 8,
         "units": [
           "DA_Ashe19",
-          "DA_Annie19",
-          "DA_Ziggs19",
           "DA_Lulu19",
+          "DA_Ziggs19",
+          "DA_Annie19",
           "DA_Taric19",
           "DA_Syndra19",
           "DA_Zac19",
@@ -296,9 +489,9 @@
         "level": 9,
         "units": [
           "DA_Ashe19",
-          "DA_Annie19",
-          "DA_Ziggs19",
           "DA_Lulu19",
+          "DA_Ziggs19",
+          "DA_Annie19",
           "DA_Taric19",
           "DA_Syndra19",
           "DA_Zac19",
@@ -306,24 +499,90 @@
           "DA_Vi19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Taric19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Ziggs19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Ashe19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_Deathblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Lulu19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_ArchangelsStaff",
+          "DA_BlueBuff"
+        ]
+      },
+      "DA_Syndra19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Annie19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Zac19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Taliyah19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Vi19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Yorick19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
-    "id": "k-da-gragas",
+    "id": "k-da-evelynn-lillia",
     "setId": 19,
-    "name": "K/DA Gragas",
+    "name": "K/DA Evelynn (Lillia)",
     "difficulty": 2,
     "carries": [
-      "DA_Gragas19",
-      "DA_Evelynn19"
+      "DA_Evelynn19",
+      "DA_Seraphine19_Indie"
     ],
     "core": [
+      "DA_Gragas19",
       "DA_Lillia19",
       "DA_Neeko19",
       "DA_Ekko19",
       "DA_AkaliKDA19",
-      "DA_Leona19",
-      "DA_Seraphine19_Indie"
+      "DA_Leona19"
     ],
     "flex": [],
     "level": 8,
@@ -336,55 +595,116 @@
       {
         "level": 6,
         "units": [
-          "DA_Gragas19",
           "DA_Evelynn19",
+          "DA_Seraphine19_Indie",
+          "DA_Gragas19",
           "DA_Lillia19",
           "DA_Neeko19",
-          "DA_Ekko19",
-          "DA_Leona19"
+          "DA_Ekko19"
         ],
         "estimated": true
       },
       {
         "level": 8,
         "units": [
-          "DA_Gragas19",
           "DA_Evelynn19",
+          "DA_Seraphine19_Indie",
+          "DA_Gragas19",
           "DA_Lillia19",
           "DA_Neeko19",
           "DA_Ekko19",
           "DA_Leona19",
-          "DA_AkaliKDA19",
-          "DA_Seraphine19_Indie"
+          "DA_AkaliKDA19"
         ]
       },
       {
         "level": 9,
         "units": [
-          "DA_Gragas19",
+          "DA_Seraphine19_Indie",
           "DA_Evelynn19",
+          "DA_Gragas19",
           "DA_Lillia19",
           "DA_Ekko19",
           "DA_Neeko19",
           "DA_AkaliKDA19",
-          "DA_Seraphine19_Indie",
           "DA_Leona19",
           "DA_19_Ahri"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Neeko19": {
+        "role": "flex",
+        "star": 3,
+        "items": []
+      },
+      "DA_Gragas19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Seraphine19_Indie": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_KDA19_Emblem",
+          "DA_Morellonomicon",
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Evelynn19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_NashorsTooth",
+          "DA_RabadonsDeathcap"
+        ]
+      },
+      "DA_Lillia19": {
+        "role": "flex",
+        "star": 3,
+        "items": []
+      },
+      "DA_Ekko19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_AkaliKDA19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Leona19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_19_Ahri": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff"
+        ]
+      }
+    }
   },
   {
-    "id": "ionic-spark-jinx-gwen",
+    "id": "ionic-spark-jinx-miss-fortune",
     "setId": 19,
-    "name": "Ionic Spark Jinx (Gwen)",
+    "name": "Ionic Spark Jinx (Miss Fortune)",
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
-      "DA_Shyvana19"
+      "DA_Gwen19"
     ],
     "core": [
-      "DA_Gwen19",
+      "DA_Shyvana19",
       "DA_MissFortune19",
       "DA_Nunu19",
       "DA_Rell19",
@@ -418,8 +738,8 @@
         "level": 9,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
           "DA_Gwen19",
+          "DA_Shyvana19",
           "DA_MissFortune19",
           "DA_Nunu19",
           "DA_Tibbers19",
@@ -432,8 +752,8 @@
         "level": 10,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
           "DA_Gwen19",
+          "DA_Shyvana19",
           "DA_MissFortune19",
           "DA_Nunu19",
           "DA_Rell19",
@@ -443,7 +763,80 @@
           "DA_KSante19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Annie19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Tibbers19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Jinx19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Shyvana19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_Gwen19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_Morellonomicon",
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_MissFortune19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves"
+        ]
+      },
+      "DA_Vi19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Aurora19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "k-da-draven",
@@ -509,7 +902,79 @@
           "DA_Amumu19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Draven19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_SpearOfShojin",
+          "DA_StrikersFlail"
+        ]
+      },
+      "DA_Kaisa19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_KrakensFury",
+          "DA_IllBeats19_Emblem"
+        ]
+      },
+      "DA_Gragas19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Vayne19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Braum19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_ProtectorsVow",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_TwistedFate19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_Frontman19_Emblem",
+          "DA_ProtectorsVow",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Amumu19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor",
+          "DA_ProtectorsVow"
+        ]
+      },
+      "DA_Illaoi19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "true-damage-senna",
@@ -518,12 +983,12 @@
     "difficulty": 3,
     "carries": [
       "DA_Senna19",
-      "DA_Amumu19"
+      "DA_Yasuo19"
     ],
     "core": [
-      "DA_Yasuo19",
       "DA_Akali_TrueDamage19",
       "DA_Ekko19",
+      "DA_Amumu19",
       "DA_Yone19",
       "DA_Kennen19"
     ],
@@ -542,9 +1007,9 @@
         "level": 6,
         "units": [
           "DA_Senna19",
-          "DA_Amumu19",
           "DA_Yasuo19",
           "DA_Ekko19",
+          "DA_Amumu19",
           "DA_Kennen19",
           "DA_Yone19"
         ],
@@ -554,10 +1019,10 @@
         "level": 8,
         "units": [
           "DA_Senna19",
-          "DA_Amumu19",
           "DA_Yasuo19",
           "DA_Ekko19",
           "DA_Akali_TrueDamage19",
+          "DA_Amumu19",
           "DA_Yone19",
           "DA_Kennen19",
           "DA_Xayah19"
@@ -567,10 +1032,10 @@
         "level": 9,
         "units": [
           "DA_Senna19",
-          "DA_Amumu19",
-          "DA_Akali_TrueDamage19",
           "DA_Yasuo19",
+          "DA_Akali_TrueDamage19",
           "DA_Ekko19",
+          "DA_Amumu19",
           "DA_Yone19",
           "DA_Kennen19",
           "DA_MissFortune19",
@@ -581,18 +1046,91 @@
         "level": 10,
         "units": [
           "DA_Senna19",
-          "DA_Amumu19",
+          "DA_Yasuo19",
           "DA_Kennen19",
           "DA_Ekko19",
-          "DA_Yasuo19",
           "DA_Akali_TrueDamage19",
           "DA_Yone19",
           "DA_MissFortune19",
+          "DA_Amumu19",
           "DA_Vi19",
           "DA_KSante19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Senna19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_SpearOfShojin",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Amumu19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_Crownguard",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Ekko19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yasuo19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_EdgeOfNight"
+        ]
+      },
+      "DA_Akali_TrueDamage19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_MissFortune19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_LastWhisper",
+          "DA_RedBuff"
+        ]
+      },
+      "DA_Yone19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Vi19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Kennen19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Xayah19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_LastWhisper",
+          "DA_RedBuff"
+        ]
+      },
+      "DA_KSante19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "slayer-viego",
@@ -601,13 +1139,13 @@
     "difficulty": 1,
     "carries": [
       "DA_Viego19",
-      "DA_Amumu19"
+      "DA_Briar19"
     ],
     "core": [
       "DA_Yasuo19",
       "DA_Yone19",
       "DA_Kayn19",
-      "DA_Briar19",
+      "DA_Amumu19",
       "DA_Garen19"
     ],
     "flex": [
@@ -624,11 +1162,11 @@
         "level": 6,
         "units": [
           "DA_Viego19",
-          "DA_Amumu19",
+          "DA_Briar19",
           "DA_Yasuo19",
           "DA_Yone19",
           "DA_Kayn19",
-          "DA_Briar19"
+          "DA_Amumu19"
         ],
         "estimated": true
       },
@@ -636,11 +1174,11 @@
         "level": 8,
         "units": [
           "DA_Viego19",
-          "DA_Amumu19",
+          "DA_Briar19",
           "DA_Yasuo19",
           "DA_Kayn19",
           "DA_Yone19",
-          "DA_Briar19",
+          "DA_Amumu19",
           "DA_Garen19",
           "DA_Camille19"
         ]
@@ -649,17 +1187,75 @@
         "level": 9,
         "units": [
           "DA_Viego19",
-          "DA_Amumu19",
           "DA_Briar19",
           "DA_Yone19",
           "DA_Yasuo19",
+          "DA_Amumu19",
           "DA_Kayn19",
           "DA_Garen19",
           "DA_Camille19",
           "DA_Nidalee19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Kayn19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Viego19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_HandOfJustice",
+          "DA_Deathblade"
+        ]
+      },
+      "DA_Camille19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Amumu19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Briar19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_TitansResolve",
+          "DA_Bloodthirster"
+        ]
+      },
+      "DA_Yasuo19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yone19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Garen19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Nidalee19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
     "id": "prodigy-malzahar",
@@ -668,12 +1264,12 @@
     "difficulty": 3,
     "carries": [
       "DA_Malzahar19",
-      "DA_Amumu19"
+      "DA_BaronNashor19"
     ],
     "core": [
       "DA_Ekko19",
       "DA_Alune19",
-      "DA_BaronNashor19"
+      "DA_Amumu19"
     ],
     "flex": [
       "DA_Lux19",
@@ -691,9 +1287,9 @@
         "level": 6,
         "units": [
           "DA_Malzahar19",
-          "DA_Amumu19",
           "DA_Ekko19",
           "DA_Alune19",
+          "DA_Amumu19",
           "DA_Lux19",
           "DA_Neeko19"
         ],
@@ -703,11 +1299,11 @@
         "level": 8,
         "units": [
           "DA_Malzahar19",
+          "DA_BaronNashor19",
           "DA_Amumu19",
           "DA_Alune19",
           "DA_Ekko19",
           "DA_Lux19",
-          "DA_BaronNashor19",
           "DA_Neeko19",
           "DA_Braum19"
         ]
@@ -716,16 +1312,77 @@
         "level": 9,
         "units": [
           "DA_Malzahar19",
+          "DA_BaronNashor19",
           "DA_Amumu19",
           "DA_Ekko19",
           "DA_Alune19",
-          "DA_BaronNashor19",
           "DA_Lux19",
           "DA_Neeko19",
           "DA_DrMundo19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Malzahar19": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_RabadonsDeathcap",
+          "DA_StrikersFlail"
+        ]
+      },
+      "DA_Ekko19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Neeko19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Amumu19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "TFT_Emblem_CHANGEME"
+        ]
+      },
+      "DA_Alune19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Lux19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_BaronNashor19": {
+        "role": "carry",
+        "star": 1,
+        "items": [
+          "DA_InfinityEdge"
+        ]
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 1,
+        "items": []
+      },
+      "DA_Braum19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate"
+        ]
+      }
+    }
   },
   {
     "id": "ionic-spark-jinx-tibbers",
@@ -796,7 +1453,87 @@
           "DA_Aurora19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Elise19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Jinx19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_Deathblade"
+        ]
+      },
+      "DA_Tibbers19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Gwen19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_HandOfJustice"
+        ]
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SteadfastHeart"
+        ]
+      },
+      "DA_Shyvana19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_MissFortune19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_LastWhisper",
+          "DA_RedBuff"
+        ]
+      },
+      "DA_Rakan19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves"
+        ]
+      },
+      "DA_Aurora19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_GiantSlayer",
+          "DA_JeweledGauntlet"
+        ]
+      }
+    }
   },
   {
     "id": "hitmaker-xayah",
@@ -805,10 +1542,10 @@
     "difficulty": 3,
     "carries": [
       "DA_Xayah19",
-      "DA_Wukong19"
+      "DA_MissFortune19"
     ],
     "core": [
-      "DA_MissFortune19",
+      "DA_Wukong19",
       "DA_Galio19",
       "DA_Nunu19",
       "DA_LeeSin19",
@@ -841,9 +1578,9 @@
       {
         "level": 9,
         "units": [
-          "DA_Wukong19",
           "DA_Xayah19",
           "DA_MissFortune19",
+          "DA_Wukong19",
           "DA_Galio19",
           "DA_Janna19",
           "DA_Nunu19",
@@ -855,11 +1592,11 @@
       {
         "level": 10,
         "units": [
-          "DA_Xayah19",
-          "DA_Wukong19",
-          "DA_Lucian19",
           "DA_MissFortune19",
+          "DA_Xayah19",
+          "DA_Lucian19",
           "DA_Galio19",
+          "DA_Wukong19",
           "DA_Nunu19",
           "DA_LeeSin19",
           "DA_Rell19",
@@ -867,7 +1604,86 @@
           "DA_Jinx19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Xayah19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_SpearOfShojin",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Wukong19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_LeeSin19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Bloodthirster"
+        ]
+      },
+      "DA_Janna19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Jinx19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge"
+        ]
+      },
+      "DA_Shyvana19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_Crownguard",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_MissFortune19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_LastWhisper",
+          "DA_RedBuff"
+        ]
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves"
+        ]
+      },
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "gu-feng-xayah",
@@ -876,11 +1692,11 @@
     "difficulty": 3,
     "carries": [
       "DA_Xayah19",
-      "DA_Wukong19"
+      "DA_Janna19"
     ],
     "core": [
       "DA_Leona19",
-      "DA_Janna19",
+      "DA_Wukong19",
       "DA_LeeSin19",
       "DA_KSante19",
       "DA_Alune19",
@@ -899,8 +1715,8 @@
         "level": 6,
         "units": [
           "DA_Xayah19",
-          "DA_Wukong19",
           "DA_Leona19",
+          "DA_Wukong19",
           "DA_KSante19",
           "DA_Alune19",
           "DA_Lucian19"
@@ -911,11 +1727,11 @@
         "level": 8,
         "units": [
           "DA_Xayah19",
-          "DA_Wukong19",
-          "DA_Alune19",
           "DA_Janna19",
+          "DA_Alune19",
           "DA_Leona19",
           "DA_KSante19",
+          "DA_Wukong19",
           "DA_LeeSin19",
           "DA_DrMundo19"
         ]
@@ -924,9 +1740,9 @@
         "level": 9,
         "units": [
           "DA_Xayah19",
+          "DA_Janna19",
           "DA_Wukong19",
           "DA_Leona19",
-          "DA_Janna19",
           "DA_LeeSin19",
           "DA_KSante19",
           "DA_Alune19",
@@ -938,10 +1754,10 @@
         "level": 10,
         "units": [
           "DA_Xayah19",
-          "DA_Wukong19",
-          "DA_KSante19",
           "DA_Janna19",
+          "DA_KSante19",
           "DA_Leona19",
+          "DA_Wukong19",
           "DA_LeeSin19",
           "DA_MissFortune19",
           "DA_DrMundo19",
@@ -949,7 +1765,79 @@
           "DA_Rell19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Xayah19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_LastWhisper",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Wukong19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Janna19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_Alune19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_LeeSin19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_Bloodthirster"
+        ]
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_MissFortune19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "pentakill-mordekaiser",
@@ -958,14 +1846,14 @@
     "difficulty": 3,
     "carries": [
       "DA_Mordekaiser19",
-      "DA_Yorick19"
+      "DA_Nidalee19"
     ],
     "core": [
+      "DA_Yorick19",
       "DA_Olaf19",
       "DA_Viego19",
       "DA_Garen19",
-      "DA_Karthus19",
-      "DA_Nidalee19"
+      "DA_Karthus19"
     ],
     "flex": [
       "DA_Kayle19",
@@ -994,25 +1882,25 @@
         "level": 8,
         "units": [
           "DA_Mordekaiser19",
-          "DA_Yorick19",
+          "DA_Nidalee19",
           "DA_Olaf19",
           "DA_Viego19",
+          "DA_Yorick19",
           "DA_Garen19",
           "DA_Karthus19",
-          "DA_Kayle19",
-          "DA_Mel19"
+          "DA_Kayle19"
         ]
       },
       {
         "level": 9,
         "units": [
           "DA_Mordekaiser19",
-          "DA_Yorick19",
+          "DA_Nidalee19",
           "DA_Olaf19",
+          "DA_Yorick19",
           "DA_Viego19",
           "DA_Karthus19",
           "DA_Garen19",
-          "DA_Nidalee19",
           "DA_Kayle19",
           "DA_Mel19"
         ]
@@ -1021,18 +1909,89 @@
         "level": 10,
         "units": [
           "DA_Mordekaiser19",
-          "DA_Yorick19",
+          "DA_Nidalee19",
           "DA_Olaf19",
           "DA_Viego19",
+          "DA_Yorick19",
           "DA_Garen19",
-          "DA_Nidalee19",
           "DA_Karthus19",
           "DA_Mel19",
           "DA_Kayle19",
           "DA_Rell19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Olaf19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Karthus19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Kayle19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff",
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Yorick19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Mordekaiser19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_EdgeOfNight",
+          "DA_GuinsoosRageblade"
+        ]
+      },
+      "DA_Nidalee19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_Pentakill19_Emblem",
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Viego19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Garen19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Mel19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "juggernaut-vayne",
@@ -1041,12 +2000,12 @@
     "difficulty": 3,
     "carries": [
       "DA_Vayne19",
-      "DA_Zac19"
+      "DA_Graves19"
     ],
     "core": [
+      "DA_Zac19",
       "DA_Yorick19",
       "DA_Pyke19",
-      "DA_Graves19",
       "DA_Olaf19",
       "DA_Taric19",
       "DA_TwistedFate19",
@@ -1063,10 +2022,10 @@
       {
         "level": 6,
         "units": [
-          "DA_Zac19",
           "DA_Vayne19",
-          "DA_Yorick19",
           "DA_Graves19",
+          "DA_Zac19",
+          "DA_Yorick19",
           "DA_Olaf19",
           "DA_Taric19"
         ],
@@ -1075,11 +2034,11 @@
       {
         "level": 8,
         "units": [
-          "DA_Zac19",
           "DA_Vayne19",
-          "DA_Olaf19",
-          "DA_Yorick19",
           "DA_Graves19",
+          "DA_Olaf19",
+          "DA_Zac19",
+          "DA_Yorick19",
           "DA_Taric19",
           "DA_Pyke19",
           "DA_Gnar19"
@@ -1089,8 +2048,8 @@
         "level": 9,
         "units": [
           "DA_Vayne19",
-          "DA_Zac19",
           "DA_Graves19",
+          "DA_Zac19",
           "DA_Yorick19",
           "DA_Pyke19",
           "DA_Olaf19",
@@ -1103,8 +2062,8 @@
         "level": 10,
         "units": [
           "DA_Vayne19",
-          "DA_Zac19",
           "DA_Graves19",
+          "DA_Zac19",
           "DA_Yorick19",
           "DA_Pyke19",
           "DA_Olaf19",
@@ -1114,21 +2073,85 @@
           "DA_Rell19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Olaf19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Gnar19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Taric19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Vayne19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_KrakensFury",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Zac19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_Pyke19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Graves19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_HandOfJustice",
+          "DA_Deathblade"
+        ]
+      },
+      "DA_Yorick19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_TwistedFate19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
-    "id": "hyperpop-kobuko",
+    "id": "hyperpop-teemo",
     "setId": 19,
-    "name": "Hyperpop Kobuko",
+    "name": "Hyperpop Teemo",
     "difficulty": 3,
     "carries": [
-      "DA_Kobuko19",
-      "DA_Teemo19"
+      "DA_Teemo19",
+      "DA_Seraphine19_Indie"
     ],
     "core": [
       "DA_Ziggs19",
+      "DA_Kobuko19",
       "DA_Lulu19",
-      "DA_Seraphine19_Indie",
       "DA_Tristana19",
       "DA_Swain19",
       "DA_Garen19"
@@ -1144,10 +2167,10 @@
       {
         "level": 6,
         "units": [
-          "DA_Kobuko19",
-          "DA_Ziggs19",
-          "DA_Lulu19",
           "DA_Seraphine19_Indie",
+          "DA_Ziggs19",
+          "DA_Kobuko19",
+          "DA_Lulu19",
           "DA_Tristana19",
           "DA_Swain19"
         ],
@@ -1156,12 +2179,12 @@
       {
         "level": 8,
         "units": [
-          "DA_Kobuko19",
           "DA_Teemo19",
+          "DA_Seraphine19_Indie",
           "DA_Ziggs19",
+          "DA_Kobuko19",
           "DA_Tristana19",
           "DA_Swain19",
-          "DA_Seraphine19_Indie",
           "DA_Lulu19",
           "DA_Garen19"
         ]
@@ -1170,10 +2193,10 @@
         "level": 9,
         "units": [
           "DA_Teemo19",
-          "DA_Kobuko19",
-          "DA_Ziggs19",
-          "DA_Lulu19",
           "DA_Seraphine19_Indie",
+          "DA_Ziggs19",
+          "DA_Kobuko19",
+          "DA_Lulu19",
           "DA_Tristana19",
           "DA_Swain19",
           "DA_Garen19",
@@ -1183,10 +2206,10 @@
       {
         "level": 10,
         "units": [
-          "DA_Kobuko19",
+          "DA_Seraphine19_Indie",
           "DA_Teemo19",
           "DA_Ziggs19",
-          "DA_Seraphine19_Indie",
+          "DA_Kobuko19",
           "DA_Lulu19",
           "DA_Tristana19",
           "DA_Swain19",
@@ -1195,21 +2218,90 @@
           "DA_Rell19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Ziggs19": {
+        "role": "flex",
+        "star": 3,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Kobuko19": {
+        "role": "tank",
+        "star": 3,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Seraphine19_Indie": {
+        "role": "carry",
+        "star": 3,
+        "items": [
+          "DA_VoidStaff",
+          "DA_Morellonomicon",
+          "DA_RedBuff"
+        ]
+      },
+      "DA_Lulu19": {
+        "role": "flex",
+        "star": 3,
+        "items": [
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Tristana19": {
+        "role": "flex",
+        "star": 3,
+        "items": []
+      },
+      "DA_Swain19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Teemo19": {
+        "role": "carry",
+        "star": 1,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin",
+          "DA_StrikersFlail"
+        ]
+      },
+      "DA_Garen19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
-    "id": "k-da-ahri-mel",
+    "id": "k-da-ahri-swain",
     "setId": 19,
-    "name": "K/DA Ahri (Mel)",
+    "name": "K/DA Ahri (Swain)",
     "difficulty": 2,
     "carries": [
       "DA_19_Ahri",
-      "DA_Garen19"
+      "DA_Mel19"
     ],
     "core": [
       "DA_Leona19",
+      "DA_Garen19",
       "DA_KSante19",
-      "DA_Mel19",
       "DA_Swain19"
     ],
     "flex": [
@@ -1228,11 +2320,11 @@
       {
         "level": 6,
         "units": [
-          "DA_Garen19",
           "DA_19_Ahri",
-          "DA_Leona19",
-          "DA_KSante19",
           "DA_Mel19",
+          "DA_Leona19",
+          "DA_Garen19",
+          "DA_KSante19",
           "DA_Swain19"
         ],
         "estimated": true
@@ -1240,12 +2332,12 @@
       {
         "level": 8,
         "units": [
-          "DA_Garen19",
           "DA_19_Ahri",
+          "DA_Mel19",
+          "DA_Garen19",
           "DA_Leona19",
           "DA_Swain19",
           "DA_KSante19",
-          "DA_Mel19",
           "DA_Galio19",
           "DA_Nidalee19"
         ]
@@ -1253,11 +2345,11 @@
       {
         "level": 9,
         "units": [
-          "DA_Garen19",
           "DA_19_Ahri",
-          "DA_Leona19",
-          "DA_KSante19",
           "DA_Mel19",
+          "DA_Leona19",
+          "DA_Garen19",
+          "DA_KSante19",
           "DA_Swain19",
           "DA_Nidalee19",
           "DA_Galio19",
@@ -1268,9 +2360,9 @@
         "level": 10,
         "units": [
           "DA_19_Ahri",
-          "DA_Garen19",
-          "DA_Leona19",
           "DA_Mel19",
+          "DA_Leona19",
+          "DA_Garen19",
           "DA_Swain19",
           "DA_KSante19",
           "DA_Nidalee19",
@@ -1279,7 +2371,69 @@
           "DA_Smeech19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Mel19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff",
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_Garen19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_19_Ahri": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin",
+          "DA_StrikersFlail"
+        ]
+      },
+      "DA_Nidalee19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Swain19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "rock-kayle",
@@ -1287,10 +2441,10 @@
     "name": "Rock Kayle",
     "difficulty": 3,
     "carries": [
-      "DA_Kayle19",
-      "DA_Yorick19"
+      "DA_Kayle19"
     ],
     "core": [
+      "DA_Yorick19",
       "DA_Swain19",
       "DA_Olaf19",
       "DA_Galio19",
@@ -1324,20 +2478,20 @@
         "level": 8,
         "units": [
           "DA_Kayle19",
-          "DA_Yorick19",
           "DA_Swain19",
           "DA_Bard19",
           "DA_Galio19",
           "DA_Locke19",
           "DA_Olaf19",
+          "DA_Yorick19",
           "DA_Mel19"
         ]
       },
       {
         "level": 9,
         "units": [
-          "DA_Yorick19",
           "DA_Kayle19",
+          "DA_Yorick19",
           "DA_Olaf19",
           "DA_Swain19",
           "DA_Galio19",
@@ -1351,8 +2505,8 @@
         "level": 10,
         "units": [
           "DA_Kayle19",
-          "DA_Yorick19",
           "DA_Swain19",
+          "DA_Yorick19",
           "DA_Olaf19",
           "DA_Galio19",
           "DA_Locke19",
@@ -1362,7 +2516,76 @@
           "DA_Zeri19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Swain19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Kayle19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_JeweledGauntlet",
+          "DA_StrikersFlail"
+        ]
+      },
+      "DA_Locke19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves"
+        ]
+      },
+      "DA_Olaf19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Mel19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Yorick19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Bard19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Zeri19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_InfinityEdge"
+        ]
+      }
+    }
   },
   {
     "id": "juggernaut-vayne-braum",
@@ -1444,19 +2667,92 @@
           "DA_Vi19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Olaf19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Gnar19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Kaisa19": {
+        "role": "flex",
+        "star": 3,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_KrakensFury",
+          "DA_Deathblade"
+        ]
+      },
+      "DA_Draven19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Braum19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yorick19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_TwistedFate19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Vayne19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_KrakensFury",
+          "DA_InfinityEdge"
+        ]
+      },
+      "DA_Vi19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Zac19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Pyke19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
-    "id": "beach-pop-zac",
+    "id": "beach-pop-graves",
     "setId": 19,
-    "name": "Beach Pop Zac",
+    "name": "Beach Pop Graves",
     "difficulty": 3,
     "carries": [
-      "DA_Zac19",
-      "DA_Graves19"
+      "DA_Graves19",
+      "DA_Taliyah19"
     ],
     "core": [
-      "DA_Taliyah19",
+      "DA_Zac19",
       "DA_Renekton19",
       "DA_Taric19",
       "DA_Yuumi19",
@@ -1476,8 +2772,8 @@
       {
         "level": 6,
         "units": [
-          "DA_Zac19",
           "DA_Graves19",
+          "DA_Zac19",
           "DA_Renekton19",
           "DA_Taric19",
           "DA_Yuumi19",
@@ -1488,11 +2784,11 @@
       {
         "level": 8,
         "units": [
-          "DA_Zac19",
           "DA_Graves19",
-          "DA_Taric19",
-          "DA_Renekton19",
           "DA_Taliyah19",
+          "DA_Taric19",
+          "DA_Zac19",
+          "DA_Renekton19",
           "DA_Yuumi19",
           "DA_Illaoi19",
           "DA_Syndra19"
@@ -1501,9 +2797,9 @@
       {
         "level": 9,
         "units": [
-          "DA_Zac19",
-          "DA_Graves19",
           "DA_Taliyah19",
+          "DA_Graves19",
+          "DA_Zac19",
           "DA_Renekton19",
           "DA_Taric19",
           "DA_Yuumi19",
@@ -1515,11 +2811,11 @@
       {
         "level": 10,
         "units": [
-          "DA_Zac19",
           "DA_Graves19",
-          "DA_Renekton19",
-          "DA_Taric19",
           "DA_Taliyah19",
+          "DA_Renekton19",
+          "DA_Zac19",
+          "DA_Taric19",
           "DA_Yuumi19",
           "DA_Illaoi19",
           "DA_Pyke19",
@@ -1527,7 +2823,79 @@
           "DA_KSante19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Illaoi19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Zoe19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Renekton19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Zac19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Pyke19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Taric19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Graves19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_HandOfJustice",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Taliyah19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Yuumi19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_Oceansong19_Emblem",
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Syndra19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "k-da-ahri",
@@ -1610,19 +2978,83 @@
           "DA_Nidalee19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Illaoi19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yuumi19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff",
+          "DA_Morellonomicon",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_19_Ahri": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Garen19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Nidalee19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet"
+        ]
+      }
+    }
   },
   {
-    "id": "ionic-spark-jinx-xayah",
+    "id": "ionic-spark-jinx-wukong",
     "setId": 19,
-    "name": "Ionic Spark Jinx (Xayah)",
+    "name": "Ionic Spark Jinx (Wukong)",
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
-      "DA_Shyvana19"
+      "DA_Xayah19"
     ],
     "core": [
-      "DA_Xayah19",
+      "DA_Shyvana19",
       "DA_Wukong19",
       "DA_LeeSin19",
       "DA_Janna19"
@@ -1643,8 +3075,8 @@
         "level": 6,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
           "DA_Xayah19",
+          "DA_Shyvana19",
           "DA_Wukong19",
           "DA_Elise19",
           "DA_Lux19"
@@ -1655,8 +3087,8 @@
         "level": 9,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
           "DA_Xayah19",
+          "DA_Shyvana19",
           "DA_Wukong19",
           "DA_LeeSin19",
           "DA_Janna19",
@@ -1665,7 +3097,72 @@
           "DA_Lux19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Jinx19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Xayah19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Shyvana19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Wukong19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Gwen19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_GiantSlayer"
+        ]
+      },
+      "DA_Janna19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_RabadonsDeathcap"
+        ]
+      },
+      "DA_LeeSin19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Elise19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Lux19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
     "id": "rock-aurora",
@@ -1673,14 +3170,14 @@
     "name": "Rock Aurora",
     "difficulty": 3,
     "carries": [
-      "DA_Aurora19",
-      "DA_Alistar19"
+      "DA_Aurora19"
     ],
     "core": [
       "DA_Swain19",
       "DA_Bard19",
       "DA_Galio19",
       "DA_Pyke19",
+      "DA_Alistar19",
       "DA_Locke19",
       "DA_Mel19"
     ],
@@ -1696,10 +3193,10 @@
         "level": 6,
         "units": [
           "DA_Aurora19",
-          "DA_Alistar19",
           "DA_Swain19",
           "DA_Bard19",
           "DA_Galio19",
+          "DA_Alistar19",
           "DA_Locke19"
         ],
         "estimated": true
@@ -1708,8 +3205,8 @@
         "level": 8,
         "units": [
           "DA_Aurora19",
-          "DA_Alistar19",
           "DA_Bard19",
+          "DA_Alistar19",
           "DA_Galio19",
           "DA_Swain19",
           "DA_Pyke19",
@@ -1746,7 +3243,76 @@
           "DA_Smeech19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Bard19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_VoidStaff",
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_Swain19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Alistar19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_ProtectorsVow",
+          "DA_ProtectorsVow",
+          "DA_ProtectorsVow"
+        ]
+      },
+      "DA_Pyke19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_EdgeOfNight"
+        ]
+      },
+      "DA_Mel19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Aurora19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin",
+          "DA_StrikersFlail"
+        ]
+      },
+      "DA_Locke19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves"
+        ]
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      }
+    }
   },
   {
     "id": "pentakill-kayle",
@@ -1812,19 +3378,82 @@
           "DA_Garen19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Olaf19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Kayle19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_VoidStaff",
+          "DA_RedBuff"
+        ]
+      },
+      "DA_Locke19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Pentakill19_Emblem"
+        ]
+      },
+      "DA_Yorick19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SpiritVisage",
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Viego19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Swain19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Mordekaiser19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_Bloodthirster",
+          "DA_EdgeOfNight",
+          "DA_GuinsoosRageblade"
+        ]
+      },
+      "DA_Karthus19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Garen19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Pentakill19_Emblem"
+        ]
+      }
+    }
   },
   {
-    "id": "classical-thresh",
+    "id": "classical-jhin",
     "setId": 19,
-    "name": "Classical Thresh",
+    "name": "Classical Jhin",
     "difficulty": 3,
     "carries": [
-      "DA_Thresh19",
-      "DA_Jhin19"
+      "DA_Jhin19",
+      "DA_Vladimir19"
     ],
     "core": [
-      "DA_Vladimir19",
+      "DA_Thresh19",
       "DA_Lucian19",
       "DA_Nasus19",
       "DA_Galio19",
@@ -1843,8 +3472,8 @@
       {
         "level": 6,
         "units": [
-          "DA_Thresh19",
           "DA_Jhin19",
+          "DA_Thresh19",
           "DA_Lucian19",
           "DA_Nasus19",
           "DA_Galio19",
@@ -1856,10 +3485,10 @@
         "level": 8,
         "units": [
           "DA_Jhin19",
+          "DA_Vladimir19",
           "DA_Thresh19",
           "DA_Galio19",
           "DA_Lucian19",
-          "DA_Vladimir19",
           "DA_Nasus19",
           "DA_Mel19",
           "DA_KSante19"
@@ -1868,9 +3497,9 @@
       {
         "level": 9,
         "units": [
-          "DA_Thresh19",
-          "DA_Jhin19",
           "DA_Vladimir19",
+          "DA_Jhin19",
+          "DA_Thresh19",
           "DA_Lucian19",
           "DA_Nasus19",
           "DA_KSante19",
@@ -1883,8 +3512,8 @@
         "level": 10,
         "units": [
           "DA_Jhin19",
-          "DA_Thresh19",
           "DA_Vladimir19",
+          "DA_Thresh19",
           "DA_Lucian19",
           "DA_Nasus19",
           "DA_Galio19",
@@ -1894,7 +3523,75 @@
           "DA_Rakan19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Jhin19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_Deathblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Nasus19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Vladimir19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_Morellonomicon",
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Mel19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Thresh19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Rakan19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_ProtectorsVow",
+          "DA_Virtuosos19_Emblem"
+        ]
+      }
+    }
   },
   {
     "id": "ionic-spark-jinx",
@@ -1903,12 +3600,12 @@
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
-      "DA_Shyvana19"
+      "DA_Yuumi19"
     ],
     "core": [
+      "DA_Shyvana19",
       "DA_Annie19",
       "DA_Lucian19",
-      "DA_Yuumi19",
       "DA_Galio19",
       "DA_Braum19",
       "DA_Mel19",
@@ -1926,10 +3623,10 @@
         "level": 6,
         "units": [
           "DA_Jinx19",
+          "DA_Yuumi19",
           "DA_Shyvana19",
           "DA_Annie19",
           "DA_Lucian19",
-          "DA_Yuumi19",
           "DA_Galio19"
         ],
         "estimated": true
@@ -1938,10 +3635,10 @@
         "level": 8,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
-          "DA_Annie19",
-          "DA_Lucian19",
           "DA_Yuumi19",
+          "DA_Annie19",
+          "DA_Shyvana19",
+          "DA_Lucian19",
           "DA_Galio19",
           "DA_Braum19",
           "DA_Mel19"
@@ -1950,11 +3647,11 @@
       {
         "level": 9,
         "units": [
-          "DA_Shyvana19",
           "DA_Jinx19",
+          "DA_Yuumi19",
+          "DA_Shyvana19",
           "DA_Annie19",
           "DA_Lucian19",
-          "DA_Yuumi19",
           "DA_Braum19",
           "DA_Galio19",
           "DA_Mel19",
@@ -1965,18 +3662,83 @@
         "level": 10,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
+          "DA_Yuumi19",
           "DA_Lucian19",
           "DA_Annie19",
+          "DA_Shyvana19",
           "DA_Galio19",
-          "DA_Yuumi19",
           "DA_Braum19",
           "DA_Smeech19",
           "DA_Mel19",
           "DA_Rakan19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Annie19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yuumi19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Jinx19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Mel19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Shyvana19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Braum19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 1,
+        "items": []
+      },
+      "DA_Rakan19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_Morellonomicon"
+        ]
+      }
+    }
   },
   {
     "id": "swiftstriker-zeri",
@@ -2047,21 +3809,100 @@
           "DA_Rell19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Bard19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Zeri19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_LastWhisper",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_Crownguard",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Vi19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_ThiefsGloves",
+          "DA_SteraksGage"
+        ]
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_Jax19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage"
+        ]
+      },
+      "DA_Swain19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Gragas19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
-    "id": "beach-pop-zac-syndra",
+    "id": "beach-pop-taliyah",
     "setId": 19,
-    "name": "Beach Pop Zac (Syndra)",
+    "name": "Beach Pop Taliyah",
     "difficulty": 3,
     "carries": [
-      "DA_Zac19",
+      "DA_Taliyah19",
       "DA_Graves19"
     ],
     "core": [
+      "DA_Zac19",
       "DA_Taric19",
       "DA_Syndra19",
-      "DA_Taliyah19",
       "DA_Renekton19"
     ],
     "flex": [
@@ -2078,8 +3919,8 @@
       {
         "level": 6,
         "units": [
-          "DA_Zac19",
           "DA_Graves19",
+          "DA_Zac19",
           "DA_Taric19",
           "DA_Syndra19",
           "DA_Renekton19",
@@ -2090,12 +3931,12 @@
       {
         "level": 9,
         "units": [
-          "DA_Zac19",
+          "DA_Taliyah19",
           "DA_Graves19",
           "DA_Taric19",
+          "DA_Zac19",
           "DA_Syndra19",
           "DA_Renekton19",
-          "DA_Taliyah19",
           "DA_Garen19",
           "DA_Nidalee19",
           "DA_Nunu19"
@@ -2104,11 +3945,11 @@
       {
         "level": 10,
         "units": [
-          "DA_Zac19",
+          "DA_Taliyah19",
           "DA_Graves19",
           "DA_Renekton19",
+          "DA_Zac19",
           "DA_Syndra19",
-          "DA_Taliyah19",
           "DA_Taric19",
           "DA_Nidalee19",
           "DA_Rakan19",
@@ -2116,21 +3957,107 @@
           "DA_Lucian19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Taric19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Renekton19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Zac19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_Syndra19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Taliyah19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Nidalee19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Oceansong19_Emblem",
+          "DA_RabadonsDeathcap"
+        ]
+      },
+      "DA_Graves19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_Deathblade",
+          "DA_HandOfJustice"
+        ]
+      },
+      "DA_Rakan19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_Morellonomicon",
+          "DA_Oceansong19_Emblem",
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Garen19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage"
+        ]
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_Choreographer19_Emblem",
+          "DA_Juggernaut19_Emblem",
+          "DA_Oceansong19_Emblem"
+        ]
+      },
+      "DA_Zoe19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
-    "id": "k-da-ahri-alune",
+    "id": "k-da-ahri-malzahar",
     "setId": 19,
-    "name": "K/DA Ahri (Alune)",
-    "difficulty": 2,
+    "name": "K/DA Ahri (Malzahar)",
+    "difficulty": 3,
     "carries": [
       "DA_19_Ahri",
-      "DA_Garen19"
+      "DA_Alune19"
     ],
     "core": [
       "DA_Leona19",
+      "DA_Garen19",
       "DA_KSante19",
-      "DA_Alune19",
       "DA_Malzahar19",
       "DA_Yone19"
     ],
@@ -2149,11 +4076,11 @@
       {
         "level": 6,
         "units": [
-          "DA_Garen19",
+          "DA_Alune19",
           "DA_19_Ahri",
           "DA_Leona19",
+          "DA_Garen19",
           "DA_KSante19",
-          "DA_Alune19",
           "DA_Malzahar19"
         ],
         "estimated": true
@@ -2161,10 +4088,10 @@
       {
         "level": 8,
         "units": [
-          "DA_Garen19",
+          "DA_Alune19",
           "DA_19_Ahri",
           "DA_Leona19",
-          "DA_Alune19",
+          "DA_Garen19",
           "DA_KSante19",
           "DA_Malzahar19",
           "DA_Yone19",
@@ -2174,11 +4101,11 @@
       {
         "level": 9,
         "units": [
-          "DA_Garen19",
           "DA_19_Ahri",
+          "DA_Alune19",
+          "DA_Garen19",
           "DA_Leona19",
           "DA_KSante19",
-          "DA_Alune19",
           "DA_Malzahar19",
           "DA_Yone19",
           "DA_Nidalee19",
@@ -2189,10 +4116,10 @@
         "level": 10,
         "units": [
           "DA_19_Ahri",
+          "DA_Alune19",
           "DA_Garen19",
           "DA_Leona19",
           "DA_KSante19",
-          "DA_Alune19",
           "DA_DrMundo19",
           "DA_Malzahar19",
           "DA_Nidalee19",
@@ -2200,7 +4127,72 @@
           "DA_Viego19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Malzahar19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Alune19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_RedBuff",
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Nidalee19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Garen19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_SteraksGage",
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_WarmogsArmor"
+        ]
+      },
+      "DA_19_Ahri": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Viego19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yone19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "heartsteel-aphelios",
@@ -2284,19 +4276,83 @@
           "DA_Ezreal19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Kayn19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Sett19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_KSante19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Ezreal19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Alune19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yone19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_HandOfJustice",
+          "DA_SteraksGage"
+        ]
+      },
+      "DA_Aphelios19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_KrakensFury"
+        ]
+      },
+      "DA_DrMundo19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Leona19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_Nunu19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   },
   {
     "id": "gu-feng-xayah-lucian",
     "setId": 19,
     "name": "Gu Feng Xayah (Lucian)",
-    "difficulty": 3,
+    "difficulty": 2,
     "carries": [
-      "DA_Xayah19",
-      "DA_Wukong19"
+      "DA_Xayah19"
     ],
     "core": [
       "DA_Lucian19",
+      "DA_Wukong19",
       "DA_Galio19",
       "DA_Yuumi19",
       "DA_Illaoi19"
@@ -2317,8 +4373,8 @@
         "level": 6,
         "units": [
           "DA_Xayah19",
-          "DA_Wukong19",
           "DA_Lucian19",
+          "DA_Wukong19",
           "DA_Galio19",
           "DA_Yuumi19",
           "DA_Illaoi19"
@@ -2329,8 +4385,8 @@
         "level": 9,
         "units": [
           "DA_Xayah19",
-          "DA_Wukong19",
           "DA_Lucian19",
+          "DA_Wukong19",
           "DA_Illaoi19",
           "DA_Yuumi19",
           "DA_Galio19",
@@ -2343,10 +4399,10 @@
         "level": 10,
         "units": [
           "DA_Xayah19",
-          "DA_Wukong19",
           "DA_Lucian19",
           "DA_Galio19",
           "DA_Yuumi19",
+          "DA_Wukong19",
           "DA_Illaoi19",
           "DA_LeeSin19",
           "DA_Janna19",
@@ -2354,19 +4410,89 @@
           "DA_Smeech19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Xayah19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_InfinityEdge",
+          "DA_LastWhisper",
+          "DA_SpearOfShojin"
+        ]
+      },
+      "DA_Lucian19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Galio19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Wukong19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor",
+          "DA_SpiritVisage"
+        ]
+      },
+      "DA_Janna19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Illaoi19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Yuumi19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_Morellonomicon"
+        ]
+      },
+      "DA_Smeech19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_GiantSlayer"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate"
+        ]
+      },
+      "DA_LeeSin19": {
+        "role": "flex",
+        "star": 1,
+        "items": [
+          "DA_EdgeOfNight",
+          "DA_SteraksGage"
+        ]
+      }
+    }
   },
   {
-    "id": "ionic-spark-shyvana",
+    "id": "ionic-spark-jinx-elise",
     "setId": 19,
-    "name": "Ionic Spark Shyvana",
+    "name": "Ionic Spark Jinx (Elise)",
     "difficulty": 3,
     "carries": [
-      "DA_Shyvana19",
-      "DA_Jinx19"
+      "DA_Jinx19",
+      "DA_Gwen19"
     ],
     "core": [
-      "DA_Gwen19",
+      "DA_Shyvana19",
       "DA_Elise19",
       "DA_Tibbers19",
       "DA_Annie19",
@@ -2386,8 +4512,8 @@
       {
         "level": 6,
         "units": [
-          "DA_Shyvana19",
           "DA_Jinx19",
+          "DA_Shyvana19",
           "DA_Elise19",
           "DA_Tibbers19",
           "DA_Annie19",
@@ -2398,10 +4524,10 @@
       {
         "level": 8,
         "units": [
-          "DA_Shyvana19",
+          "DA_Gwen19",
           "DA_Jinx19",
           "DA_Annie19",
-          "DA_Gwen19",
+          "DA_Shyvana19",
           "DA_Elise19",
           "DA_Tibbers19",
           "DA_KSante19",
@@ -2411,9 +4537,9 @@
       {
         "level": 9,
         "units": [
-          "DA_Shyvana19",
-          "DA_Jinx19",
           "DA_Gwen19",
+          "DA_Jinx19",
+          "DA_Shyvana19",
           "DA_Tibbers19",
           "DA_Elise19",
           "DA_Annie19",
@@ -2426,8 +4552,8 @@
         "level": 10,
         "units": [
           "DA_Jinx19",
-          "DA_Shyvana19",
           "DA_Gwen19",
+          "DA_Shyvana19",
           "DA_Elise19",
           "DA_Annie19",
           "DA_Tibbers19",
@@ -2437,6 +4563,71 @@
           "DA_Rell19"
         ]
       }
-    ]
+    ],
+    "units": {
+      "DA_Elise19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Tibbers19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_KSante19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_Jinx19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      "DA_Shyvana19": {
+        "role": "tank",
+        "star": 2,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_SpiritVisage",
+          "DA_Crownguard"
+        ]
+      },
+      "DA_Gwen19": {
+        "role": "carry",
+        "star": 2,
+        "items": [
+          "DA_JeweledGauntlet",
+          "DA_VoidStaff"
+        ]
+      },
+      "DA_Rell19": {
+        "role": "tank",
+        "star": 2,
+        "items": []
+      },
+      "DA_Aurora19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      },
+      "DA_MissFortune19": {
+        "role": "flex",
+        "star": 2,
+        "items": [
+          "DA_RedBuff"
+        ]
+      },
+      "DA_Annie19": {
+        "role": "flex",
+        "star": 2,
+        "items": []
+      }
+    }
   }
 ]
