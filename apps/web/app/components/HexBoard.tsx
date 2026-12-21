@@ -1,12 +1,13 @@
 import type { SetData } from "@tftalent/core";
-import type { ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { COLS, ROWS, cloneItems, type PlacedUnit } from "./board";
 import { allowDrop, readDrop, startDrag, type DragPayload } from "./dnd";
 import { Icon } from "./Icon";
 
-const HEX_W = 72; // Hex width in px
-const HEX_H = 82; // Hex height in px (pointy top)
-const ROW_STEP = HEX_H * 0.75; // Rows overlap by a quarter of a hex
+// Hex size follows the space the board has: bigger on wide screens, smaller on narrow ones
+const MIN_HEX_W = 36;
+const MAX_HEX_W = 84;
+const HEX_RATIO = 96 / 84; // Height / width of a pointy-top hex
 const HEX_SHAPE = "polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%)";
 
 // Hex border colour by champion cost
@@ -36,12 +37,28 @@ interface Props {
 }
 
 export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem, onRemove, card }: Props) {
+  // Measure the width the board may use and size the hexes to fit it
+  const frame = useRef<HTMLDivElement>(null);
+  const [HEX_W, setHexW] = useState(72);
+  useEffect(() => {
+    const el = frame.current;
+    if (!el) return;
+    const observer = new ResizeObserver(([entry]) => {
+      const fit = Math.floor(entry.contentRect.width / (COLS + 0.5));
+      setHexW(Math.max(MIN_HEX_W, Math.min(MAX_HEX_W, fit)));
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+  const HEX_H = Math.round(HEX_W * HEX_RATIO);
+  const ROW_STEP = HEX_H * 0.75; // Rows overlap by a quarter of a hex
   const width = COLS * HEX_W + HEX_W / 2;
   const height = (ROWS - 1) * ROW_STEP + HEX_H + 16; // Extra room for item icons under the last row
 
   return (
-    // The whole board accepts drops (and ignores them between hexes), so only a unit
-    // dragged off the board counts as removed
+    <div ref={frame} className="w-full min-w-0">
+    {/* The whole board accepts drops (and ignores them between hexes), so only a unit
+        dragged off the board counts as removed */}
     <div
       className="relative mx-auto"
       style={{ width, height }}
@@ -90,14 +107,27 @@ export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropIte
           );
         }),
       )}
-      {card && <CardBeside unit={units.find((u) => u.uid === selectedUid)} onDropItem={onDropItem}>{card}</CardBeside>}
+      {card && (
+        <CardBeside unit={units.find((u) => u.uid === selectedUid)} hexW={HEX_W} rowStep={ROW_STEP} onDropItem={onDropItem}>
+          {card}
+        </CardBeside>
+      )}
+    </div>
     </div>
   );
 }
 
 // Places the info card next to its unit: to the right of units on the left half, to the left of
 // units on the right half, so it never covers the unit itself. Items can be dropped on it too
-function CardBeside({ unit, onDropItem, children }: { unit?: PlacedUnit; onDropItem: (uid: string, itemId: string) => void; children: ReactNode }) {
+interface CardBesideProps {
+  unit?: PlacedUnit;
+  hexW: number;
+  rowStep: number;
+  onDropItem: (uid: string, itemId: string) => void;
+  children: ReactNode;
+}
+
+function CardBeside({ unit, hexW: HEX_W, rowStep: ROW_STEP, onDropItem, children }: CardBesideProps) {
   if (!unit) return null;
   const hexLeft = unit.col * HEX_W + (unit.row % 2 ? HEX_W / 2 : 0);
   const left = unit.col <= 3 ? hexLeft + HEX_W + 8 : hexLeft - CARD_W - 8;

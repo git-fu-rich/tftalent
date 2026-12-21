@@ -191,8 +191,8 @@ export function Planner() {
       <div className="flex min-w-0 flex-col gap-5">
         <div className="flex items-stretch gap-5">
           {/* Board area: traits on the left, the board on the right */}
-          <section className="flex min-w-0 flex-1 justify-center gap-4 rounded-xl border border-neutral-800 bg-neutral-900/40 p-4">
-            <aside className="relative w-60 shrink-0">
+          <section className="flex min-w-0 flex-1 gap-4 rounded-xl border border-neutral-800 bg-neutral-900/40 p-4">
+            <aside className="relative w-48 shrink-0 2xl:w-60">
               {/* Positioned so a long trait list scrolls instead of making the area taller */}
               <div className="absolute inset-0 flex flex-col">
                 <h2 className="mb-2 text-sm font-semibold text-neutral-300">Traits</h2>
@@ -202,8 +202,8 @@ export function Planner() {
               </div>
             </aside>
 
-            <div className="flex flex-col">
-              <div className="mb-3 flex items-center gap-2">
+            <div className="flex min-w-0 flex-1 flex-col">
+              <div className="mb-3 flex flex-wrap items-center gap-2">
                 <h2 className="text-sm font-semibold text-neutral-300" title="Team slots used. Clones take none; some champions take 2">
                   Team size {slots}
                 </h2>

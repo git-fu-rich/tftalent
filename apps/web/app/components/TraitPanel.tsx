@@ -35,7 +35,7 @@ export function TraitPanel({ results, data }: { results: TraitResult[]; data: Se
             </span>
             <Icon src={trait.icon} alt="" size={20} />
             <div className="min-w-0 flex-1">
-              <p className="text-sm leading-tight break-words">
+              <p className="text-sm leading-tight hyphens-auto [overflow-wrap:anywhere]">
                 {trait.name}
                 {trait.countBy === "stars" && (
                   <span className="ml-1 text-xs text-yellow-300" title="Counts total star level, not champions">
