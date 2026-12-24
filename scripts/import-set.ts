@@ -8,6 +8,7 @@ import type { Champion, CloneRule, Item, ItemKind, SetData, Trait, TraitBreakpoi
 
 const DDRAGON = process.env.DDRAGON_URL ?? "https://ddragon.leagueoflegends.com";
 const LOCALE = "en_US";
+const LOCALE_ZH = "zh_CN"; // Simplified Chinese names, shown when the site is in Chinese
 const TIER_STYLES: TraitBreakpoint["style"][] = ["bronze", "silver", "gold", "prismatic"];
 
 // Raw Data Dragon shapes (only the fields we use)
@@ -84,6 +85,18 @@ async function main() {
     file<DDItem>("tft-item"),
     file<DDUnlock>("tft-unlockable"),
   ]);
+  // Chinese names have the same IDs. If they can't be loaded the import still works, in English only
+  const fileZh = <T>(name: string) => getJson<DDFile<T>>(`${base}/data/${LOCALE_ZH}/${name}.json`).catch(() => null);
+  const [zhChampions, zhTraits, zhItems, zhUnlocks] = await Promise.all([
+    fileZh<DDChampion>("tft-champion"),
+    fileZh<DDTrait>("tft-trait"),
+    fileZh<DDItem>("tft-item"),
+    fileZh<DDUnlock>("tft-unlockable"),
+  ]);
+  const zh = (names: DDFile<{ name: string }> | null, id: string) => {
+    const name = names?.data[id]?.name?.trim();
+    return name ? { nameZh: name } : {};
+  };
 
   const warnings: string[] = [];
 
@@ -125,6 +138,7 @@ async function main() {
       id: t.id,
       setId,
       name: t.name,
+      ...zh(zhTraits, t.id),
       description: m.description,
       breakpoints: toBreakpoints(m.breakpoints),
       icon: img(t.image),
@@ -147,10 +161,12 @@ async function main() {
     }
     const u = ddUnlocks.data[c.id];
     const description = u?.conditions?.map((x) => plainText(x.description ?? "")).filter(Boolean).join(" / ");
+    const descriptionZh = zhUnlocks?.data[c.id]?.conditions?.map((x) => plainText(x.description ?? "")).filter(Boolean).join(" / ");
     champions[c.id] = {
       id: c.id,
       setId,
       name: c.name,
+      ...zh(zhChampions, c.id),
       cost: c.cost,
       traits: traitIds,
       icon: img(c.image, "icon"),
@@ -158,7 +174,13 @@ async function main() {
       ...(m.clones ? { clones: m.clones } : {}),
       ...(m.range ? { range: m.range } : {}),
       ...(u
-        ? { unlock: { description: description ?? "", ...(u.requiredPlayerLevel ? { minLevel: u.requiredPlayerLevel } : {}) } }
+        ? {
+            unlock: {
+              description: description ?? "",
+              ...(descriptionZh ? { descriptionZh } : {}),
+              ...(u.requiredPlayerLevel ? { minLevel: u.requiredPlayerLevel } : {}),
+            },
+          }
         : {}),
     };
   }
@@ -183,7 +205,7 @@ async function main() {
         continue;
       }
     }
-    items[i.id] = { id: i.id, setId, name: i.name, icon: img(i.image), kind, ...(grantsTrait ? { grantsTrait } : {}) };
+    items[i.id] = { id: i.id, setId, name: i.name, ...zh(zhItems, i.id), icon: img(i.image), kind, ...(grantsTrait ? { grantsTrait } : {}) };
   }
 
   const data: SetData & { meta: { source: string; version: string; fetchedAt: string } } = {
@@ -209,6 +231,10 @@ async function main() {
   const byKind = new Map<string, number>();
   for (const i of Object.values(items)) byKind.set(i.kind!, (byKind.get(i.kind!) ?? 0) + 1);
   console.log(`  Items:     ${Object.keys(items).length} (${[...byKind].map(([k, n]) => `${n} ${k}`).join(", ")}), ${skipped.length} left out`);
+  const withZh = (o: Record<string, { nameZh?: string }>) => Object.values(o).filter((x) => x.nameZh).length;
+  console.log(
+    `  Chinese names:  ${withZh(champions)}/${Object.keys(champions).length} champions, ${withZh(traits)}/${Object.keys(traits).length} traits, ${withZh(items)}/${Object.keys(items).length} items`,
+  );
   console.log(`\nManual file: ${manualPath}${added ? ` (${added} new blank entries added)` : ""}`);
   console.log(`  Champions with traits filled in:    ${filledChamps}/${Object.keys(champions).length}`);
   console.log(`  Traits with breakpoints filled in:  ${filledTraits}/${Object.keys(traits).length}`);

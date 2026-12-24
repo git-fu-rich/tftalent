@@ -1,12 +1,13 @@
 import type { Comp, CompMatch, CompStage, SetData } from "@tftalent/core";
 import { useState } from "react";
+import { useI18n, type StringKey } from "./i18n";
 import { Icon } from "./Icon";
 import { COST_BORDER } from "./styles";
 
-const DIFFICULTY: Record<Comp["difficulty"], { label: string; className: string }> = {
-  1: { label: "Easy", className: "bg-green-700 text-green-100" },
-  2: { label: "Medium", className: "bg-yellow-600 text-yellow-50" },
-  3: { label: "Hard", className: "bg-red-700 text-red-100" },
+const DIFFICULTY: Record<Comp["difficulty"], { label: StringKey; className: string }> = {
+  1: { label: "easy", className: "bg-green-700 text-green-100" },
+  2: { label: "medium", className: "bg-yellow-600 text-yellow-50" },
+  3: { label: "hard", className: "bg-red-700 text-red-100" },
 };
 
 interface Props {
@@ -19,12 +20,13 @@ interface Props {
 }
 
 export function RecommendPanel({ matches, data, boardEmpty, onBoard, onAdd, onApply }: Props) {
+  const { t } = useI18n();
   return (
     <div className="flex flex-col gap-3">
       <p className="text-xs text-neutral-400">
-        {boardEmpty ? "Beginner-friendly comps to aim for:" : "Comps your board is closest to:"}
+        {boardEmpty ? t("beginnerComps") : t("closestComps")}
       </p>
-      {matches.length === 0 && <p className="text-sm text-neutral-500">No comp matches these champions yet.</p>}
+      {matches.length === 0 && <p className="text-sm text-neutral-500">{t("noComps")}</p>}
       {matches.map((m) => (
         <CompCard
           key={m.comp.id}
@@ -59,6 +61,7 @@ interface CardProps {
 }
 
 function CompCard({ match, data, showScore, onBoard, onAdd, onApply }: CardProps) {
+  const { t, compName } = useI18n();
   const { comp, score } = match;
   const difficulty = DIFFICULTY[comp.difficulty];
   const stats = comp.stats;
@@ -72,16 +75,16 @@ function CompCard({ match, data, showScore, onBoard, onAdd, onApply }: CardProps
   return (
     <div className="rounded-lg border border-neutral-800 bg-neutral-900 p-3">
       <div className="mb-1 flex items-center justify-between gap-2">
-        <h3 className="truncate text-sm font-semibold">{comp.name}</h3>
-        <span className={`shrink-0 rounded px-1.5 py-0.5 text-xs ${difficulty.className}`}>{difficulty.label}</span>
+        <h3 className="truncate text-sm font-semibold">{compName(comp, data)}</h3>
+        <span className={`shrink-0 rounded px-1.5 py-0.5 text-xs ${difficulty.className}`}>{t(difficulty.label)}</span>
       </div>
 
       <p className="mb-2 text-xs text-neutral-400">
-        {stats && `Avg #${stats.avgPlacement.toFixed(2)} · Top 4 ${Math.round(stats.top4Rate * 100)}% · ${stats.games} games`}
+        {stats && t("stats", { avg: stats.avgPlacement.toFixed(2), top4: Math.round(stats.top4Rate * 100), games: stats.games })}
       </p>
 
       {showScore && (
-        <div className="mb-2 h-1.5 overflow-hidden rounded bg-neutral-800" title={`${Math.round(score * 100)}% match`}>
+        <div className="mb-2 h-1.5 overflow-hidden rounded bg-neutral-800" title={t("match", { n: Math.round(score * 100) })}>
           <div className="h-full bg-sky-500" style={{ width: `${Math.round(score * 100)}%` }} />
         </div>
       )}
@@ -94,30 +97,29 @@ function CompCard({ match, data, showScore, onBoard, onAdd, onApply }: CardProps
               onClick={() => setLevel(s.level)}
               className={`rounded px-2 py-0.5 text-xs ${s.level === shown.level ? "bg-neutral-700 text-white" : "text-neutral-400 hover:text-white"}`}
             >
-              Lv {s.level}
-              {s.estimated && " (est.)"}
+              {s.estimated ? t("levelEst", { n: s.level }) : t("level", { n: s.level })}
             </button>
           ))}
         </div>
       )}
 
       <p className="mb-1 text-xs text-neutral-500">
-        Level {shown.level} board · you have {have}/{shown.units.length}
-        {shown.estimated && " · estimated from the final board"}
+        {t("levelBoard", { n: shown.level, have, total: shown.units.length })}
+        {shown.estimated && t("estimated")}
       </p>
       <UnitRow ids={shown.units} data={data} carries={comp.carries} onBoard={onBoard} onAdd={onAdd} />
 
       <div className="mt-2 flex items-center gap-2">
         <button
           onClick={() => onApply(comp, shown.level)}
-          title="Put this board on the planner with its usual items, star levels and suggested positions. Undo brings your board back"
+          title={t("applyTip")}
           className="rounded bg-amber-500 px-2.5 py-1 text-xs font-semibold text-black hover:bg-amber-400"
         >
-          Apply Lv {shown.level}
+          {t("apply", { n: shown.level })}
         </button>
         {stages.length > 1 && (
           <button onClick={() => setOpen(!open)} className="text-xs text-sky-400 hover:text-sky-300">
-            {open ? "Hide other levels" : "Show other levels"}
+            {open ? t("hideLevels") : t("showLevels")}
           </button>
         )}
       </div>
@@ -136,6 +138,7 @@ interface UnitRowProps {
 
 // Units of a comp: ones already on the board in full colour, missing ones faded and clickable
 function UnitRow({ ids, data, carries, onBoard, onAdd }: UnitRowProps) {
+  const { t, name, unlockText } = useI18n();
   return (
     <div className="flex flex-wrap gap-1">
       {ids.map((id) => {
@@ -143,7 +146,12 @@ function UnitRow({ ids, data, carries, onBoard, onAdd }: UnitRowProps) {
         if (!c) return null;
         const have = onBoard.has(id);
         const carry = carries.includes(id);
-        const tip = [c.name, carry ? "carry" : "", c.unlock ? `unlock: ${c.unlock.description}` : "", have ? "on your board" : "click to add"]
+        const tip = [
+          name(c),
+          carry ? t("carry") : "",
+          c.unlock ? t("unlock", { text: unlockText(c.unlock) }) : "",
+          have ? t("onBoard") : t("clickToAdd"),
+        ]
           .filter(Boolean)
           .join(" · ");
         return (
@@ -156,7 +164,7 @@ function UnitRow({ ids, data, carries, onBoard, onAdd }: UnitRowProps) {
               have ? "cursor-default" : "opacity-40 hover:opacity-100"
             }`}
           >
-            <Icon src={c.icon} alt={c.name} size={28} />
+            <Icon src={c.icon} alt={name(c)} size={28} />
             {c.unlock && <span className="absolute -right-1 -top-1 text-[10px]">🔒</span>}
           </button>
         );

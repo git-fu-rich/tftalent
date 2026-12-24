@@ -3,6 +3,10 @@
     "id": "bodyguard-jax",
     "setId": 19,
     "name": "Bodyguard Jax",
+    "nameParts": {
+      "trait": "DA_Bodyguard19",
+      "carry": "DA_Jax19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jax19",
@@ -148,6 +152,10 @@
     "id": "trickshot-draven",
     "setId": 19,
     "name": "Trickshot Draven",
+    "nameParts": {
+      "trait": "DA_Trickshot19",
+      "carry": "DA_Draven19"
+    },
     "difficulty": 1,
     "carries": [
       "DA_Draven19",
@@ -293,6 +301,10 @@
     "id": "k-da-evelynn",
     "setId": 19,
     "name": "K/DA Evelynn",
+    "nameParts": {
+      "trait": "DA_KDA19",
+      "carry": "DA_Evelynn19"
+    },
     "difficulty": 2,
     "carries": [
       "DA_Evelynn19",
@@ -440,6 +452,10 @@
     "id": "juggernaut-ashe",
     "setId": 19,
     "name": "Juggernaut Ashe",
+    "nameParts": {
+      "trait": "DA_Juggernaut19",
+      "carry": "DA_Ashe19"
+    },
     "difficulty": 2,
     "carries": [
       "DA_Ashe19",
@@ -571,6 +587,11 @@
     "id": "k-da-evelynn-lillia",
     "setId": 19,
     "name": "K/DA Evelynn (Lillia)",
+    "nameParts": {
+      "trait": "DA_KDA19",
+      "carry": "DA_Evelynn19",
+      "variant": "DA_Lillia19"
+    },
     "difficulty": 2,
     "carries": [
       "DA_Evelynn19",
@@ -698,6 +719,11 @@
     "id": "ionic-spark-jinx-miss-fortune",
     "setId": 19,
     "name": "Ionic Spark Jinx (Miss Fortune)",
+    "nameParts": {
+      "trait": "DA_IonicSpark19",
+      "carry": "DA_Jinx19",
+      "variant": "DA_MissFortune19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
@@ -842,6 +868,10 @@
     "id": "k-da-draven",
     "setId": 19,
     "name": "K/DA Draven",
+    "nameParts": {
+      "trait": "DA_KDA19",
+      "carry": "DA_Draven19"
+    },
     "difficulty": 1,
     "carries": [
       "DA_Draven19",
@@ -980,6 +1010,10 @@
     "id": "true-damage-senna",
     "setId": 19,
     "name": "True Damage Senna",
+    "nameParts": {
+      "trait": "DA_TrueDamage19",
+      "carry": "DA_Senna19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Senna19",
@@ -1136,6 +1170,10 @@
     "id": "slayer-viego",
     "setId": 19,
     "name": "Slayer Viego",
+    "nameParts": {
+      "trait": "DA_Mosher19",
+      "carry": "DA_Viego19"
+    },
     "difficulty": 1,
     "carries": [
       "DA_Viego19",
@@ -1261,6 +1299,10 @@
     "id": "prodigy-malzahar",
     "setId": 19,
     "name": "Prodigy Malzahar",
+    "nameParts": {
+      "trait": "DA_Prodigy19",
+      "carry": "DA_Malzahar19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Malzahar19",
@@ -1388,6 +1430,11 @@
     "id": "ionic-spark-jinx-tibbers",
     "setId": 19,
     "name": "Ionic Spark Jinx (Tibbers)",
+    "nameParts": {
+      "trait": "DA_IonicSpark19",
+      "carry": "DA_Jinx19",
+      "variant": "DA_Tibbers19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
@@ -1539,6 +1586,10 @@
     "id": "hitmaker-xayah",
     "setId": 19,
     "name": "Hitmaker Xayah",
+    "nameParts": {
+      "trait": "DA_Hitmaker19",
+      "carry": "DA_Xayah19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Xayah19",
@@ -1689,6 +1740,10 @@
     "id": "gu-feng-xayah",
     "setId": 19,
     "name": "Gu Feng Xayah",
+    "nameParts": {
+      "trait": "DA_Heavenscale19",
+      "carry": "DA_Xayah19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Xayah19",
@@ -1843,6 +1898,10 @@
     "id": "pentakill-mordekaiser",
     "setId": 19,
     "name": "Pentakill Mordekaiser",
+    "nameParts": {
+      "trait": "DA_Pentakill19",
+      "carry": "DA_Mordekaiser19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Mordekaiser19",
@@ -1997,6 +2056,10 @@
     "id": "juggernaut-vayne",
     "setId": 19,
     "name": "Juggernaut Vayne",
+    "nameParts": {
+      "trait": "DA_Juggernaut19",
+      "carry": "DA_Vayne19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Vayne19",
@@ -2143,6 +2206,10 @@
     "id": "hyperpop-teemo",
     "setId": 19,
     "name": "Hyperpop Teemo",
+    "nameParts": {
+      "trait": "DA_GlitterBomb19",
+      "carry": "DA_Teemo19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Teemo19",
@@ -2293,6 +2360,11 @@
     "id": "k-da-ahri-swain",
     "setId": 19,
     "name": "K/DA Ahri (Swain)",
+    "nameParts": {
+      "trait": "DA_KDA19",
+      "carry": "DA_19_Ahri",
+      "variant": "DA_Swain19"
+    },
     "difficulty": 2,
     "carries": [
       "DA_19_Ahri",
@@ -2439,6 +2511,10 @@
     "id": "rock-kayle",
     "setId": 19,
     "name": "Rock Kayle",
+    "nameParts": {
+      "trait": "DA_DemonVision19",
+      "carry": "DA_Kayle19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Kayle19"
@@ -2591,6 +2667,11 @@
     "id": "juggernaut-vayne-braum",
     "setId": 19,
     "name": "Juggernaut Vayne (Braum)",
+    "nameParts": {
+      "trait": "DA_Juggernaut19",
+      "carry": "DA_Vayne19",
+      "variant": "DA_Braum19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Vayne19",
@@ -2746,6 +2827,10 @@
     "id": "beach-pop-graves",
     "setId": 19,
     "name": "Beach Pop Graves",
+    "nameParts": {
+      "trait": "DA_OceanSong19",
+      "carry": "DA_Graves19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Graves19",
@@ -2901,6 +2986,10 @@
     "id": "k-da-ahri",
     "setId": 19,
     "name": "K/DA Ahri",
+    "nameParts": {
+      "trait": "DA_KDA19",
+      "carry": "DA_19_Ahri"
+    },
     "difficulty": 2,
     "carries": [
       "DA_19_Ahri",
@@ -3048,6 +3137,11 @@
     "id": "ionic-spark-jinx-wukong",
     "setId": 19,
     "name": "Ionic Spark Jinx (Wukong)",
+    "nameParts": {
+      "trait": "DA_IonicSpark19",
+      "carry": "DA_Jinx19",
+      "variant": "DA_Wukong19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
@@ -3168,6 +3262,10 @@
     "id": "rock-aurora",
     "setId": 19,
     "name": "Rock Aurora",
+    "nameParts": {
+      "trait": "DA_DemonVision19",
+      "carry": "DA_Aurora19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Aurora19"
@@ -3318,6 +3416,10 @@
     "id": "pentakill-kayle",
     "setId": 19,
     "name": "Pentakill Kayle",
+    "nameParts": {
+      "trait": "DA_Pentakill19",
+      "carry": "DA_Kayle19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Kayle19",
@@ -3447,6 +3549,10 @@
     "id": "classical-jhin",
     "setId": 19,
     "name": "Classical Jhin",
+    "nameParts": {
+      "trait": "DA_Virtuosos19",
+      "carry": "DA_Jhin19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jhin19",
@@ -3597,6 +3703,10 @@
     "id": "ionic-spark-jinx",
     "setId": 19,
     "name": "Ionic Spark Jinx",
+    "nameParts": {
+      "trait": "DA_IonicSpark19",
+      "carry": "DA_Jinx19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",
@@ -3744,6 +3854,10 @@
     "id": "swiftstriker-zeri",
     "setId": 19,
     "name": "Swiftstriker Zeri",
+    "nameParts": {
+      "trait": "DA_Swiftstriker19",
+      "carry": "DA_Zeri19"
+    },
     "difficulty": 2,
     "carries": [
       "DA_Zeri19",
@@ -3894,6 +4008,10 @@
     "id": "beach-pop-taliyah",
     "setId": 19,
     "name": "Beach Pop Taliyah",
+    "nameParts": {
+      "trait": "DA_OceanSong19",
+      "carry": "DA_Taliyah19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Taliyah19",
@@ -4049,6 +4167,11 @@
     "id": "k-da-ahri-malzahar",
     "setId": 19,
     "name": "K/DA Ahri (Malzahar)",
+    "nameParts": {
+      "trait": "DA_KDA19",
+      "carry": "DA_19_Ahri",
+      "variant": "DA_Malzahar19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_19_Ahri",
@@ -4198,6 +4321,10 @@
     "id": "heartsteel-aphelios",
     "setId": 19,
     "name": "Heartsteel Aphelios",
+    "nameParts": {
+      "trait": "DA_Heartsteel19",
+      "carry": "DA_Aphelios19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Aphelios19",
@@ -4346,6 +4473,11 @@
     "id": "gu-feng-xayah-lucian",
     "setId": 19,
     "name": "Gu Feng Xayah (Lucian)",
+    "nameParts": {
+      "trait": "DA_Heavenscale19",
+      "carry": "DA_Xayah19",
+      "variant": "DA_Lucian19"
+    },
     "difficulty": 2,
     "carries": [
       "DA_Xayah19"
@@ -4486,6 +4618,11 @@
     "id": "ionic-spark-jinx-elise",
     "setId": 19,
     "name": "Ionic Spark Jinx (Elise)",
+    "nameParts": {
+      "trait": "DA_IonicSpark19",
+      "carry": "DA_Jinx19",
+      "variant": "DA_Elise19"
+    },
     "difficulty": 3,
     "carries": [
       "DA_Jinx19",

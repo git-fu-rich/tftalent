@@ -22,11 +22,13 @@ import { RecommendPanel } from "./RecommendPanel";
 import { decodeBoard, encodeBoard } from "./share";
 import { TraitPanel } from "./TraitPanel";
 import { UnitPopover } from "./UnitPopover";
+import { useI18n } from "./i18n";
 
 const SHOWN_COMPS = 10; // The list scrolls when they don't all fit
 const MAX_UNDO = 30;
 
 export function Planner() {
+  const { t, name, compName } = useI18n();
   const data = SETS[CURRENT_SET];
   const comps = COMPS[CURRENT_SET];
   const [units, setUnits] = useState<PlacedUnit[]>([]);
@@ -161,7 +163,7 @@ export function Planner() {
     update(placed.map((p) => ({ uid: newUid(), ...p })));
     setSelectedUid(null);
     const tuned = POSITIONS[CURRENT_SET]?.[comp.id]?.[String(level)];
-    setNotice(`Applied ${comp.name} · Lv ${level}${tuned ? "" : " · suggested positions, drag to adjust"}`);
+    setNotice(t("applied", { name: compName(comp, data), level }) + (tuned ? "" : t("suggestedPositions")));
   }
 
   // Swap the board left to right, e.g. to put the carries in the other corner
@@ -195,7 +197,7 @@ export function Planner() {
             <aside className="relative w-48 shrink-0 2xl:w-60">
               {/* Positioned so a long trait list scrolls instead of making the area taller */}
               <div className="absolute inset-0 flex flex-col">
-                <h2 className="mb-2 text-sm font-semibold text-neutral-300">Traits</h2>
+                <h2 className="mb-2 text-sm font-semibold text-neutral-300">{t("traits")}</h2>
                 <div className="min-h-0 flex-1 overflow-y-auto pr-1">
                   <TraitPanel results={traits} data={data} />
                 </div>
@@ -204,28 +206,28 @@ export function Planner() {
 
             <div className="flex min-w-0 flex-1 flex-col">
               <div className="mb-3 flex flex-wrap items-center gap-2">
-                <h2 className="text-sm font-semibold text-neutral-300" title="Team slots used. Clones take none; some champions take 2">
-                  Team size {slots}
+                <h2 className="text-sm font-semibold text-neutral-300" title={t("teamSizeTip")}>
+                  {t("teamSize", { n: slots })}
                 </h2>
                 <div className="ml-auto flex gap-1.5">
-                  <button onClick={undo} disabled={!history.length} className={button} title="Undo (⌘Z / Ctrl+Z)">
-                    Undo
+                  <button onClick={undo} disabled={!history.length} className={button} title={t("undoTip")}>
+                    {t("undo")}
                   </button>
-                  <button onClick={flipBoard} disabled={!units.length} className={button} title="Swap the board left to right">
-                    Flip
+                  <button onClick={flipBoard} disabled={!units.length} className={button} title={t("flipTip")}>
+                    {t("flip")}
                   </button>
                   <button onClick={clearBoard} disabled={!units.length} className={button}>
-                    Clear
+                    {t("clear")}
                   </button>
                   <button onClick={copyLink} className={button}>
-                    {copied ? "Link copied!" : "Copy link"}
+                    {copied ? t("linkCopied") : t("copyLink")}
                   </button>
                   <button
                     disabled
-                    title="Coming soon: needs Set 19 team planner data from the game"
+                    title={t("teamCodeTip")}
                     className="cursor-not-allowed rounded bg-neutral-800 px-2 py-1 text-xs opacity-40"
                   >
-                    Team code
+                    {t("teamCode")}
                   </button>
                 </div>
               </div>
@@ -252,7 +254,7 @@ export function Planner() {
                 }
               />
               <p className="mt-1 text-center text-xs text-neutral-500">
-                {notice || "Click a unit to remove it · right-click for its info card · drag to move it, or off the board to remove it"}
+                {notice || t("boardHint")}
               </p>
             </div>
           </section>
@@ -262,7 +264,7 @@ export function Planner() {
             <div className="absolute inset-0">
               <ItemBar
                 data={data}
-                target={selected ? data.champions[selected.championId]?.name : undefined}
+                target={selected ? name(data.champions[selected.championId]) : undefined}
                 onPick={selected ? (itemId) => addItem(selected.uid, itemId) : undefined}
               />
             </div>
@@ -273,7 +275,7 @@ export function Planner() {
       </div>
 
       <aside className="sticky top-4 max-h-[calc(100vh-8rem)] self-start overflow-y-auto pr-1">
-        <h2 className="mb-2 text-sm font-semibold text-neutral-300">Recommended comps</h2>
+        <h2 className="mb-2 text-sm font-semibold text-neutral-300">{t("recommended")}</h2>
         <RecommendPanel
           matches={matches}
           data={data}

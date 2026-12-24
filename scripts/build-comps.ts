@@ -279,6 +279,7 @@ async function main() {
     // Name: the comp's main trait + its main carry
     const carryName = carries[0] ? data.champions[carries[0]]?.name : undefined;
     const name = [mainTrait && data.traits[mainTrait]?.name, carryName].filter(Boolean).join(" ") || "Unnamed comp";
+    const nameParts = { ...(mainTrait ? { trait: mainTrait } : {}), ...(carries[0] ? { carry: carries[0] } : {}) };
 
     // Difficulty: a higher level and depending on unlocks make a comp harder.
     // Unlocking only counts when the plan depends on it: a locked carry, or two or more locked core units
@@ -293,6 +294,7 @@ async function main() {
       id: "",
       setId: SET,
       name,
+      nameParts,
       difficulty,
       carries,
       core,
@@ -322,7 +324,10 @@ async function main() {
     const mainUnits = new Set([...main.carries, ...main.core]);
     for (const v of group.slice(1)) {
       const telling = [...v.core, ...v.flex].find((id) => !mainUnits.has(id));
-      if (telling) v.name = `${v.name} (${data.champions[telling]?.name ?? telling})`;
+      if (telling) {
+        v.name = `${v.name} (${data.champions[telling]?.name ?? telling})`;
+        v.nameParts = { ...v.nameParts, variant: telling };
+      }
     }
   }
   const usedIds = new Set<string>();

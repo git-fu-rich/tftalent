@@ -2,13 +2,14 @@
   "meta": {
     "source": "Riot Data Dragon + manual",
     "version": "16.24.1",
-    "fetchedAt": "2026-12-20T19:55:30.967Z"
+    "fetchedAt": "2026-12-21T20:52:29.466Z"
   },
   "champions": {
     "DA_19_Ahri": {
       "id": "DA_19_Ahri",
       "setId": 19,
       "name": "Ahri",
+      "nameZh": "阿狸",
       "cost": 4,
       "traits": [
         "DA_Choreographer19",
@@ -20,6 +21,7 @@
       "id": "DA_Akali_TrueDamage19",
       "setId": 19,
       "name": "Akali",
+      "nameZh": "阿卡丽",
       "cost": 5,
       "traits": [
         "DA_Akali_TrueDamage19_UniqueTrait",
@@ -27,26 +29,30 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19.png",
       "unlock": {
-        "description": "Earn 320 True Damage Bling without K/DA Akali unlocked."
+        "description": "Earn 320 True Damage Bling without K/DA Akali unlocked.",
+        "descriptionZh": "赚取320 来自【真实伤害】的【珠光贵气】，且未解锁【阿卡丽(K/DA)】。"
       }
     },
     "DA_AkaliKDA19": {
       "id": "DA_AkaliKDA19",
       "setId": 19,
       "name": "Akali",
+      "nameZh": "阿卡丽",
       "cost": 5,
       "traits": [
         "DA_KDA19"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_AkaliKDA19.png",
       "unlock": {
-        "description": "12 unique star levels of K/DA without True Damage Akali unlocked."
+        "description": "12 unique star levels of K/DA without True Damage Akali unlocked.",
+        "descriptionZh": "12独特星级总数的【K/DA】，且未解锁【阿卡丽(真实伤害)】。"
       }
     },
     "DA_Alistar19": {
       "id": "DA_Alistar19",
       "setId": 19,
       "name": "Alistar",
+      "nameZh": "阿利斯塔",
       "cost": 4,
       "traits": [
         "DA_Alistar19_UniqueTrait"
@@ -54,6 +60,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alistar19.png",
       "unlock": {
         "description": "A Chain Vest equipped to a Caster or Marksman.",
+        "descriptionZh": "1件【锁子甲】配备给1个术师或射手弈子。",
         "minLevel": 7
       }
     },
@@ -61,6 +68,7 @@
       "id": "DA_Alune19",
       "setId": 19,
       "name": "Alune",
+      "nameZh": "拉露恩",
       "cost": 4,
       "traits": [
         "DA_Heartsteel19",
@@ -70,6 +78,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alune19.png",
       "unlock": {
         "description": "4 unique Heartsteel or Prodigy champions.",
+        "descriptionZh": "4个不同的【心之钢】或【天才】弈子。",
         "minLevel": 7
       }
     },
@@ -77,6 +86,7 @@
       "id": "DA_Amumu19",
       "setId": 19,
       "name": "Amumu",
+      "nameZh": "阿木木",
       "cost": 3,
       "traits": [
         "DA_Amumu19_UniqueTrait"
@@ -87,6 +97,7 @@
       "id": "DA_Annie19",
       "setId": 19,
       "name": "Annie",
+      "nameZh": "安妮",
       "cost": 2,
       "traits": [
         "DA_Arcanist19",
@@ -99,19 +110,22 @@
       "id": "DA_Aphelios19",
       "setId": 19,
       "name": "Aphelios",
+      "nameZh": "厄斐琉斯",
       "cost": 5,
       "traits": [
         "DA_Heartsteel19"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aphelios19.png",
       "unlock": {
-        "description": "2-star Alune or Yone."
+        "description": "2-star Alune or Yone.",
+        "descriptionZh": "2星【拉露恩】或【永恩】。"
       }
     },
     "DA_Ashe19": {
       "id": "DA_Ashe19",
       "setId": 19,
       "name": "Ashe",
+      "nameZh": "艾希",
       "cost": 2,
       "traits": [
         "DA_OceanSong19",
@@ -119,13 +133,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ashe19.png",
       "unlock": {
-        "description": "A Beach Pop champion with 2 items."
+        "description": "A Beach Pop champion with 2 items.",
+        "descriptionZh": "1个【海之歌】弈子携带着2件装备。"
       }
     },
     "DA_Aurora19": {
       "id": "DA_Aurora19",
       "setId": 19,
       "name": "Aurora",
+      "nameZh": "阿萝拉",
       "cost": 4,
       "traits": [
         "DA_IonicSpark19",
@@ -137,6 +153,7 @@
       "id": "DA_Bard19",
       "setId": 19,
       "name": "Bard",
+      "nameZh": "巴德",
       "cost": 3,
       "traits": [
         "DA_Jazz19",
@@ -148,6 +165,7 @@
       "id": "DA_BaronNashor19",
       "setId": 19,
       "name": "Baron Nashor",
+      "nameZh": "纳什男爵",
       "cost": 7,
       "traits": [
         "DA_BaronNashor19_UniqueTrait"
@@ -155,13 +173,15 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_BaronNashor19.png",
       "teamSlots": 2,
       "unlock": {
-        "description": "Collect all 5 members of Baron's ensemble. / Deal 60000 damage with your strongest Malzahar."
+        "description": "Collect all 5 members of Baron's ensemble. / Deal 60000 damage with your strongest Malzahar.",
+        "descriptionZh": "集齐全部5个男爵乐团成员。 / 使用你最强大的那个【玛尔扎哈】造成60000伤害。"
       }
     },
     "DA_Braum19": {
       "id": "DA_Braum19",
       "setId": 19,
       "name": "Braum",
+      "nameZh": "布隆",
       "cost": 3,
       "traits": [
         "DA_Illbeats19",
@@ -173,6 +193,7 @@
       "id": "DA_Briar19",
       "setId": 19,
       "name": "Briar",
+      "nameZh": "贝蕾亚",
       "cost": 3,
       "traits": [
         "DA_IonicSpark19",
@@ -184,6 +205,7 @@
       "id": "DA_Camille19",
       "setId": 19,
       "name": "Camille",
+      "nameZh": "卡蜜尔",
       "cost": 2,
       "traits": [
         "DA_DemonVision19",
@@ -195,6 +217,7 @@
       "id": "DA_Draven19",
       "setId": 19,
       "name": "Draven",
+      "nameZh": "德莱文",
       "cost": 3,
       "traits": [
         "DA_Illbeats19",
@@ -206,6 +229,7 @@
       "id": "DA_DrMundo19",
       "setId": 19,
       "name": "Dr. Mundo",
+      "nameZh": "蒙多医生",
       "cost": 5,
       "traits": [
         "DA_Manager19",
@@ -217,6 +241,7 @@
       "id": "DA_Ekko19",
       "setId": 19,
       "name": "Ekko",
+      "nameZh": "艾克",
       "cost": 3,
       "traits": [
         "DA_Juggernaut19",
@@ -229,6 +254,7 @@
       "id": "DA_Elise19",
       "setId": 19,
       "name": "Elise",
+      "nameZh": "伊莉丝",
       "cost": 1,
       "traits": [
         "DA_Frontman19",
@@ -240,6 +266,7 @@
       "id": "DA_Evelynn19",
       "setId": 19,
       "name": "Evelynn",
+      "nameZh": "伊芙琳",
       "cost": 3,
       "traits": [
         "DA_KDA19",
@@ -247,13 +274,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19.png",
       "unlock": {
-        "description": "3 unique K/DA or Renegade champions."
+        "description": "3 unique K/DA or Renegade champions.",
+        "descriptionZh": "3个不同的【K/DA】或【非主流】弈子。"
       }
     },
     "DA_Ezreal19": {
       "id": "DA_Ezreal19",
       "setId": 19,
       "name": "Ezreal",
+      "nameZh": "伊泽瑞尔",
       "cost": 2,
       "traits": [
         "DA_Encore19",
@@ -265,6 +294,7 @@
       "id": "DA_Galio19",
       "setId": 19,
       "name": "Galio",
+      "nameZh": "加里奥",
       "cost": 3,
       "traits": [
         "DA_Frontman19",
@@ -276,6 +306,7 @@
       "id": "DA_Garen19",
       "setId": 19,
       "name": "Garen",
+      "nameZh": "盖伦",
       "cost": 4,
       "traits": [
         "DA_Choreographer19",
@@ -287,6 +318,7 @@
       "id": "DA_Gnar19",
       "setId": 19,
       "name": "Gnar",
+      "nameZh": "纳尔",
       "cost": 1,
       "traits": [
         "DA_Pentakill19",
@@ -298,6 +330,7 @@
       "id": "DA_Gragas19",
       "setId": 19,
       "name": "Gragas",
+      "nameZh": "古拉加斯",
       "cost": 2,
       "traits": [
         "DA_Juggernaut19",
@@ -309,6 +342,7 @@
       "id": "DA_Graves19",
       "setId": 19,
       "name": "Graves",
+      "nameZh": "格雷福斯",
       "cost": 4,
       "traits": [
         "DA_OceanSong19",
@@ -320,6 +354,7 @@
       "id": "DA_Gwen19",
       "setId": 19,
       "name": "Gwen",
+      "nameZh": "格温",
       "cost": 5,
       "traits": [
         "DA_IonicSpark19",
@@ -327,13 +362,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19.png",
       "unlock": {
-        "description": "Ionic Spark fans cheer 250 times."
+        "description": "Ionic Spark fans cheer 250 times.",
+        "descriptionZh": "【离子火花粉丝】热情应援250次。"
       }
     },
     "DA_Illaoi19": {
       "id": "DA_Illaoi19",
       "setId": 19,
       "name": "Illaoi",
+      "nameZh": "俄洛伊",
       "cost": 2,
       "traits": [
         "DA_Frontman19",
@@ -345,6 +382,7 @@
       "id": "DA_Janna19",
       "setId": 19,
       "name": "Janna",
+      "nameZh": "迦娜",
       "cost": 5,
       "traits": [
         "DA_Heavenscale19",
@@ -353,13 +391,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Janna19.png",
       "unlock": {
-        "description": "Earn 25 interest while fielding Xayah."
+        "description": "Earn 25 interest while fielding Xayah.",
+        "descriptionZh": "在登场了【霞】的状态下赚取25利息。"
       }
     },
     "DA_Jax19": {
       "id": "DA_Jax19",
       "setId": 19,
       "name": "Jax",
+      "nameZh": "贾克斯",
       "cost": 2,
       "traits": [
         "DA_Bodyguard19",
@@ -372,6 +412,7 @@
       "id": "DA_Jhin19",
       "setId": 19,
       "name": "Jhin",
+      "nameZh": "烬",
       "cost": 4,
       "traits": [
         "DA_Virtuosos19",
@@ -383,6 +424,7 @@
       "id": "DA_Jinx19",
       "setId": 19,
       "name": "Jinx",
+      "nameZh": "金克丝",
       "cost": 4,
       "traits": [
         "DA_Hitmaker19",
@@ -391,6 +433,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jinx19.png",
       "unlock": {
         "description": "3 items on an Ionic Spark or Hitmaker champion.",
+        "descriptionZh": "3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。",
         "minLevel": 7
       }
     },
@@ -398,6 +441,7 @@
       "id": "DA_Kaisa19",
       "setId": 19,
       "name": "Kai'Sa",
+      "nameZh": "卡莎",
       "cost": 3,
       "traits": [
         "DA_KDA19",
@@ -409,6 +453,7 @@
       "id": "DA_Karthus19",
       "setId": 19,
       "name": "Karthus",
+      "nameZh": "卡尔萨斯",
       "cost": 2,
       "traits": [
         "DA_Arcanist19",
@@ -420,6 +465,7 @@
       "id": "DA_Katarina19",
       "setId": 19,
       "name": "Katarina",
+      "nameZh": "卡特琳娜",
       "cost": 1,
       "traits": [
         "DA_Virtuosos19",
@@ -431,6 +477,7 @@
       "id": "DA_Kayle19",
       "setId": 19,
       "name": "Kayle",
+      "nameZh": "凯尔",
       "cost": 4,
       "traits": [
         "DA_Pentakill19",
@@ -439,6 +486,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kayle19.png",
       "unlock": {
         "description": "4 unique Pentakill or Swiftstriker champions.",
+        "descriptionZh": "4个不同的【五杀乐队】或【迅击鼓手】弈子。",
         "minLevel": 7
       }
     },
@@ -446,6 +494,7 @@
       "id": "DA_Kayn19",
       "setId": 19,
       "name": "Kayn",
+      "nameZh": "凯隐",
       "cost": 1,
       "traits": [
         "DA_Heartsteel19",
@@ -457,6 +506,7 @@
       "id": "DA_Kennen19",
       "setId": 19,
       "name": "Kennen",
+      "nameZh": "凯南",
       "cost": 1,
       "traits": [
         "DA_Bodyguard19",
@@ -468,6 +518,7 @@
       "id": "DA_Kobuko19",
       "setId": 19,
       "name": "Kobuko",
+      "nameZh": "可酷伯",
       "cost": 1,
       "traits": [
         "DA_Frontman19",
@@ -475,13 +526,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kobuko19.png",
       "unlock": {
-        "description": "2-star Ziggs with 1 item"
+        "description": "2-star Ziggs with 1 item",
+        "descriptionZh": "2星【吉格斯】携带着1件装备"
       }
     },
     "DA_KSante19": {
       "id": "DA_KSante19",
       "setId": 19,
       "name": "K'Sante",
+      "nameZh": "奎桑提",
       "cost": 3,
       "traits": [
         "DA_Bodyguard19",
@@ -493,19 +546,22 @@
       "id": "DA_LeeSin19",
       "setId": 19,
       "name": "Lee Sin",
+      "nameZh": "李青",
       "cost": 5,
       "traits": [
         "DA_Heavenscale19"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_LeeSin19.png",
       "unlock": {
-        "description": "Deal 40 player damage while fielding Xayah."
+        "description": "Deal 40 player damage while fielding Xayah.",
+        "descriptionZh": "在登场了【霞】的状态下造成40玩家伤害。"
       }
     },
     "DA_Leona19": {
       "id": "DA_Leona19",
       "setId": 19,
       "name": "Leona",
+      "nameZh": "蕾欧娜",
       "cost": 4,
       "traits": [
         "DA_Bodyguard19",
@@ -518,6 +574,7 @@
       "id": "DA_Lillia19",
       "setId": 19,
       "name": "Lillia",
+      "nameZh": "莉莉娅",
       "cost": 1,
       "traits": [
         "DA_Bodyguard19",
@@ -529,6 +586,7 @@
       "id": "DA_Locke19",
       "setId": 19,
       "name": "Locke",
+      "nameZh": "洛克",
       "cost": 4,
       "traits": [
         "DA_DemonVision19",
@@ -540,6 +598,7 @@
       "id": "DA_Lucian19",
       "setId": 19,
       "name": "Lucian",
+      "nameZh": "卢锡安",
       "cost": 2,
       "traits": [
         "DA_Encore19",
@@ -552,6 +611,7 @@
       "id": "DA_Lulu19",
       "setId": 19,
       "name": "Lulu",
+      "nameZh": "璐璐",
       "cost": 2,
       "traits": [
         "DA_Choreographer19",
@@ -559,13 +619,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19.png",
       "unlock": {
-        "description": "Have your Hyperpop champions cast 10 times with the trait active."
+        "description": "Have your Hyperpop champions cast 10 times with the trait active.",
+        "descriptionZh": "使你的【高能流行】弈子在该羁绊激活时施放10次技能。"
       }
     },
     "DA_Lux19": {
       "id": "DA_Lux19",
       "setId": 19,
       "name": "Lux",
+      "nameZh": "拉克丝",
       "cost": 2,
       "traits": [
         "DA_IonicSpark19",
@@ -577,6 +639,7 @@
       "id": "DA_Malzahar19",
       "setId": 19,
       "name": "Malzahar",
+      "nameZh": "玛尔扎哈",
       "cost": 3,
       "traits": [
         "DA_Malzahar19_UniqueTrait",
@@ -588,6 +651,7 @@
       "id": "DA_Mel19",
       "setId": 19,
       "name": "Mel",
+      "nameZh": "梅尔",
       "cost": 4,
       "traits": [
         "DA_Arcanist19",
@@ -599,6 +663,7 @@
       "id": "DA_MissFortune19",
       "setId": 19,
       "name": "Miss Fortune",
+      "nameZh": "厄运小姐",
       "cost": 5,
       "traits": [
         "DA_MissFortune19_UniqueTrait",
@@ -610,19 +675,22 @@
       "id": "DA_Mordekaiser19",
       "setId": 19,
       "name": "Mordekaiser",
+      "nameZh": "莫德凯撒",
       "cost": 5,
       "traits": [
         "DA_Pentakill19"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mordekaiser19.png",
       "unlock": {
-        "description": "9 unique star levels of Pentakill."
+        "description": "9 unique star levels of Pentakill.",
+        "descriptionZh": "9独特星级总数的【五杀乐队】。"
       }
     },
     "DA_Nasus19": {
       "id": "DA_Nasus19",
       "setId": 19,
       "name": "Nasus",
+      "nameZh": "内瑟斯",
       "cost": 2,
       "traits": [
         "DA_Bodyguard19",
@@ -634,6 +702,7 @@
       "id": "DA_Neeko19",
       "setId": 19,
       "name": "Neeko",
+      "nameZh": "妮蔻",
       "cost": 1,
       "traits": [
         "DA_Encore19",
@@ -646,6 +715,7 @@
       "id": "DA_Nidalee19",
       "setId": 19,
       "name": "Nidalee",
+      "nameZh": "奈德丽",
       "cost": 5,
       "traits": [
         "DA_Choreographer19",
@@ -657,6 +727,7 @@
       "id": "DA_Nunu19",
       "setId": 19,
       "name": "Nunu & Willump",
+      "nameZh": "努努和威朗普",
       "cost": 5,
       "traits": [
         "DA_Nunu19_UniqueTrait",
@@ -668,6 +739,7 @@
       "id": "DA_Olaf19",
       "setId": 19,
       "name": "Olaf",
+      "nameZh": "奥拉夫",
       "cost": 1,
       "traits": [
         "DA_Juggernaut19",
@@ -680,6 +752,7 @@
       "id": "DA_Pyke19",
       "setId": 19,
       "name": "Pyke",
+      "nameZh": "派克",
       "cost": 5,
       "traits": [
         "DA_Renegade19",
@@ -688,6 +761,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Pyke19.png",
       "unlock": {
         "description": "Have 85 or more gold at the end of combat.",
+        "descriptionZh": "战斗结束时拥有85或更多金币。",
         "minLevel": 7
       }
     },
@@ -695,6 +769,7 @@
       "id": "DA_Qiyana19",
       "setId": 19,
       "name": "Qiyana",
+      "nameZh": "奇亚娜",
       "cost": 2,
       "traits": [
         "DA_Renegade19",
@@ -706,6 +781,7 @@
       "id": "DA_Rakan19",
       "setId": 19,
       "name": "Rakan",
+      "nameZh": "洛",
       "cost": 7,
       "traits": [
         "DA_Rakan19_UniqueTrait",
@@ -725,13 +801,15 @@
         ]
       },
       "unlock": {
-        "description": "Win 4 combats in a row at Level 8+ / Lose 3 combats in a row at Level 8+"
+        "description": "Win 4 combats in a row at Level 8+ / Lose 3 combats in a row at Level 8+",
+        "descriptionZh": "在8级及以上连续赢得4场战斗 / 在8级及以上连续输掉3场战斗"
       }
     },
     "DA_Rell19": {
       "id": "DA_Rell19",
       "setId": 19,
       "name": "Rell",
+      "nameZh": "芮尔",
       "cost": 5,
       "traits": [
         "DA_Rell19_UniqueTrait",
@@ -743,6 +821,7 @@
       "id": "DA_RenataGlasc19",
       "setId": 19,
       "name": "Renata Glasc",
+      "nameZh": "烈娜塔·戈拉斯克",
       "cost": 2,
       "traits": [
         "DA_Choreographer19",
@@ -754,6 +833,7 @@
       "id": "DA_Renekton19",
       "setId": 19,
       "name": "Renekton",
+      "nameZh": "雷克顿",
       "cost": 2,
       "traits": [
         "DA_OceanSong19",
@@ -765,6 +845,7 @@
       "id": "DA_Samira19",
       "setId": 19,
       "name": "Samira",
+      "nameZh": "莎弥拉",
       "cost": 2,
       "traits": [
         "DA_Virtuosos19",
@@ -773,13 +854,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Samira19.png",
       "unlock": {
-        "description": "2 items on a Classical, Renegade, or Trickshot champion."
+        "description": "2 items on a Classical, Renegade, or Trickshot champion.",
+        "descriptionZh": "2件装备配备在1个【古典乐】、【非主流】或【花式射手】弈子身上。"
       }
     },
     "DA_Senna19": {
       "id": "DA_Senna19",
       "setId": 19,
       "name": "Senna",
+      "nameZh": "赛娜",
       "cost": 3,
       "traits": [
         "DA_Hitmaker19",
@@ -791,19 +874,22 @@
       "id": "DA_Seraphine19_Indie",
       "setId": 19,
       "name": "Seraphine",
+      "nameZh": "萨勒芬妮",
       "cost": 2,
       "traits": [
         "DA_Seraphine19_IndieTrait"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie.png",
       "unlock": {
-        "description": "Reroll 4 times before Stage 2 Carousel."
+        "description": "Reroll 4 times before Stage 2 Carousel.",
+        "descriptionZh": "在第2阶段选秀前刷新4次。"
       }
     },
     "DA_Sett19": {
       "id": "DA_Sett19",
       "setId": 19,
       "name": "Sett",
+      "nameZh": "瑟提",
       "cost": 1,
       "traits": [
         "DA_Frontman19",
@@ -815,6 +901,7 @@
       "id": "DA_Shyvana19",
       "setId": 19,
       "name": "Shyvana",
+      "nameZh": "希瓦娜",
       "cost": 4,
       "traits": [
         "DA_Frontman19",
@@ -826,6 +913,7 @@
       "id": "DA_Smeech19",
       "setId": 19,
       "name": "Smeech",
+      "nameZh": "史密奇",
       "cost": 7,
       "traits": [
         "DA_Jazz19",
@@ -834,6 +922,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Smeech19.png",
       "unlock": {
         "description": "Activate 9 or more non-unique traits.",
+        "descriptionZh": "激活9个及以上的非单人羁绊。",
         "minLevel": 9
       }
     },
@@ -841,6 +930,7 @@
       "id": "DA_Sona19",
       "setId": 19,
       "name": "Sona",
+      "nameZh": "娑娜",
       "cost": 7,
       "traits": [
         "DA_Collab19",
@@ -849,6 +939,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sona19.png",
       "unlock": {
         "description": "Collab champions are inspired 20 times during player combat.",
+        "descriptionZh": "【合奏】弈子在玩家对战期间【灵光一闪】20次。",
         "minLevel": 10
       }
     },
@@ -856,6 +947,7 @@
       "id": "DA_Swain19",
       "setId": 19,
       "name": "Swain",
+      "nameZh": "斯维因",
       "cost": 3,
       "traits": [
         "DA_Arcanist19",
@@ -868,6 +960,7 @@
       "id": "DA_Syndra19",
       "setId": 19,
       "name": "Syndra",
+      "nameZh": "辛德拉",
       "cost": 3,
       "traits": [
         "DA_OceanSong19",
@@ -879,6 +972,7 @@
       "id": "DA_Taliyah19",
       "setId": 19,
       "name": "Taliyah",
+      "nameZh": "塔莉垭",
       "cost": 5,
       "traits": [
         "DA_OceanSong19",
@@ -886,13 +980,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taliyah19.png",
       "unlock": {
-        "description": "A champion of each cost starts in a Beach Pop hex."
+        "description": "A champion of each cost starts in a Beach Pop hex.",
+        "descriptionZh": "每个费用的1个弈子在开战时位于【海之歌】格子内。"
       }
     },
     "DA_Taric19": {
       "id": "DA_Taric19",
       "setId": 19,
       "name": "Taric",
+      "nameZh": "塔里克",
       "cost": 1,
       "traits": [
         "DA_OceanSong19",
@@ -904,6 +1000,7 @@
       "id": "DA_Teemo19",
       "setId": 19,
       "name": "Teemo",
+      "nameZh": "提莫",
       "cost": 5,
       "traits": [
         "DA_Teemo19_UniqueTrait",
@@ -911,13 +1008,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19.png",
       "unlock": {
-        "description": "Collect 900 Hyperpop Hype."
+        "description": "Collect 900 Hyperpop Hype.",
+        "descriptionZh": "收集900 来自【高能流行】的【热度】。"
       }
     },
     "DA_Thresh19": {
       "id": "DA_Thresh19",
       "setId": 19,
       "name": "Thresh",
+      "nameZh": "锤石",
       "cost": 4,
       "traits": [
         "DA_Virtuosos19",
@@ -925,13 +1024,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Thresh19.png",
       "unlock": {
-        "description": "Enemies spend 275 seconds Captivated by Classical."
+        "description": "Enemies spend 275 seconds Captivated by Classical.",
+        "descriptionZh": "敌人因【古典乐】而【沉醉】275秒。"
       }
     },
     "DA_Tibbers19": {
       "id": "DA_Tibbers19",
       "setId": 19,
       "name": "Tibbers",
+      "nameZh": "提伯斯",
       "cost": 3,
       "traits": [
         "DA_Bodyguard19",
@@ -939,13 +1040,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19.png",
       "unlock": {
-        "description": "2-star Annie holding 1 item."
+        "description": "2-star Annie holding 1 item.",
+        "descriptionZh": "2星【安妮】携带着1件装备。"
       }
     },
     "DA_Tristana19": {
       "id": "DA_Tristana19",
       "setId": 19,
       "name": "Tristana",
+      "nameZh": "崔丝塔娜",
       "cost": 2,
       "traits": [
         "DA_Hitmaker19",
@@ -953,13 +1056,15 @@
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19.png",
       "unlock": {
-        "description": "Get 5 kills with Hyperpop active."
+        "description": "Get 5 kills with Hyperpop active.",
+        "descriptionZh": "在激活【高能流行】的情况下达成5次击杀。"
       }
     },
     "DA_TwistedFate19": {
       "id": "DA_TwistedFate19",
       "setId": 19,
       "name": "Twisted Fate",
+      "nameZh": "崔斯特",
       "cost": 5,
       "traits": [
         "DA_TwistedFate19_UniqueTrait",
@@ -971,6 +1076,7 @@
       "id": "DA_Varus19",
       "setId": 19,
       "name": "Varus",
+      "nameZh": "韦鲁斯",
       "cost": 1,
       "traits": [
         "DA_Encore19",
@@ -982,6 +1088,7 @@
       "id": "DA_Vayne19",
       "setId": 19,
       "name": "Vayne",
+      "nameZh": "薇恩",
       "cost": 4,
       "traits": [
         "DA_DemonVision19",
@@ -990,6 +1097,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19.png",
       "unlock": {
         "description": "5 unique star levels of Rock or Trickshot.",
+        "descriptionZh": "5独特星级总数的【摇滚恶魔】或【花式射手】。",
         "minLevel": 7
       }
     },
@@ -997,6 +1105,7 @@
       "id": "DA_Vi19",
       "setId": 19,
       "name": "Vi",
+      "nameZh": "蔚",
       "cost": 5,
       "traits": [
         "DA_EDM19",
@@ -1008,6 +1117,7 @@
       "id": "DA_Viego19",
       "setId": 19,
       "name": "Viego",
+      "nameZh": "佛耶戈",
       "cost": 3,
       "traits": [
         "DA_Choreographer19",
@@ -1020,6 +1130,7 @@
       "id": "DA_Vladimir19",
       "setId": 19,
       "name": "Vladimir",
+      "nameZh": "弗拉基米尔",
       "cost": 5,
       "traits": [
         "DA_Arcanist19",
@@ -1028,6 +1139,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19.png",
       "unlock": {
         "description": "Only 1 champion in the 2 front rows of the battlefield.",
+        "descriptionZh": "仅1个弈子处在战场的前两排。",
         "minLevel": 8
       }
     },
@@ -1035,19 +1147,22 @@
       "id": "DA_Wukong19",
       "setId": 19,
       "name": "Wukong",
+      "nameZh": "孙悟空",
       "cost": 4,
       "traits": [
         "DA_Heavenscale19"
       ],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Wukong19.png",
       "unlock": {
-        "description": "Allies deal 25000 damage while fielding Xayah."
+        "description": "Allies deal 25000 damage while fielding Xayah.",
+        "descriptionZh": "在登场了【霞】的状态下，友军们造成25000伤害。"
       }
     },
     "DA_Xayah19": {
       "id": "DA_Xayah19",
       "setId": 19,
       "name": "Xayah",
+      "nameZh": "霞",
       "cost": 4,
       "traits": [
         "DA_Heavenscale19",
@@ -1059,6 +1174,7 @@
       "id": "DA_Yasuo19",
       "setId": 19,
       "name": "Yasuo",
+      "nameZh": "亚索",
       "cost": 4,
       "traits": [
         "DA_Mosher19",
@@ -1067,6 +1183,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19.png",
       "unlock": {
         "description": "6 unique star levels of True Damage or Slayer champions.",
+        "descriptionZh": "6独特星级总数的【真实伤害】或【舞者】弈子。",
         "minLevel": 7
       }
     },
@@ -1074,6 +1191,7 @@
       "id": "DA_Yone19",
       "setId": 19,
       "name": "Yone",
+      "nameZh": "永恩",
       "cost": 4,
       "traits": [
         "DA_Heartsteel19",
@@ -1085,6 +1203,7 @@
       "id": "DA_Yorick19",
       "setId": 19,
       "name": "Yorick",
+      "nameZh": "约里克",
       "cost": 4,
       "traits": [
         "DA_Juggernaut19",
@@ -1096,6 +1215,7 @@
       "id": "DA_Yunara19",
       "setId": 19,
       "name": "Yunara",
+      "nameZh": "芸阿娜",
       "cost": 1,
       "traits": [
         "DA_IonicSpark19",
@@ -1107,6 +1227,7 @@
       "id": "DA_Yuumi19",
       "setId": 19,
       "name": "Yuumi",
+      "nameZh": "悠米",
       "cost": 4,
       "traits": [
         "DA_Encore19",
@@ -1118,6 +1239,7 @@
       "id": "DA_Zac19",
       "setId": 19,
       "name": "Zac",
+      "nameZh": "扎克",
       "cost": 4,
       "traits": [
         "DA_OceanSong19",
@@ -1126,6 +1248,7 @@
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19.png",
       "unlock": {
         "description": "5 unique Beach Pop or Juggernaut champions.",
+        "descriptionZh": "5个不同的【海之歌】或【主宰】弈子。",
         "minLevel": 7
       }
     },
@@ -1133,6 +1256,7 @@
       "id": "DA_Zeri19",
       "setId": 19,
       "name": "Zeri",
+      "nameZh": "泽丽",
       "cost": 5,
       "traits": [
         "DA_Zeri19_UniqueTrait",
@@ -1144,6 +1268,7 @@
       "id": "DA_Ziggs19",
       "setId": 19,
       "name": "Ziggs",
+      "nameZh": "吉格斯",
       "cost": 1,
       "traits": [
         "DA_Arcanist19",
@@ -1156,6 +1281,7 @@
       "id": "DA_Zoe19",
       "setId": 19,
       "name": "Zoe",
+      "nameZh": "佐伊",
       "cost": 1,
       "traits": [
         "DA_Arcanist19",
@@ -1169,6 +1295,7 @@
       "id": "DA_Akali_TrueDamage19_UniqueTrait",
       "setId": 19,
       "name": "Freestyle",
+      "nameZh": "说唱女王",
       "description": "",
       "breakpoints": [
         {
@@ -1182,6 +1309,7 @@
       "id": "DA_Alistar19_UniqueTrait",
       "setId": 19,
       "name": "Country",
+      "nameZh": "乡村音乐",
       "description": "",
       "breakpoints": [
         {
@@ -1195,6 +1323,7 @@
       "id": "DA_Amumu19_UniqueTrait",
       "setId": 19,
       "name": "Emo",
+      "nameZh": "EMO",
       "description": "",
       "breakpoints": [
         {
@@ -1208,6 +1337,7 @@
       "id": "DA_Arcanist19",
       "setId": 19,
       "name": "Arcanist",
+      "nameZh": "法师",
       "description": "",
       "breakpoints": [
         {
@@ -1229,6 +1359,7 @@
       "id": "DA_BaronNashor19_UniqueTrait",
       "setId": 19,
       "name": "One Monster Band",
+      "nameZh": "一只怪乐团",
       "description": "",
       "breakpoints": [
         {
@@ -1242,6 +1373,7 @@
       "id": "DA_Bodyguard19",
       "setId": 19,
       "name": "Bodyguard",
+      "nameZh": "护卫",
       "description": "",
       "breakpoints": [
         {
@@ -1263,6 +1395,7 @@
       "id": "DA_Choreographer19",
       "setId": 19,
       "name": "Choreographer",
+      "nameZh": "编舞师",
       "description": "",
       "breakpoints": [
         {
@@ -1288,6 +1421,7 @@
       "id": "DA_Collab19",
       "setId": 19,
       "name": "Collab",
+      "nameZh": "合奏",
       "description": "",
       "breakpoints": [
         {
@@ -1305,6 +1439,7 @@
       "id": "DA_DemonVision19",
       "setId": 19,
       "name": "Rock",
+      "nameZh": "摇滚恶魔",
       "description": "",
       "breakpoints": [
         {
@@ -1330,6 +1465,7 @@
       "id": "DA_DrMundo19_UniqueTrait",
       "setId": 19,
       "name": "Record Mogul",
+      "nameZh": "唱片大亨",
       "description": "",
       "breakpoints": [
         {
@@ -1343,6 +1479,7 @@
       "id": "DA_EDM19",
       "setId": 19,
       "name": "EDM",
+      "nameZh": "电子舞曲",
       "description": "",
       "breakpoints": [
         {
@@ -1356,6 +1493,7 @@
       "id": "DA_Encore19",
       "setId": 19,
       "name": "Encore",
+      "nameZh": "安可",
       "description": "",
       "breakpoints": [
         {
@@ -1373,6 +1511,7 @@
       "id": "DA_Frontman19",
       "setId": 19,
       "name": "Frontman",
+      "nameZh": "主唱",
       "description": "",
       "breakpoints": [
         {
@@ -1394,6 +1533,7 @@
       "id": "DA_Garen19_UniqueTrait",
       "setId": 19,
       "name": "Synthwave",
+      "nameZh": "合成器浪潮",
       "description": "",
       "breakpoints": [
         {
@@ -1407,6 +1547,7 @@
       "id": "DA_GlitterBomb19",
       "setId": 19,
       "name": "Hyperpop",
+      "nameZh": "高能流行",
       "description": "",
       "breakpoints": [
         {
@@ -1432,6 +1573,7 @@
       "id": "DA_Gwen19_UniqueTrait",
       "setId": 19,
       "name": "Melodic Heart",
+      "nameZh": "灵罗吉他",
       "description": "",
       "breakpoints": [
         {
@@ -1445,6 +1587,7 @@
       "id": "DA_Heartsteel19",
       "setId": 19,
       "name": "Heartsteel",
+      "nameZh": "心之钢",
       "description": "",
       "breakpoints": [
         {
@@ -1470,6 +1613,7 @@
       "id": "DA_Heavenscale19",
       "setId": 19,
       "name": "Gu Feng",
+      "nameZh": "国风",
       "description": "",
       "breakpoints": [
         {
@@ -1491,6 +1635,7 @@
       "id": "DA_Hitmaker19",
       "setId": 19,
       "name": "Hitmaker",
+      "nameZh": "音乐制作人",
       "description": "",
       "breakpoints": [
         {
@@ -1508,6 +1653,7 @@
       "id": "DA_Illbeats19",
       "setId": 19,
       "name": "Illbeats",
+      "nameZh": "大触打击乐",
       "description": "",
       "breakpoints": [
         {
@@ -1529,6 +1675,7 @@
       "id": "DA_IonicSpark19",
       "setId": 19,
       "name": "Ionic Spark",
+      "nameZh": "离子火花",
       "description": "",
       "breakpoints": [
         {
@@ -1550,6 +1697,7 @@
       "id": "DA_Janna19_UniqueTrait",
       "setId": 19,
       "name": "Windblessed",
+      "nameZh": "乐风仙子",
       "description": "",
       "breakpoints": [
         {
@@ -1563,6 +1711,7 @@
       "id": "DA_Jazz19",
       "setId": 19,
       "name": "Jazz",
+      "nameZh": "爵士乐",
       "description": "",
       "breakpoints": [
         {
@@ -1584,6 +1733,7 @@
       "id": "DA_Juggernaut19",
       "setId": 19,
       "name": "Juggernaut",
+      "nameZh": "主宰",
       "description": "",
       "breakpoints": [
         {
@@ -1605,6 +1755,7 @@
       "id": "DA_KDA19",
       "setId": 19,
       "name": "K/DA",
+      "nameZh": "K/DA",
       "description": "",
       "breakpoints": [
         {
@@ -1639,6 +1790,7 @@
       "id": "DA_Malzahar19_UniqueTrait",
       "setId": 19,
       "name": "Composer",
+      "nameZh": "作曲家",
       "description": "",
       "breakpoints": [
         {
@@ -1652,6 +1804,7 @@
       "id": "DA_Manager19",
       "setId": 19,
       "name": "Manager",
+      "nameZh": "经纪人",
       "description": "",
       "breakpoints": [
         {
@@ -1673,6 +1826,7 @@
       "id": "DA_MissFortune19_UniqueTrait",
       "setId": 19,
       "name": "8-Bit",
+      "nameZh": "8比特音乐",
       "description": "",
       "breakpoints": [
         {
@@ -1686,6 +1840,7 @@
       "id": "DA_Mosher19",
       "setId": 19,
       "name": "Slayer",
+      "nameZh": "舞者",
       "description": "",
       "breakpoints": [
         {
@@ -1707,6 +1862,7 @@
       "id": "DA_MysticInstrument19",
       "setId": 19,
       "name": "Mystical Instrument",
+      "nameZh": "神秘乐器",
       "description": "",
       "breakpoints": [],
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-trait/DA_MysticInstrument19.png"
@@ -1715,6 +1871,7 @@
       "id": "DA_Nidalee19_UniqueTrait",
       "setId": 19,
       "name": "Mariachi",
+      "nameZh": "马里亚奇",
       "description": "",
       "breakpoints": [
         {
@@ -1728,6 +1885,7 @@
       "id": "DA_Nunu19_UniqueTrait",
       "setId": 19,
       "name": "Disco",
+      "nameZh": "迪斯科",
       "description": "",
       "breakpoints": [
         {
@@ -1741,6 +1899,7 @@
       "id": "DA_OceanSong19",
       "setId": 19,
       "name": "Beach Pop",
+      "nameZh": "海之歌",
       "description": "",
       "breakpoints": [
         {
@@ -1762,6 +1921,7 @@
       "id": "DA_Pentakill19",
       "setId": 19,
       "name": "Pentakill",
+      "nameZh": "五杀乐队",
       "description": "",
       "breakpoints": [
         {
@@ -1783,6 +1943,7 @@
       "id": "DA_Prodigy19",
       "setId": 19,
       "name": "Prodigy",
+      "nameZh": "天才",
       "description": "",
       "breakpoints": [
         {
@@ -1808,6 +1969,7 @@
       "id": "DA_Rakan19_UniqueTrait",
       "setId": 19,
       "name": "Boy Band",
+      "nameZh": "幻翎BOYS",
       "description": "",
       "breakpoints": [
         {
@@ -1821,6 +1983,7 @@
       "id": "DA_Rell19_UniqueTrait",
       "setId": 19,
       "name": "Beat Master",
+      "nameZh": "节奏大师",
       "description": "",
       "breakpoints": [
         {
@@ -1834,6 +1997,7 @@
       "id": "DA_Renegade19",
       "setId": 19,
       "name": "Renegade",
+      "nameZh": "非主流",
       "description": "",
       "breakpoints": [
         {
@@ -1859,6 +2023,7 @@
       "id": "DA_RnB19",
       "setId": 19,
       "name": "R&B",
+      "nameZh": "R&B",
       "description": "",
       "breakpoints": [
         {
@@ -1876,6 +2041,7 @@
       "id": "DA_Seraphine19_IndieTrait",
       "setId": 19,
       "name": "Indie",
+      "nameZh": "独立音乐人",
       "description": "",
       "breakpoints": [
         {
@@ -1889,6 +2055,7 @@
       "id": "DA_Seraphine19_RisingStarTrait",
       "setId": 19,
       "name": "Rising Star",
+      "nameZh": "明日新星",
       "description": "",
       "breakpoints": [
         {
@@ -1902,6 +2069,7 @@
       "id": "DA_Seraphine19_SuperstarTrait",
       "setId": 19,
       "name": "Superstar",
+      "nameZh": "超级巨星",
       "description": "",
       "breakpoints": [
         {
@@ -1915,6 +2083,7 @@
       "id": "DA_Sona19_UniqueTrait",
       "setId": 19,
       "name": "Producer",
+      "nameZh": "音乐总监",
       "description": "",
       "breakpoints": [
         {
@@ -1928,6 +2097,7 @@
       "id": "DA_Swiftstriker19",
       "setId": 19,
       "name": "Swiftstriker",
+      "nameZh": "迅击鼓手",
       "description": "",
       "breakpoints": [
         {
@@ -1953,6 +2123,7 @@
       "id": "DA_Teemo19_UniqueTrait",
       "setId": 19,
       "name": "Hype Man",
+      "nameZh": "气氛大王",
       "description": "",
       "breakpoints": [
         {
@@ -1966,6 +2137,7 @@
       "id": "DA_Trickshot19",
       "setId": 19,
       "name": "Trickshot",
+      "nameZh": "花式射手",
       "description": "",
       "breakpoints": [
         {
@@ -1987,6 +2159,7 @@
       "id": "DA_TrueDamage19",
       "setId": 19,
       "name": "True Damage",
+      "nameZh": "真实伤害",
       "description": "",
       "breakpoints": [
         {
@@ -2004,6 +2177,7 @@
       "id": "DA_TwistedFate19_UniqueTrait",
       "setId": 19,
       "name": "Tango",
+      "nameZh": "探戈",
       "description": "",
       "breakpoints": [
         {
@@ -2017,6 +2191,7 @@
       "id": "DA_Virtuosos19",
       "setId": 19,
       "name": "Classical",
+      "nameZh": "古典乐",
       "description": "",
       "breakpoints": [
         {
@@ -2038,6 +2213,7 @@
       "id": "DA_Zeri19_UniqueTrait",
       "setId": 19,
       "name": "Goth",
+      "nameZh": "哥特",
       "description": "",
       "breakpoints": [
         {
@@ -2053,6 +2229,7 @@
       "id": "DA_AdaptiveHelm",
       "setId": 19,
       "name": "Adaptive Helm",
+      "nameZh": "适应性头盔",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm.png",
       "kind": "normal"
     },
@@ -2060,6 +2237,7 @@
       "id": "DA_AdaptiveHelm_Radiant",
       "setId": 19,
       "name": "Radiant Adaptive Helm",
+      "nameZh": "光明版适应性头盔",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm_Radiant.png",
       "kind": "radiant"
     },
@@ -2067,6 +2245,7 @@
       "id": "DA_Arcanist19_Emblem",
       "setId": 19,
       "name": "Arcanist Emblem",
+      "nameZh": "法师纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Arcanist19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Arcanist19"
@@ -2075,6 +2254,7 @@
       "id": "DA_ArchangelsStaff",
       "setId": 19,
       "name": "Archangel's Staff",
+      "nameZh": "大天使之杖",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaff.png",
       "kind": "normal"
     },
@@ -2082,6 +2262,7 @@
       "id": "DA_ArchangelsStaffRadiant",
       "setId": 19,
       "name": "Radiant Archangel's Staff",
+      "nameZh": "光明版大天使之杖",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaffRadiant.png",
       "kind": "radiant"
     },
@@ -2089,6 +2270,7 @@
       "id": "DA_Artifact_AegisOfDawn",
       "setId": 19,
       "name": "Aegis of Dawn",
+      "nameZh": "黎明圣盾",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_AegisOfDawn.png",
       "kind": "artifact"
     },
@@ -2096,6 +2278,7 @@
       "id": "DA_Artifact_AegisOfDusk",
       "setId": 19,
       "name": "Aegis of Dusk",
+      "nameZh": "黄昏圣盾",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_AegisOfDusk.png",
       "kind": "artifact"
     },
@@ -2103,6 +2286,7 @@
       "id": "DA_Artifact_BlightingJewel",
       "setId": 19,
       "name": "Blighting Jewel",
+      "nameZh": "枯萎珠宝",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_BlightingJewel.png",
       "kind": "artifact"
     },
@@ -2110,6 +2294,7 @@
       "id": "DA_Artifact_CappaJuice",
       "setId": 19,
       "name": "Cappa Juice",
+      "nameZh": "帽子饮品",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_CappaJuice.png",
       "kind": "artifact"
     },
@@ -2117,6 +2302,7 @@
       "id": "DA_Artifact_Dawncore",
       "setId": 19,
       "name": "Dawncore",
+      "nameZh": "黎明核心",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Dawncore.png",
       "kind": "artifact"
     },
@@ -2124,6 +2310,7 @@
       "id": "DA_Artifact_DeathsDefiance",
       "setId": 19,
       "name": "Death's Defiance",
+      "nameZh": "死亡蔑视",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_DeathsDefiance.png",
       "kind": "artifact"
     },
@@ -2131,6 +2318,7 @@
       "id": "DA_Artifact_EternalPact",
       "setId": 19,
       "name": "Eternal Pact",
+      "nameZh": "永恒契约",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_EternalPact.png",
       "kind": "artifact"
     },
@@ -2138,6 +2326,7 @@
       "id": "DA_Artifact_Fishbones",
       "setId": 19,
       "name": "Fishbones",
+      "nameZh": "鱼骨头",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Fishbones.png",
       "kind": "artifact"
     },
@@ -2145,6 +2334,7 @@
       "id": "DA_Artifact_ForbiddenIdol",
       "setId": 19,
       "name": "Forbidden Idol",
+      "nameZh": "禁忌雕像",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ForbiddenIdol.png",
       "kind": "artifact"
     },
@@ -2152,6 +2342,7 @@
       "id": "DA_Artifact_GamblersBlade",
       "setId": 19,
       "name": "Gambler's Blade",
+      "nameZh": "投机者之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GamblersBlade.png",
       "kind": "artifact"
     },
@@ -2159,6 +2350,7 @@
       "id": "DA_Artifact_GoldCollector",
       "setId": 19,
       "name": "Gold Collector",
+      "nameZh": "金币收集者",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GoldCollector.png",
       "kind": "artifact"
     },
@@ -2166,6 +2358,7 @@
       "id": "DA_Artifact_HellfireHatchet",
       "setId": 19,
       "name": "Hellfire Hatchet",
+      "nameZh": "恶火小斧",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HellfireHatchet.png",
       "kind": "artifact"
     },
@@ -2173,6 +2366,7 @@
       "id": "DA_Artifact_HorizonFocus",
       "setId": 19,
       "name": "Horizon Focus",
+      "nameZh": "视界专注",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HorizonFocus.png",
       "kind": "artifact"
     },
@@ -2180,6 +2374,7 @@
       "id": "DA_Artifact_Hullcrusher",
       "setId": 19,
       "name": "Hullcrusher",
+      "nameZh": "碎舰者",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Hullcrusher.png",
       "kind": "artifact"
     },
@@ -2187,6 +2382,7 @@
       "id": "DA_Artifact_InfinityForce",
       "setId": 19,
       "name": "Infinity Force",
+      "nameZh": "三相之力",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_InfinityForce.png",
       "kind": "artifact"
     },
@@ -2194,6 +2390,7 @@
       "id": "DA_Artifact_LichBane",
       "setId": 19,
       "name": "Lich Bane",
+      "nameZh": "巫妖之祸",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LichBane.png",
       "kind": "artifact"
     },
@@ -2201,6 +2398,7 @@
       "id": "DA_Artifact_LightshieldCrest",
       "setId": 19,
       "name": "Lightshield Crest",
+      "nameZh": "光盾徽章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LightshieldCrest.png",
       "kind": "artifact"
     },
@@ -2208,6 +2406,7 @@
       "id": "DA_Artifact_LudensTempest",
       "setId": 19,
       "name": "Luden's Tempest",
+      "nameZh": "卢登的激荡",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LudensTempest.png",
       "kind": "artifact"
     },
@@ -2215,6 +2414,7 @@
       "id": "DA_Artifact_Manazane",
       "setId": 19,
       "name": "Manazane",
+      "nameZh": "魔蕴",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Manazane.png",
       "kind": "artifact"
     },
@@ -2222,6 +2422,7 @@
       "id": "DA_Artifact_Mittens",
       "setId": 19,
       "name": "Mittens",
+      "nameZh": "连指手套",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Mittens.png",
       "kind": "artifact"
     },
@@ -2229,6 +2430,7 @@
       "id": "DA_Artifact_MogulsMail",
       "setId": 19,
       "name": "Mogul's Mail",
+      "nameZh": "大亨之铠",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_MogulsMail.png",
       "kind": "artifact"
     },
@@ -2236,6 +2438,7 @@
       "id": "DA_Artifact_NavoriFlickerblade",
       "setId": 19,
       "name": "Flickerblades",
+      "nameZh": "纳沃利烁刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_NavoriFlickerblade.png",
       "kind": "artifact"
     },
@@ -2243,6 +2446,7 @@
       "id": "DA_Artifact_RapidFireCannon",
       "setId": 19,
       "name": "Rapid Firecannon",
+      "nameZh": "疾射火炮",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_RapidFireCannon.png",
       "kind": "artifact"
     },
@@ -2250,6 +2454,7 @@
       "id": "DA_Artifact_SeekersArmguard",
       "setId": 19,
       "name": "Seeker's Armguard",
+      "nameZh": "探索者的护臂",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_SeekersArmguard.png",
       "kind": "artifact"
     },
@@ -2257,6 +2462,7 @@
       "id": "DA_Artifact_SilvermereDawn",
       "setId": 19,
       "name": "Silvermere Dawn",
+      "nameZh": "密银黎明",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_SilvermereDawn.png",
       "kind": "artifact"
     },
@@ -2264,6 +2470,7 @@
       "id": "DA_Artifact_StatikkShiv",
       "setId": 19,
       "name": "Statikk Shiv",
+      "nameZh": "斯塔缇克电刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_StatikkShiv.png",
       "kind": "artifact"
     },
@@ -2271,6 +2478,7 @@
       "id": "DA_Artifact_TheIndomitable",
       "setId": 19,
       "name": "The Indomitable",
+      "nameZh": "顽强不屈",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TheIndomitable.png",
       "kind": "artifact"
     },
@@ -2278,6 +2486,7 @@
       "id": "DA_Artifact_TitanicHydra",
       "setId": 19,
       "name": "Titanic Hydra",
+      "nameZh": "巨型九头蛇",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TitanicHydra.png",
       "kind": "artifact"
     },
@@ -2285,6 +2494,7 @@
       "id": "DA_Artifact_VoidGauntlet",
       "setId": 19,
       "name": "Void Gauntlet",
+      "nameZh": "虚空护手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_VoidGauntlet.png",
       "kind": "artifact"
     },
@@ -2292,6 +2502,7 @@
       "id": "DA_Artifact_WitsEnd",
       "setId": 19,
       "name": "Wit's End",
+      "nameZh": "智慧末刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_WitsEnd.png",
       "kind": "artifact"
     },
@@ -2299,6 +2510,7 @@
       "id": "DA_Artifact_ZhonyasParadox",
       "setId": 19,
       "name": "Zhonya's Paradox",
+      "nameZh": "中娅悖论",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ZhonyasParadox.png",
       "kind": "artifact"
     },
@@ -2306,6 +2518,7 @@
       "id": "DA_Bloodthirster",
       "setId": 19,
       "name": "Bloodthirster",
+      "nameZh": "饮血剑",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Bloodthirster.png",
       "kind": "normal"
     },
@@ -2313,6 +2526,7 @@
       "id": "DA_BloodthirsterRadiant",
       "setId": 19,
       "name": "Radiant Bloodthirster",
+      "nameZh": "光明版饮血剑",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BloodthirsterRadiant.png",
       "kind": "radiant"
     },
@@ -2320,6 +2534,7 @@
       "id": "DA_BlueBuff",
       "setId": 19,
       "name": "Blue Buff",
+      "nameZh": "蓝霸符",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuff.png",
       "kind": "normal"
     },
@@ -2327,6 +2542,7 @@
       "id": "DA_BlueBuffRadiant",
       "setId": 19,
       "name": "Radiant Blue Buff",
+      "nameZh": "光明版蓝霸符",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuffRadiant.png",
       "kind": "radiant"
     },
@@ -2334,6 +2550,7 @@
       "id": "DA_Bodyguard19_Emblem",
       "setId": 19,
       "name": "Bodyguard Emblem",
+      "nameZh": "护卫纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Bodyguard19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Bodyguard19"
@@ -2342,6 +2559,7 @@
       "id": "DA_BrambleVest",
       "setId": 19,
       "name": "Bramble Vest",
+      "nameZh": "棘刺背心",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVest.png",
       "kind": "normal"
     },
@@ -2349,6 +2567,7 @@
       "id": "DA_BrambleVestRadiant",
       "setId": 19,
       "name": "Radiant Bramble Vest",
+      "nameZh": "光明版棘刺背心",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVestRadiant.png",
       "kind": "radiant"
     },
@@ -2356,6 +2575,7 @@
       "id": "DA_ChaliceOfPower",
       "setId": 19,
       "name": "Chalice of Power",
+      "nameZh": "能量圣杯",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ChaliceOfPower.png",
       "kind": "support"
     },
@@ -2363,6 +2583,7 @@
       "id": "DA_Choreographer19_Emblem",
       "setId": 19,
       "name": "Choreographer Emblem",
+      "nameZh": "编舞师纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Choreographer19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Choreographer19"
@@ -2371,6 +2592,7 @@
       "id": "DA_Crownguard",
       "setId": 19,
       "name": "Crownguard",
+      "nameZh": "冕卫",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Crownguard.png",
       "kind": "normal"
     },
@@ -2378,6 +2600,7 @@
       "id": "DA_CrownguardRadiant",
       "setId": 19,
       "name": "Radiant Crownguard",
+      "nameZh": "光明版冕卫",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_CrownguardRadiant.png",
       "kind": "radiant"
     },
@@ -2385,6 +2608,7 @@
       "id": "DA_Deathblade",
       "setId": 19,
       "name": "Deathblade",
+      "nameZh": "死亡之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Deathblade.png",
       "kind": "normal"
     },
@@ -2392,6 +2616,7 @@
       "id": "DA_DeathbladeRadiant",
       "setId": 19,
       "name": "Radiant Deathblade",
+      "nameZh": "光明版死亡之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DeathbladeRadiant.png",
       "kind": "radiant"
     },
@@ -2399,6 +2624,7 @@
       "id": "DA_DemonVision19_Emblem",
       "setId": 19,
       "name": "Rock Emblem",
+      "nameZh": "摇滚恶魔纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DemonVision19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_DemonVision19"
@@ -2407,6 +2633,7 @@
       "id": "DA_DragonsClaw",
       "setId": 19,
       "name": "Dragon's Claw",
+      "nameZh": "巨龙之爪",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClaw.png",
       "kind": "normal"
     },
@@ -2414,6 +2641,7 @@
       "id": "DA_DragonsClawRadiant",
       "setId": 19,
       "name": "Radiant Dragon's Claw",
+      "nameZh": "光明版巨龙之爪",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClawRadiant.png",
       "kind": "radiant"
     },
@@ -2421,6 +2649,7 @@
       "id": "DA_EdgeOfNight",
       "setId": 19,
       "name": "Edge of Night",
+      "nameZh": "夜之锋刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNight.png",
       "kind": "normal"
     },
@@ -2428,6 +2657,7 @@
       "id": "DA_EdgeOfNightRadiant",
       "setId": 19,
       "name": "Radiant Edge of Night",
+      "nameZh": "光明版夜之锋刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNightRadiant.png",
       "kind": "radiant"
     },
@@ -2435,6 +2665,7 @@
       "id": "DA_Evenshroud",
       "setId": 19,
       "name": "Evenshroud",
+      "nameZh": "薄暮法袍",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Evenshroud.png",
       "kind": "normal"
     },
@@ -2442,6 +2673,7 @@
       "id": "DA_EvenshroudRadiant",
       "setId": 19,
       "name": "Radiant Evenshroud",
+      "nameZh": "光明版薄暮法袍",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EvenshroudRadiant.png",
       "kind": "radiant"
     },
@@ -2449,6 +2681,7 @@
       "id": "DA_Frontman19_Emblem",
       "setId": 19,
       "name": "Frontman Emblem",
+      "nameZh": "主唱纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Frontman19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Frontman19"
@@ -2457,6 +2690,7 @@
       "id": "DA_GargoyleStoneplate",
       "setId": 19,
       "name": "Gargoyle Stoneplate",
+      "nameZh": "石像鬼石板甲",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate.png",
       "kind": "normal"
     },
@@ -2464,6 +2698,7 @@
       "id": "DA_GargoyleStoneplate_Radiant",
       "setId": 19,
       "name": "Radiant Gargoyle Stoneplate",
+      "nameZh": "光明版石像鬼石板甲",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate_Radiant.png",
       "kind": "radiant"
     },
@@ -2471,6 +2706,7 @@
       "id": "DA_GiantSlayer",
       "setId": 19,
       "name": "Giant Slayer",
+      "nameZh": "巨人杀手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer.png",
       "kind": "normal"
     },
@@ -2478,6 +2714,7 @@
       "id": "DA_GiantSlayer_Radiant",
       "setId": 19,
       "name": "Radiant Giant Slayer",
+      "nameZh": "光明版巨人杀手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer_Radiant.png",
       "kind": "radiant"
     },
@@ -2485,6 +2722,7 @@
       "id": "DA_GuinsoosRageblade",
       "setId": 19,
       "name": "Guinsoo's Rageblade",
+      "nameZh": "鬼索的狂暴之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRageblade.png",
       "kind": "normal"
     },
@@ -2492,6 +2730,7 @@
       "id": "DA_GuinsoosRagebladeRadiant",
       "setId": 19,
       "name": "Radiant Guinsoo's Rageblade",
+      "nameZh": "光明版鬼索的狂暴之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRagebladeRadiant.png",
       "kind": "radiant"
     },
@@ -2499,6 +2738,7 @@
       "id": "DA_HandOfJustice",
       "setId": 19,
       "name": "Hand Of Justice",
+      "nameZh": "正义之手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJustice.png",
       "kind": "normal"
     },
@@ -2506,6 +2746,7 @@
       "id": "DA_HandOfJusticeRadiant",
       "setId": 19,
       "name": "Radiant Hand of Justice",
+      "nameZh": "光明版正义之手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJusticeRadiant.png",
       "kind": "radiant"
     },
@@ -2513,6 +2754,7 @@
       "id": "DA_Heartsteel19_Emblem",
       "setId": 19,
       "name": "Heartsteel Emblem",
+      "nameZh": "心之钢纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Heartsteel19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Heartsteel19"
@@ -2521,6 +2763,7 @@
       "id": "DA_HextechGunblade",
       "setId": 19,
       "name": "Hextech Gunblade",
+      "nameZh": "海克斯科技枪刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunblade.png",
       "kind": "normal"
     },
@@ -2528,6 +2771,7 @@
       "id": "DA_HextechGunbladeRadiant",
       "setId": 19,
       "name": "Radiant Hextech Gunblade",
+      "nameZh": "光明版海克斯科技枪刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunbladeRadiant.png",
       "kind": "radiant"
     },
@@ -2535,6 +2779,7 @@
       "id": "DA_Hitmaker19_Emblem",
       "setId": 19,
       "name": "Hitmaker Emblem",
+      "nameZh": "音乐制作人纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Hitmaker19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Hitmaker19"
@@ -2543,6 +2788,7 @@
       "id": "DA_IllBeats19_Emblem",
       "setId": 19,
       "name": "IllBeats Emblem",
+      "nameZh": "大触打击乐纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IllBeats19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Illbeats19"
@@ -2551,6 +2797,7 @@
       "id": "DA_InfinityEdge",
       "setId": 19,
       "name": "Infinity Edge",
+      "nameZh": "无尽之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdge.png",
       "kind": "normal"
     },
@@ -2558,6 +2805,7 @@
       "id": "DA_InfinityEdgeRadiant",
       "setId": 19,
       "name": "Radiant Infinity Edge",
+      "nameZh": "光明版无尽之刃",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdgeRadiant.png",
       "kind": "radiant"
     },
@@ -2565,6 +2813,7 @@
       "id": "DA_IonicSpark",
       "setId": 19,
       "name": "Ionic Spark",
+      "nameZh": "离子火花",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSpark.png",
       "kind": "normal"
     },
@@ -2572,6 +2821,7 @@
       "id": "DA_IonicSpark19_Emblem",
       "setId": 19,
       "name": "Ionic Spark Emblem",
+      "nameZh": "离子火花纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSpark19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_IonicSpark19"
@@ -2580,6 +2830,7 @@
       "id": "DA_IonicSparkRadiant",
       "setId": 19,
       "name": "Radiant Ionic Spark",
+      "nameZh": "光明版离子火花",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSparkRadiant.png",
       "kind": "radiant"
     },
@@ -2587,6 +2838,7 @@
       "id": "DA_Item_Artifact_TalismanOfAscension",
       "setId": 19,
       "name": "Talisman of Ascension",
+      "nameZh": "飞升护符",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Item_Artifact_TalismanOfAscension.png",
       "kind": "artifact"
     },
@@ -2594,6 +2846,7 @@
       "id": "DA_Jazz19_Emblem",
       "setId": 19,
       "name": "Jazz Emblem",
+      "nameZh": "爵士乐纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Jazz19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Jazz19"
@@ -2602,6 +2855,7 @@
       "id": "DA_JeweledGauntlet",
       "setId": 19,
       "name": "Jeweled Gauntlet",
+      "nameZh": "珠光护手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntlet.png",
       "kind": "normal"
     },
@@ -2609,6 +2863,7 @@
       "id": "DA_JeweledGauntletRadiant",
       "setId": 19,
       "name": "Radiant Jeweled Gauntlet",
+      "nameZh": "光明版珠光护手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntletRadiant.png",
       "kind": "radiant"
     },
@@ -2616,6 +2871,7 @@
       "id": "DA_Juggernaut19_Emblem",
       "setId": 19,
       "name": "Juggernaut Emblem",
+      "nameZh": "主宰纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Juggernaut19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Juggernaut19"
@@ -2624,6 +2880,7 @@
       "id": "DA_KDA19_Emblem",
       "setId": 19,
       "name": "K/DA Emblem",
+      "nameZh": "K/DA纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KDA19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_KDA19"
@@ -2632,6 +2889,7 @@
       "id": "DA_KrakensFury",
       "setId": 19,
       "name": "Kraken's Fury",
+      "nameZh": "海妖之怒",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury.png",
       "kind": "normal"
     },
@@ -2639,6 +2897,7 @@
       "id": "DA_KrakensFury_Radiant",
       "setId": 19,
       "name": "Radiant Kraken's Fury",
+      "nameZh": "光明版海妖之怒",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury_Radiant.png",
       "kind": "radiant"
     },
@@ -2646,6 +2905,7 @@
       "id": "DA_LastWhisper",
       "setId": 19,
       "name": "Last Whisper",
+      "nameZh": "最后的轻语",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisper.png",
       "kind": "normal"
     },
@@ -2653,6 +2913,7 @@
       "id": "DA_LastWhisperRadiant",
       "setId": 19,
       "name": "Radiant Last Whisper",
+      "nameZh": "光明版最后的轻语",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisperRadiant.png",
       "kind": "radiant"
     },
@@ -2660,6 +2921,7 @@
       "id": "DA_Morellonomicon",
       "setId": 19,
       "name": "Morellonomicon",
+      "nameZh": "莫雷洛秘典",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Morellonomicon.png",
       "kind": "normal"
     },
@@ -2667,6 +2929,7 @@
       "id": "DA_MorellonomiconRadiant",
       "setId": 19,
       "name": "Radiant Morellonomicon",
+      "nameZh": "光明版莫雷洛秘典",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_MorellonomiconRadiant.png",
       "kind": "radiant"
     },
@@ -2674,6 +2937,7 @@
       "id": "DA_Mosher19_Emblem",
       "setId": 19,
       "name": "Slayer Emblem",
+      "nameZh": "舞者纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Mosher19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Mosher19"
@@ -2682,6 +2946,7 @@
       "id": "DA_NashorsTooth",
       "setId": 19,
       "name": "Nashor's Tooth",
+      "nameZh": "纳什之牙",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsTooth.png",
       "kind": "normal"
     },
@@ -2689,6 +2954,7 @@
       "id": "DA_NashorsToothRadiant",
       "setId": 19,
       "name": "Radiant Nashor's Tooth",
+      "nameZh": "光明版纳什之牙",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsToothRadiant.png",
       "kind": "radiant"
     },
@@ -2696,6 +2962,7 @@
       "id": "DA_Oceansong19_Emblem",
       "setId": 19,
       "name": "Beach Pop Emblem",
+      "nameZh": "海之歌纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Oceansong19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_OceanSong19"
@@ -2704,6 +2971,7 @@
       "id": "DA_Pentakill19_Emblem",
       "setId": 19,
       "name": "Pentakill Emblem",
+      "nameZh": "五杀乐队纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Pentakill19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Pentakill19"
@@ -2712,6 +2980,7 @@
       "id": "DA_ProtectorsVow",
       "setId": 19,
       "name": "Protector's Vow",
+      "nameZh": "圣盾使的誓约",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVow.png",
       "kind": "normal"
     },
@@ -2719,6 +2988,7 @@
       "id": "DA_ProtectorsVowRadiant",
       "setId": 19,
       "name": "Radiant Protector's Vow",
+      "nameZh": "光明版圣盾使的誓约",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVowRadiant.png",
       "kind": "radiant"
     },
@@ -2726,6 +2996,7 @@
       "id": "DA_Quicksilver",
       "setId": 19,
       "name": "Quicksilver",
+      "nameZh": "水银",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Quicksilver.png",
       "kind": "normal"
     },
@@ -2733,6 +3004,7 @@
       "id": "DA_QuicksilverRadiant",
       "setId": 19,
       "name": "Radiant Quicksilver",
+      "nameZh": "光明版水银",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_QuicksilverRadiant.png",
       "kind": "radiant"
     },
@@ -2740,6 +3012,7 @@
       "id": "DA_RabadonsDeathcap",
       "setId": 19,
       "name": "Rabadon's Deathcap",
+      "nameZh": "灭世者的死亡之帽",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap.png",
       "kind": "normal"
     },
@@ -2747,6 +3020,7 @@
       "id": "DA_RabadonsDeathcap_Radiant",
       "setId": 19,
       "name": "Radiant Rabadon's Deathcap",
+      "nameZh": "光明版灭世者的死亡之帽",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap_Radiant.png",
       "kind": "radiant"
     },
@@ -2754,6 +3028,7 @@
       "id": "DA_RanduinsOmen",
       "setId": 19,
       "name": "Randuin's Omen",
+      "nameZh": "兰顿之兆",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RanduinsOmen.png",
       "kind": "support"
     },
@@ -2761,6 +3036,7 @@
       "id": "DA_RedBuff",
       "setId": 19,
       "name": "Red Buff",
+      "nameZh": "红霸符",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuff.png",
       "kind": "normal"
     },
@@ -2768,6 +3044,7 @@
       "id": "DA_RedBuffRadiant",
       "setId": 19,
       "name": "Radiant Red Buff",
+      "nameZh": "光明版红霸符",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuffRadiant.png",
       "kind": "radiant"
     },
@@ -2775,6 +3052,7 @@
       "id": "DA_Renegade19_Emblem",
       "setId": 19,
       "name": "Renegade Emblem",
+      "nameZh": "非主流纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Renegade19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Renegade19"
@@ -2783,6 +3061,7 @@
       "id": "DA_SpearOfShojin",
       "setId": 19,
       "name": "Spear of Shojin",
+      "nameZh": "朔极之矛",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojin.png",
       "kind": "normal"
     },
@@ -2790,6 +3069,7 @@
       "id": "DA_SpearOfShojinRadiant",
       "setId": 19,
       "name": "Radiant Spear of Shojin",
+      "nameZh": "光明版朔极之矛",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojinRadiant.png",
       "kind": "radiant"
     },
@@ -2797,6 +3077,7 @@
       "id": "DA_SpiritVisage",
       "setId": 19,
       "name": "Spirit Visage",
+      "nameZh": "振奋盔甲",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage.png",
       "kind": "normal"
     },
@@ -2804,6 +3085,7 @@
       "id": "DA_SpiritVisage_Radiant",
       "setId": 19,
       "name": "Radiant Spirit Visage",
+      "nameZh": "光明版振奋盔甲",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage_Radiant.png",
       "kind": "radiant"
     },
@@ -2811,6 +3093,7 @@
       "id": "DA_SteadfastHeart",
       "setId": 19,
       "name": "Steadfast Heart",
+      "nameZh": "坚定之心",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeart.png",
       "kind": "normal"
     },
@@ -2818,6 +3101,7 @@
       "id": "DA_SteadfastHeartRadiant",
       "setId": 19,
       "name": "Radiant Steadfast Heart",
+      "nameZh": "光明版坚定之心",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeartRadiant.png",
       "kind": "radiant"
     },
@@ -2825,6 +3109,7 @@
       "id": "DA_SteraksGage",
       "setId": 19,
       "name": "Sterak's Gage",
+      "nameZh": "斯特拉克的挑战护手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGage.png",
       "kind": "normal"
     },
@@ -2832,6 +3117,7 @@
       "id": "DA_SteraksGageRadiant",
       "setId": 19,
       "name": "Radiant Sterak's Gage",
+      "nameZh": "光明版斯特拉克的挑战护手",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGageRadiant.png",
       "kind": "radiant"
     },
@@ -2839,6 +3125,7 @@
       "id": "DA_StrikersFlail",
       "setId": 19,
       "name": "Striker's Flail",
+      "nameZh": "强袭者的链枷",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlail.png",
       "kind": "normal"
     },
@@ -2846,6 +3133,7 @@
       "id": "DA_StrikersFlailRadiant",
       "setId": 19,
       "name": "Radiant Striker's Flail",
+      "nameZh": "光明版强袭者的链枷",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlailRadiant.png",
       "kind": "radiant"
     },
@@ -2853,6 +3141,7 @@
       "id": "DA_SunfireCape",
       "setId": 19,
       "name": "Sunfire Cape",
+      "nameZh": "日炎斗篷",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape.png",
       "kind": "normal"
     },
@@ -2860,6 +3149,7 @@
       "id": "DA_SunfireCape_Radiant",
       "setId": 19,
       "name": "Radiant Sunfire Cape",
+      "nameZh": "光明版日炎斗篷",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape_Radiant.png",
       "kind": "radiant"
     },
@@ -2867,6 +3157,7 @@
       "id": "DA_Swiftstriker19_Emblem",
       "setId": 19,
       "name": "Swiftstriker Emblem",
+      "nameZh": "迅击鼓手纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Swiftstriker19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Swiftstriker19"
@@ -2875,6 +3166,7 @@
       "id": "DA_TacticiansCape",
       "setId": 19,
       "name": "Tactician's Cape",
+      "nameZh": "金锅铲冠冕",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TacticiansCape.png",
       "kind": "normal"
     },
@@ -2882,6 +3174,7 @@
       "id": "DA_TacticiansCrown",
       "setId": 19,
       "name": "Tacticians Crown",
+      "nameZh": "金铲铲冠冕",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TacticiansCrown.png",
       "kind": "normal"
     },
@@ -2889,6 +3182,7 @@
       "id": "DA_TacticiansShield",
       "setId": 19,
       "name": "Tacticians Shield",
+      "nameZh": "金锅锅冠冕",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TacticiansShield.png",
       "kind": "normal"
     },
@@ -2896,6 +3190,7 @@
       "id": "DA_ThiefsGloves",
       "setId": 19,
       "name": "Thief's Gloves",
+      "nameZh": "窃贼手套",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGloves.png",
       "kind": "normal"
     },
@@ -2903,6 +3198,7 @@
       "id": "DA_ThiefsGlovesRadiant",
       "setId": 19,
       "name": "Radiant Thief's Gloves",
+      "nameZh": "光明版窃贼手套",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGlovesRadiant.png",
       "kind": "radiant"
     },
@@ -2910,6 +3206,7 @@
       "id": "DA_TitansResolve",
       "setId": 19,
       "name": "Titan's Resolve",
+      "nameZh": "泰坦的坚决",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve.png",
       "kind": "normal"
     },
@@ -2917,6 +3214,7 @@
       "id": "DA_TitansResolve_Radiant",
       "setId": 19,
       "name": "Radiant Titan's Resolve",
+      "nameZh": "光明版泰坦的坚决",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve_Radiant.png",
       "kind": "radiant"
     },
@@ -2924,6 +3222,7 @@
       "id": "DA_TrueDamage19_Emblem",
       "setId": 19,
       "name": "True Damage Emblem",
+      "nameZh": "真实伤害纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TrueDamage19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_TrueDamage19"
@@ -2932,6 +3231,7 @@
       "id": "DA_Virtuosos19_Emblem",
       "setId": 19,
       "name": "Classical Emblem",
+      "nameZh": "古典乐纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Virtuosos19_Emblem.png",
       "kind": "emblem",
       "grantsTrait": "DA_Virtuosos19"
@@ -2940,6 +3240,7 @@
       "id": "DA_VoidStaff",
       "setId": 19,
       "name": "Void Staff",
+      "nameZh": "虚空之杖",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaff.png",
       "kind": "normal"
     },
@@ -2947,6 +3248,7 @@
       "id": "DA_VoidStaffRadiant",
       "setId": 19,
       "name": "Radiant Void Staff",
+      "nameZh": "光明版虚空之杖",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaffRadiant.png",
       "kind": "radiant"
     },
@@ -2954,6 +3256,7 @@
       "id": "DA_WarmogsArmor",
       "setId": 19,
       "name": "Warmog's Armor",
+      "nameZh": "狂徒铠甲",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmor.png",
       "kind": "normal"
     },
@@ -2961,6 +3264,7 @@
       "id": "DA_WarmogsArmorRadiant",
       "setId": 19,
       "name": "Radiant Warmog's Armor",
+      "nameZh": "光明版狂徒铠甲",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmorRadiant.png",
       "kind": "radiant"
     },
@@ -2968,6 +3272,7 @@
       "id": "DA_ZekesHerald",
       "setId": 19,
       "name": "Zeke's Herald",
+      "nameZh": "基克的先驱",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ZekesHerald.png",
       "kind": "support"
     },
@@ -2975,6 +3280,7 @@
       "id": "DA_ZZRotPortal",
       "setId": 19,
       "name": "Zz'Rot Portal",
+      "nameZh": "兹若特传送门",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ZZRotPortal.png",
       "kind": "support"
     },
@@ -2982,6 +3288,7 @@
       "id": "TFT_Emblem_CHANGEME",
       "setId": 19,
       "name": "Prodigy Emblem",
+      "nameZh": "天才纹章",
       "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/TFT_Emblem_CHANGEME.png",
       "kind": "emblem",
       "grantsTrait": "DA_Prodigy19"

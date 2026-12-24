@@ -2,6 +2,7 @@ import type { SetData } from "@tftalent/core";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { COLS, ROWS, cloneItems, type PlacedUnit } from "./board";
 import { allowDrop, readDrop, startDrag, type DragPayload } from "./dnd";
+import { useI18n } from "./i18n";
 import { Icon } from "./Icon";
 
 // Hex size follows the space the board has: bigger on wide screens, smaller on narrow ones
@@ -164,6 +165,8 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
   const champ = data.champions[unit.championId];
   const star = unit.star ?? 1;
   const slots = champ.teamSlots ?? 1;
+  const { t, name } = useI18n();
+  const champName = name(champ);
   const border = selected ? "#ffffff" : unit.clone ? CLONE_COLOR : COST_COLOR[champ.cost];
   return (
     <div
@@ -188,8 +191,10 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
       className="relative h-full w-full cursor-pointer"
       title={
         unit.clone
-          ? `${champ.name} clone`
-          : `${champ.name}${slots > 1 ? ` (takes ${slots} team slots)` : ""} · click to remove, right-click for details`
+          ? t("cloneTip", { name: champName })
+          : slots > 1
+            ? t("unitSlotsTip", { name: champName, n: slots })
+            : t("unitTip", { name: champName })
       }
       data-clone={unit.clone ? "" : undefined}
     >
@@ -200,7 +205,7 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={champ.icon}
-            alt={champ.name}
+            alt={champName}
             className={`h-full w-full object-cover ${unit.clone ? "opacity-45 grayscale-[40%]" : ""}`}
             draggable={false}
           />
@@ -210,12 +215,12 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
       {/* Top: star level, or "Clone" for a clone */}
       {unit.clone ? (
         <span className="pointer-events-none absolute inset-x-0 top-1.5 text-center text-[10px] font-bold uppercase leading-none tracking-wide text-cyan-300 [text-shadow:0_0_3px_#000]">
-          Clone
+          {t("clone")}
         </span>
       ) : (
         <span
           className={`pointer-events-none absolute inset-x-0 top-1 text-center text-xs leading-none [text-shadow:0_0_3px_#000] ${STAR_COLOR[star]}`}
-          aria-label={`${star} star`}
+          aria-label={t("star", { n: star })}
         >
           {"★".repeat(star)}
         </span>
@@ -224,12 +229,12 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
       {/* A champion that takes more than one team slot gets a small badge */}
       {!unit.clone && slots > 1 && (
         <span className="pointer-events-none absolute right-2 top-[30%] rounded bg-black/70 px-1 text-[10px] font-bold text-rose-300">
-          {slots} slots
+          {t("slots", { n: slots })}
         </span>
       )}
 
       <span className="pointer-events-none absolute inset-x-0 bottom-5 truncate px-2 text-center text-[11px] font-semibold text-white [text-shadow:0_1px_2px_#000,0_0_4px_#000]">
-        {champ.name}
+        {champName}
       </span>
 
       {/* Items sit just under the hex. A clone's copied items are faded */}
@@ -237,7 +242,7 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
         <div className={`pointer-events-none absolute -bottom-2 left-1/2 flex -translate-x-1/2 gap-0.5 ${unit.clone ? "opacity-60" : ""}`}>
           {items.map((id, i) => (
             <div key={i} className="rounded-sm ring-1 ring-black">
-              <Icon src={data.items[id]?.icon ?? ""} alt={data.items[id]?.name ?? id} size={18} />
+              <Icon src={data.items[id]?.icon ?? ""} alt={name(data.items[id], id)} size={18} />
             </div>
           ))}
         </div>

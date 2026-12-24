@@ -7,6 +7,7 @@ export interface TraitBreakpoint {
 // How a locked champion is added to the shop. Champions without this start unlocked
 export interface UnlockCondition {
   description: string; // e.g. "Field 3 Heartsteel champions"
+  descriptionZh?: string; // The same in Simplified Chinese
   minLevel?: number; // Some unlocks also need a minimum player level
 }
 
@@ -14,6 +15,7 @@ export interface Trait {
   id: string; // Official ID
   setId: number; // Which set this belongs to, e.g. 19
   name: string;
+  nameZh?: string; // Simplified Chinese name, from Riot's zh_CN data
   description: string;
   breakpoints: TraitBreakpoint[];
   icon: string;
@@ -24,6 +26,7 @@ export interface Champion {
   id: string; // Official ID, e.g. "DA_19_Ahri"
   setId: number;
   name: string;
+  nameZh?: string; // Simplified Chinese name, from Riot's zh_CN data
   cost: number;
   traits: string[]; // Trait IDs this champion has
   icon: string;
@@ -46,6 +49,7 @@ export interface Item {
   id: string;
   setId: number;
   name: string;
+  nameZh?: string; // Simplified Chinese name, from Riot's zh_CN data
   icon: string;
   kind?: ItemKind;
   grantsTrait?: string; // Emblems only: the trait ID granted when equipped
@@ -71,6 +75,7 @@ export interface Comp {
   id: string; // e.g. "heartsteel-yone"
   setId: number;
   name: string; // e.g. "Heartsteel Yone"
+  nameParts?: CompNameParts; // What the name is made of, so it can be shown in any language
   difficulty: 1 | 2 | 3; // 1 = easy, 3 = hard
   carries: string[]; // Main carries (champion IDs)
   core: string[]; // Other must-have units
@@ -92,6 +97,14 @@ export interface CompUnit {
 
 // Hand-tuned positions: comp id -> board level -> [championId, row, col] per unit
 export type CompPositions = Record<string, Record<string, [string, number, number][]>>;
+
+// A comp's name is its main trait and main carry, plus a telling unit for variants:
+// "Heartsteel Yone (Sett)"
+export interface CompNameParts {
+  trait?: string; // Trait ID
+  carry?: string; // Champion ID
+  variant?: string; // Champion ID
+}
 
 // What a comp looks like at one level
 export interface CompStage {
