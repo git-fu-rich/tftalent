@@ -34,10 +34,11 @@ interface Props {
   onDrop: (payload: DragPayload, row: number, col: number) => void;
   onDropItem: (uid: string, itemId: string) => void;
   onRemove: (uid: string) => void;
+  onStar: (uid: string, star: number) => void; // Set a unit's star level from the stars above it
   card?: ReactNode; // Info card of the selected unit, shown beside it
 }
 
-export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem, onRemove, card }: Props) {
+export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropItem, onRemove, onStar, card }: Props) {
   // Measure the width the board may use and size the hexes to fit it
   const frame = useRef<HTMLDivElement>(null);
   const [HEX_W, setHexW] = useState(72);
@@ -99,6 +100,7 @@ export function HexBoard({ units, data, selectedUid, onSelect, onDrop, onDropIte
                   selected={unit.uid === selectedUid}
                   onSelect={onSelect}
                   onRemove={onRemove}
+                  onStar={onStar}
                 />
               ) : (
                 // Drawn 2px smaller than its hex, so a thin dark line shows between neighbours
@@ -159,9 +161,10 @@ interface UnitHexProps {
   selected: boolean;
   onSelect: (uid: string) => void;
   onRemove: (uid: string) => void;
+  onStar: (uid: string, star: number) => void;
 }
 
-function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexProps) {
+function UnitHex({ unit, data, items, selected, onSelect, onRemove, onStar }: UnitHexProps) {
   const champ = data.champions[unit.championId];
   const star = unit.star ?? 1;
   const slots = champ.teamSlots ?? 1;
@@ -188,7 +191,7 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
         if (unit.clone) onSelect(unit.uid);
         else onRemove(unit.uid);
       }}
-      className="relative h-full w-full cursor-pointer"
+      className="group relative h-full w-full cursor-pointer"
       title={
         unit.clone
           ? t("cloneTip", { name: champName })
@@ -218,12 +221,27 @@ function UnitHex({ unit, data, items, selected, onSelect, onRemove }: UnitHexPro
           {t("clone")}
         </span>
       ) : (
-        <span
-          className={`pointer-events-none absolute inset-x-0 top-1 text-center text-xs leading-none [text-shadow:0_0_3px_#000] ${STAR_COLOR[star]}`}
-          aria-label={t("star", { n: star })}
-        >
-          {"★".repeat(star)}
-        </span>
+        // Three stars across the top edge: click one to set that star level. Unreached stars show on hover
+        <div className="absolute inset-x-0 -top-1.5 z-10 flex justify-center leading-none">
+          {[1, 2, 3].map((n) => (
+            <button
+              key={n}
+              type="button"
+              draggable={false}
+              aria-label={t("setStar", { n })}
+              title={t("setStar", { n })}
+              onClick={(e) => {
+                e.stopPropagation(); // A star click must not remove the unit
+                onStar(unit.uid, n);
+              }}
+              className={`px-px text-sm [text-shadow:0_0_3px_#000,0_0_2px_#000] hover:scale-125 ${
+                n <= star ? STAR_COLOR[star] : "text-neutral-500 opacity-0 group-hover:opacity-100"
+              }`}
+            >
+              ★
+            </button>
+          ))}
+        </div>
       )}
 
       {/* A champion that takes more than one team slot gets a small badge */}

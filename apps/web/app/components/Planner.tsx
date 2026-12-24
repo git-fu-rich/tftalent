@@ -5,10 +5,13 @@ import {
   COMPS,
   CURRENT_SET,
   POSITIONS,
+  MAX_TEAM_SIZE,
   SETS,
   TEAM_CODES,
   calcTraits,
   encodeTeamCode,
+  fitTeam,
+  slotsOf,
   matchComp,
   placeComp,
   recommendComps,
@@ -58,7 +61,7 @@ export function Planner() {
   useEffect(() => {
     const code = new URLSearchParams(window.location.search).get("b");
     // eslint-disable-next-line react-hooks/set-state-in-effect -- reading the link can only happen in the browser
-    if (code) setUnits(decodeBoard(code, data));
+    if (code) setUnits(fitTeam(decodeBoard(code, data), data));
   }, [data]);
 
   const champions = useMemo(() => units.filter((u) => !u.clone), [units]);
@@ -82,8 +85,17 @@ export function Planner() {
     return counts;
   }, [champions]);
 
+  // Whether a champion still fits within the team size, after taking out the unit it would replace
+  function fits(championId: string, replacing?: PlacedUnit) {
+    const used = teamSize(units.filter((u) => u !== replacing), data);
+    if (used + slotsOf(championId, data) <= MAX_TEAM_SIZE) return true;
+    setNotice(t("teamFull", { max: MAX_TEAM_SIZE }));
+    return false;
+  }
+
   // Place a champion in the first free hex. The same champion can be placed more than once
   function addChampion(championId: string) {
+    if (!fits(championId)) return;
     const hex = firstFreeHex(units);
     if (hex) update([...units, { uid: newUid(), championId, itemIds: [], star: 1, ...hex }]);
   }
@@ -92,6 +104,7 @@ export function Planner() {
   function dropOnHex(payload: DragPayload, row: number, col: number) {
     const occupant = units.find((u) => u.row === row && u.col === col);
     if (payload.kind === "champion") {
+      if (!fits(payload.championId, occupant)) return;
       const placed = { uid: newUid(), championId: payload.championId, itemIds: [], star: 1, row, col };
       update([...units.filter((u) => u !== occupant), placed]); // Replaces whoever was there
     } else if (payload.kind === "unit") {
@@ -163,7 +176,7 @@ export function Planner() {
     const stage = comp.stages?.find((s) => s.level === level);
     const ids = stage?.units ?? [...comp.carries, ...comp.core];
     const placed = placeComp(comp, ids, level, data, POSITIONS[CURRENT_SET]);
-    update(placed.map((p) => ({ uid: newUid(), ...p })));
+    update(fitTeam(placed.map((p) => ({ uid: newUid(), ...p })), data));
     setSelectedUid(null);
     const tuned = POSITIONS[CURRENT_SET]?.[comp.id]?.[String(level)];
     setNotice(t("applied", { name: compName(comp, data), level }) + (tuned ? "" : t("suggestedPositions")));
@@ -223,7 +236,7 @@ export function Planner() {
             <div className="flex min-w-0 flex-1 flex-col">
               <div className="mb-3 flex flex-wrap items-center gap-2">
                 <h2 className="text-sm font-semibold text-neutral-300" title={t("teamSizeTip")}>
-                  {t("teamSize", { n: slots })}
+                  {t("teamSize", { n: slots, max: MAX_TEAM_SIZE })}
                 </h2>
                 <div className="ml-auto flex gap-1.5">
                   <button onClick={undo} disabled={!history.length} className={button} title={t("undoTip")}>
@@ -251,6 +264,7 @@ export function Planner() {
                 onDrop={dropOnHex}
                 onDropItem={addItem}
                 onRemove={removeUnit}
+                onStar={setStar}
                 card={
                   selected && (
                     <UnitPopover

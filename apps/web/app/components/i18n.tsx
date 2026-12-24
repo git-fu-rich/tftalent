@@ -25,7 +25,8 @@ const STRINGS = {
     starTraitTip: "{name}: counts the total star level of its champions",
     toNext: "{n} more to reach {next}",
 
-    teamSize: "Team size {n}",
+    teamSize: "Team size {n}/{max}",
+    teamFull: "Team is full ({max} slots). Remove a unit first",
     teamSizeTip: "Team slots used. Clones take none; some champions take 2",
     undo: "Undo",
     undoTip: "Undo (⌘Z / Ctrl+Z)",
@@ -50,6 +51,7 @@ const STRINGS = {
     clone: "Clone",
     slots: "{n} slots",
     star: "{n} star",
+    setStar: "Set to {n} star",
 
     cost: "{n}-cost",
     starLevel: "Star level",
@@ -126,7 +128,8 @@ const STRINGS = {
     starTraitTip: "{name}：按英雄的星级总和计算",
     toNext: "再 {n} 个达到 {next}",
 
-    teamSize: "人口 {n}",
+    teamSize: "人口 {n}/{max}",
+    teamFull: "人口已满（最多 {max}），请先移除英雄",
     teamSizeTip: "已用人口。分身不占人口，部分英雄占 2 人口",
     undo: "撤销",
     undoTip: "撤销（⌘Z / Ctrl+Z）",
@@ -151,6 +154,7 @@ const STRINGS = {
     clone: "分身",
     slots: "{n} 人口",
     star: "{n} 星",
+    setStar: "设为 {n} 星",
 
     cost: "{n} 费",
     starLevel: "星级",
