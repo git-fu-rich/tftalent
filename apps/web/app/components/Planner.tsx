@@ -6,7 +6,9 @@ import {
   CURRENT_SET,
   POSITIONS,
   SETS,
+  TEAM_CODES,
   calcTraits,
+  encodeTeamCode,
   matchComp,
   placeComp,
   recommendComps,
@@ -35,6 +37,7 @@ export function Planner() {
   const [history, setHistory] = useState<PlacedUnit[][]>([]); // Earlier boards, newest last
   const [selectedUid, setSelectedUid] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+  const [codeCopied, setCodeCopied] = useState(false);
   const [notice, setNotice] = useState("");
 
   // Every board change goes through here: it can be undone, and clones always match their champion
@@ -181,6 +184,19 @@ export function Planner() {
     setTimeout(() => setCopied(false), 1500);
   }
 
+  // Copy an in-game team planner code: champions only, no positions, items or stars
+  async function copyTeamCode() {
+    const result = encodeTeamCode(units, TEAM_CODES[CURRENT_SET] ?? {}, CURRENT_SET);
+    await navigator.clipboard.writeText(result.code);
+    setCodeCopied(true);
+    setTimeout(() => setCodeCopied(false), 1500);
+    const names = (ids: string[]) => ids.map((id) => name(data.champions[id])).join(", ");
+    let message = t("teamCodeCopied", { n: result.included.length });
+    if (result.unknown.length) message += t("teamCodeUnknown", { names: names(result.unknown) });
+    if (result.overflow.length) message += t("teamCodeOverflow", { names: names(result.overflow) });
+    setNotice(message);
+  }
+
   function clearBoard() {
     update([]);
     setSelectedUid(null);
@@ -222,12 +238,8 @@ export function Planner() {
                   <button onClick={copyLink} className={button}>
                     {copied ? t("linkCopied") : t("copyLink")}
                   </button>
-                  <button
-                    disabled
-                    title={t("teamCodeTip")}
-                    className="cursor-not-allowed rounded bg-neutral-800 px-2 py-1 text-xs opacity-40"
-                  >
-                    {t("teamCode")}
+                  <button onClick={copyTeamCode} disabled={!units.length} className={button} title={t("teamCodeTip")}>
+                    {codeCopied ? t("teamCodeDone") : t("teamCode")}
                   </button>
                 </div>
               </div>
